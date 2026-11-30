@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Find Minnesota DVS offices, compare available services and plan your next visit.">
+
+    <title>Locations | Minnesota DVS Prototype</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Shared Header -->
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- ==========================================
+             PAGE HEADER
+        =========================================== -->
+
+        <section class="page-header">
+
+            <div class="container">
+
+                <nav aria-label="Breadcrumb">
+
+                    <ol class="breadcrumb">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="breadcrumb-item active"
+                            aria-current="page">
+                            Locations
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-9">
+
+                        <h1>Find a DVS office</h1>
+
+                        <p class="mb-0">
+
+                            Find an office that provides the
+                            services you need, compare estimated
+                            wait times and plan your next visit.
+
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-3 d-none d-lg-block text-end">
+
+                        <i class="bi bi-geo-alt display-3"
+                           aria-hidden="true"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             DATA ACCURACY NOTICE
+        =========================================== -->
+
+        <section class="pt-4">
+
+            <div class="container">
+
+                <div class="info-box mb-0">
+
+                    <div class="d-flex align-items-start gap-3">
+
+                        <i class="bi bi-info-circle fs-5"
+                           aria-hidden="true"></i>
+
+                        <div>
+
+                            <strong>Office information and wait times</strong>
+
+                            <p class="mb-0 mt-1">
+
+                                This prototype includes selected real
+                                Minnesota DVS office locations.
+                                Estimated wait times and appointment
+                                availability are simulated for academic
+                                demonstration purposes and are not
+                                live government data.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             OFFICE SEARCH AND FILTERS
+        =========================================== -->
+
+        <section class="section-padding"
+                 aria-labelledby="office-search-heading">
+
+            <div class="container">
+
+                <div class="content-panel">
+
+                    <h2 id="office-search-heading" class="h4">
+
+                        <i class="bi bi-search me-2"
+                           aria-hidden="true"></i>
+
+                        Search office locations
+
+                    </h2>
+
+                    <p class="text-muted">
+
+                        Search by city, ZIP code or office name.
+                        Select a service to find compatible locations.
+
+                    </p>
+
+                    <form id="office-search-form">
+
+                        <div class="row g-3 align-items-end">
+
+                            <!-- Location Search -->
+
+                            <div class="col-lg-4">
+
+                                <label for="office-search"
+                                       class="form-label">
+
+                                    City, ZIP code or office name
+
+                                </label>
+
+                                <input
+                                    type="search"
+                                    id="office-search"
+                                    name="location"
+                                    class="form-control"
+                                    placeholder="e.g. Bloomington or 55431"
+                                    autocomplete="off">
+
+                            </div>
+
+                            <!-- Service Filter -->
+
+                            <div class="col-lg-4">
+
+                                <label for="service-filter"
+                                       class="form-label">
+
+                                    Service needed
+
+                                </label>
+
+                                <select
+                                    id="service-filter"
+                                    name="service"
+                                    class="form-select">
+
+                                    <option value="">
+                                        All services
+                                    </option>
+
+                                    <!-- Generated by locations.js -->
+
+                                </select>
+
+                            </div>
+
+                            <!-- Office Type -->
+
+                            <div class="col-lg-4">
+
+                                <label for="office-type-filter"
+                                       class="form-label">
+
+                                    Office type
+
+                                </label>
+
+                                <select
+                                    id="office-type-filter"
+                                    name="office-type"
+                                    class="form-select">
+
+                                    <option value="">
+                                        All office types
+                                    </option>
+
+                                    <!-- Generated by locations.js -->
+
+                                </select>
+
+                            </div>
+
+                            <!-- Sorting -->
+
+                            <div class="col-md-6 col-lg-4">
+
+                                <label for="sort-offices"
+                                       class="form-label">
+
+                                    Sort results by
+
+                                </label>
+
+                                <select
+                                    id="sort-offices"
+                                    name="sort"
+                                    class="form-select">
+
+                                    <option value="wait">
+
+                                        Shortest estimated wait
+
+                                    </option>
+
+                                    <option value="name">
+
+                                        Office name (A–Z)
+
+                                    </option>
+
+                                    <option value="city">
+
+                                        City (A–Z)
+
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- Search Actions -->
+
+                            <div class="col-md-6 col-lg-8">
+
+                                <div class="d-flex flex-wrap gap-2">
+
+                                    <button
+                                        type="submit"
+                                        class="btn btn-primary">
+
+                                        <i class="bi bi-search me-2"
+                                           aria-hidden="true"></i>
+
+                                        Find offices
+
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        id="reset-filters"
+                                        class="btn btn-outline-primary">
+
+                                        <i class="bi bi-arrow-counterclockwise me-2"
+                                           aria-hidden="true"></i>
+
+                                        Clear filters
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <p class="form-text mt-3 mb-0">
+
+                            Search covers the selected offices
+                            included in this prototype, rather than
+                            every DVS location in Minnesota.
+
+                        </p>
+
+                    </form>
+
+                </div>
+
+                <!-- Selected Service Notice -->
+
+                <div
+                    id="selected-service-notice"
+                    class="info-box mt-4"
+                    role="status"
+                    hidden>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             OFFICE RESULTS
+        =========================================== -->
+
+        <section class="pb-5"
+                 aria-labelledby="results-heading">
+
+            <div class="container">
+
+                <div class="d-flex flex-wrap
+                            justify-content-between
+                            align-items-center gap-3 mb-4">
+
+                    <div>
+
+                        <h2 id="results-heading" class="mb-1">
+
+                            Available office locations
+
+                        </h2>
+
+                        <p
+                            id="office-results-count"
+                            class="text-muted mb-0"
+                            role="status"
+                            aria-live="polite">
+
+                            Loading office information...
+
+                        </p>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        id="refresh-wait-times"
+                        class="btn btn-outline-primary">
+
+                        <i class="bi bi-arrow-repeat me-2"
+                           aria-hidden="true"></i>
+
+                        Refresh demo wait times
+
+                    </button>
+
+                </div>
+
+                <!-- Wait Time Legend -->
+
+                <div class="content-panel mb-4">
+
+                    <div class="d-flex flex-wrap
+                                align-items-center gap-3">
+
+                        <strong>
+
+                            Estimated wait times:
+
+                        </strong>
+
+                        <span class="wait-time wait-short">
+
+                            <i class="bi bi-clock me-1"
+                               aria-hidden="true"></i>
+
+                            0–10 min · Short
+
+                        </span>
+
+                        <span class="wait-time wait-medium">
+
+                            <i class="bi bi-clock me-1"
+                               aria-hidden="true"></i>
+
+                            11–25 min · Moderate
+
+                        </span>
+
+                        <span class="wait-time wait-long">
+
+                            <i class="bi bi-clock me-1"
+                               aria-hidden="true"></i>
+
+                            26+ min · Long
+
+                        </span>
+
+                    </div>
+
+                    <p class="small text-muted mt-3 mb-0">
+
+                        <i class="bi bi-info-circle me-1"
+                           aria-hidden="true"></i>
+
+                        These categories are used for demonstration
+                        only and are not official DVS wait-time ratings.
+
+                        <span id="wait-time-updated"></span>
+
+                    </p>
+
+                </div>
+
+                <!-- Office Cards -->
+
+                <div
+                    id="office-results"
+                    class="row g-4">
+
+                    <!-- Generated by locations.js -->
+
+                </div>
+
+                <!-- No Results -->
+
+                <div
+                    id="office-empty-state"
+                    class="content-panel mt-4"
+                    hidden>
+
+                    <div class="empty-state">
+
+                        <div class="service-icon mx-auto">
+
+                            <i class="bi bi-geo-alt"
+                               aria-hidden="true"></i>
+
+                        </div>
+
+                        <h3>No matching offices found</h3>
+
+                        <p>
+
+                            Try a different city or ZIP code,
+                            select another service or clear
+                            your search filters.
+
+                        </p>
+
+                        <button
+                            type="button"
+                            id="clear-empty-filters"
+                            class="btn btn-primary">
+
+                            Clear search filters
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Official Statewide Directory -->
+
+                <div class="content-panel mt-4">
+
+                    <div class="row align-items-center g-3">
+
+                        <div class="col-lg-8">
+
+                            <h3 class="h5">
+
+                                Looking for another Minnesota office?
+
+                            </h3>
+
+                            <p class="text-muted mb-0">
+
+                                Our prototype covers selected offices.
+                                Use the official statewide office
+                                directory for additional locations
+                                and current office information.
+
+                            </p>
+
+                        </div>
+
+                        <div class="col-lg-4 text-lg-end">
+
+                            <a
+                                id="official-office-locator"
+                                href="https://drive.mn.gov"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-primary">
+
+                                Official DVS portal
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             OFFICE TYPE GUIDE
+        =========================================== -->
+
+        <section class="section-padding bg-white border-top border-bottom"
+                 aria-labelledby="office-types-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="office-types-heading">
+
+                        Choose the right type of office
+
+                    </h2>
+
+                    <p>
+
+                        Not every DVS office provides the same
+                        services. Check the available services
+                        before planning your visit.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Licensing Offices -->
+
+                    <div class="col-lg-4">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-person-vcard"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Driver's license offices</h3>
+
+                            <p>
+
+                                Licensing offices provide
+                                eligible driver's license and
+                                identification card transactions.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="mb-2">
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    Driver's license renewals
+
+                                </li>
+
+                                <li class="mb-2">
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    Identification cards
+
+                                </li>
+
+                                <li>
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    REAL ID applications at
+                                    participating offices
+
+                                </li>
+
+                            </ul>
+
+                            <a href="licenses.html"
+                               class="service-link">
+
+                                Explore license services
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Motor Vehicle Offices -->
+
+                    <div class="col-lg-4">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-car-front"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Motor vehicle offices</h3>
+
+                            <p>
+
+                                Motor vehicle offices and deputy
+                                registrars handle applicable
+                                vehicle-related transactions.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="mb-2">
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    Registration renewals
+
+                                </li>
+
+                                <li class="mb-2">
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    Vehicle title transfers
+
+                                </li>
+
+                                <li>
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    License plate services
+
+                                </li>
+
+                            </ul>
+
+                            <a href="vehicles.html"
+                               class="service-link">
+
+                                Explore vehicle services
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Exam Stations -->
+
+                    <div class="col-lg-4">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-signpost-split"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>DVS exam stations</h3>
+
+                            <p>
+
+                                Authorized exam stations provide
+                                driver testing services depending
+                                on the location.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="mb-2">
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    Knowledge tests
+
+                                </li>
+
+                                <li class="mb-2">
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    Road tests
+
+                                </li>
+
+                                <li>
+
+                                    <i class="bi bi-check-circle text-success me-2"
+                                       aria-hidden="true"></i>
+
+                                    Applicable driver examination
+                                    services
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="licenses.html?service=road-test"
+                                class="service-link">
+
+                                Explore road test requirements
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mb-0">
+
+                    <i class="bi bi-info-circle me-2"
+                       aria-hidden="true"></i>
+
+                    Some offices provide both driver's license
+                    and motor vehicle services. Confirm the
+                    specific services offered by your selected
+                    location before visiting.
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             PREPARE FOR YOUR VISIT
+        =========================================== -->
+
+        <section class="section-padding"
+                 aria-labelledby="visit-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="visit-heading">
+
+                        Prepare before visiting an office
+
+                    </h2>
+
+                    <p>
+
+                        Avoid unnecessary delays by completing
+                        these preparation steps.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-1-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Choose your service</h3>
+
+                            <p>
+
+                                Determine which transaction
+                                you need and whether it can
+                                be completed online.
+
+                            </p>
+
+                            <a href="index.html"
+                               class="service-link">
+
+                                Find a service
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-2-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Gather your documents</h3>
+
+                            <p>
+
+                                Review the requirements
+                                and prepare your supporting
+                                documents before leaving.
+
+                            </p>
+
+                            <a
+                                href="resources.html#checklists"
+                                class="service-link">
+
+                                Document checklists
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-3-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Confirm office details</h3>
+
+                            <p>
+
+                                Verify office hours, service
+                                availability, accessibility
+                                and accepted payment methods.
+
+                            </p>
+
+                            <a
+                                href="#office-search-heading"
+                                class="service-link">
+
+                                Search offices
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-4-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Plan your appointment</h3>
+
+                            <p>
+
+                                Check whether an appointment
+                                is required or available for
+                                your selected service.
+
+                            </p>
+
+                            <a
+                                href="appointments.html"
+                                class="service-link">
+
+                                Schedule demo appointment
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             ACCESSIBILITY INFORMATION
+        =========================================== -->
+
+        <section class="pb-5">
+
+            <div class="container">
+
+                <div class="content-panel">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-lg-8">
+
+                            <h2 class="h4">
+
+                                <i class="bi bi-universal-access me-2"
+                                   aria-hidden="true"></i>
+
+                                Accessibility and language assistance
+
+                            </h2>
+
+                            <p class="mb-0">
+
+                                If you need accessibility
+                                accommodations, interpretation
+                                or additional assistance, contact
+                                your selected office before visiting
+                                to confirm available arrangements.
+
+                            </p>
+
+                        </div>
+
+                        <div class="col-lg-4">
+
+                            <div class="d-grid">
+
+                                <a
+                                    href="resources.html#accessibility"
+                                    class="btn btn-outline-primary">
+
+                                    Accessibility resources
+
+                                    <i class="bi bi-arrow-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             OFFICE DETAILS MODAL
+        =========================================== -->
+
+        <div
+            class="modal fade"
+            id="office-details-modal"
+            tabindex="-1"
+            aria-labelledby="office-modal-title"
+            aria-hidden="true">
+
+            <div class="modal-dialog modal-lg modal-dialog-scrollable">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h2
+                            class="modal-title fs-5"
+                            id="office-modal-title">
+
+                            Office details
+
+                        </h2>
+
+                        <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Close">
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="office-modal-body"
+                        class="modal-body">
+
+                        <!-- Generated by locations.js -->
+
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button
+                            type="button"
+                            class="btn btn-outline-primary"
+                            data-bs-dismiss="modal">
+
+                            Close
+
+                        </button>
+
+                        <a
+                            id="office-modal-appointment"
+                            href="appointments.html"
+                            class="btn btn-primary">
+
+                            <i class="bi bi-calendar-plus me-2"
+                               aria-hidden="true"></i>
+
+                            Schedule demo appointment
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <noscript>
+
+            <div class="container pb-4">
+
+                <div class="alert alert-warning">
+
+                    JavaScript is required to search office
+                    locations and compare simulated wait times.
+
+                    <a href="https://drive.mn.gov">
+
+                        Visit the official DVS portal.
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </noscript>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="site-footer"></div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Centralized DVS Data -->
+    <script src="js/data.js"></script>
+
+    <!-- Shared Website Functionality -->
+    <script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+
+    <!-- Office Locator Functionality -->
+    <script src="js/locations.js"></script>
+
+</body>
+
+</html>

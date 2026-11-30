@@ -1,0 +1,1179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore Minnesota driver's license, REAL ID, identification card and road test requirements. Unofficial academic prototype.">
+
+    <title>Licenses & IDs | Minnesota DVS Prototype</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body data-service-category="licenses">
+
+    <!-- Shared Header -->
+    <div id="site-header"></div>
+
+    <noscript>
+        <div class="alert alert-warning m-3">
+            Please enable JavaScript to explore service
+            requirements and interactive document checklists.
+            <a href="https://dps.mn.gov/divisions/dvs">
+                Visit the official Minnesota DVS website.
+            </a>
+        </div>
+    </noscript>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- ==========================================
+             PAGE HEADER
+        =========================================== -->
+
+        <section class="page-header">
+
+            <div class="container">
+
+                <nav aria-label="Breadcrumb">
+
+                    <ol class="breadcrumb">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="breadcrumb-item active"
+                            aria-current="page">
+
+                            Licenses & IDs
+
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-9">
+
+                        <h1>Licenses & IDs</h1>
+
+                        <p class="mb-0">
+
+                            Find driver's license and identification
+                            services, understand application
+                            requirements and prepare for your
+                            next DVS visit.
+
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-3 d-none d-lg-block text-end">
+
+                        <i class="bi bi-person-vcard display-3"
+                           aria-hidden="true"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             SERVICE AVAILABILITY GUIDE
+        =========================================== -->
+
+        <section class="pt-4"
+                 aria-labelledby="availability-heading">
+
+            <div class="container">
+
+                <div class="content-panel">
+
+                    <h2 id="availability-heading"
+                        class="h5">
+
+                        Understand your service options
+
+                    </h2>
+
+                    <p class="text-muted">
+
+                        Review the service labels below to
+                        determine how you can complete your
+                        transaction.
+
+                    </p>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+
+                            <span class="status-badge status-online">
+
+                                <i class="bi bi-globe"
+                                   aria-hidden="true"></i>
+
+                                Online options available
+
+                            </span>
+
+                            <p class="small mb-0 mt-2">
+
+                                Eligible transactions may be
+                                completed online through an
+                                official service provider.
+
+                            </p>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <span class="status-badge status-hybrid">
+
+                                <i class="bi bi-laptop"
+                                   aria-hidden="true"></i>
+
+                                Online preparation available
+
+                            </span>
+
+                            <p class="small mb-0 mt-2">
+
+                                Begin or prepare your application
+                                online before completing the
+                                required remaining steps.
+
+                            </p>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <span class="status-badge status-in-person">
+
+                                <i class="bi bi-building"
+                                   aria-hidden="true"></i>
+
+                                In-person service
+
+                            </span>
+
+                            <p class="small mb-0 mt-2">
+
+                                Visit an appropriate licensing
+                                office or exam station to
+                                complete your transaction.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             SERVICE SELECTION AND DETAILS
+        =========================================== -->
+
+        <section class="section-padding"
+                 aria-labelledby="services-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="services-heading">
+                        What service do you need?
+                    </h2>
+
+                    <p>
+
+                        Select a service to review its
+                        requirements, application process
+                        and available next steps.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Service Selection Sidebar -->
+
+                    <div class="col-lg-4">
+
+                        <aside class="content-panel"
+                               aria-labelledby="service-menu-heading">
+
+                            <h3 id="service-menu-heading"
+                                class="h5 mb-3">
+
+                                License and ID services
+
+                            </h3>
+
+                            <!-- Generated by services.js -->
+
+                            <div
+                                id="service-list"
+                                class="list-group"
+                                aria-label="Available license and ID services">
+                            </div>
+
+                            <hr class="my-4">
+
+                            <div class="small">
+
+                                <h4 class="h6">
+
+                                    <i class="bi bi-info-circle me-1"
+                                       aria-hidden="true"></i>
+
+                                    Need another service?
+
+                                </h4>
+
+                                <p class="text-muted">
+
+                                    Additional license and
+                                    identification services
+                                    are available through
+                                    Minnesota DVS.
+
+                                </p>
+
+                                <a
+                                    href="https://dps.mn.gov/divisions/dvs"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Official DVS website
+
+                                    <i class="bi bi-box-arrow-up-right"
+                                       aria-hidden="true"></i>
+
+                                    <span class="visually-hidden">
+                                        (opens in a new tab)
+                                    </span>
+
+                                </a>
+
+                            </div>
+
+                        </aside>
+
+                        <!-- Quick Links -->
+
+                        <div class="content-panel mt-4">
+
+                            <h3 class="h5">
+                                Quick links
+                            </h3>
+
+                            <div class="d-grid gap-2 mt-3">
+
+                                <a
+                                    href="locations.html"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-geo-alt me-2"
+                                       aria-hidden="true"></i>
+
+                                    Find a DVS office
+
+                                </a>
+
+                                <a
+                                    href="appointments.html"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-calendar-plus me-2"
+                                       aria-hidden="true"></i>
+
+                                    Schedule demo appointment
+
+                                </a>
+
+                                <a
+                                    href="resources.html#checklists"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-list-check me-2"
+                                       aria-hidden="true"></i>
+
+                                    Document checklists
+
+                                </a>
+
+                                <a
+                                    href="online-services.html"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-laptop me-2"
+                                       aria-hidden="true"></i>
+
+                                    Explore online services
+
+                                    <i class="bi bi-arrow-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Selected Service Details -->
+
+                    <div class="col-lg-8">
+
+                        <section
+                            id="service-details"
+                            class="content-panel"
+                            aria-label="Selected service information"
+                            tabindex="-1">
+
+                            <!-- Generated by services.js -->
+
+                            <div class="empty-state">
+
+                                <div class="service-icon mx-auto">
+
+                                    <i class="bi bi-person-vcard"
+                                       aria-hidden="true"></i>
+
+                                </div>
+
+                                <h3>Select a service</h3>
+
+                                <p>
+
+                                    Choose a license or ID service
+                                    to view its application
+                                    instructions and document
+                                    requirements.
+
+                                </p>
+
+                            </div>
+
+                        </section>
+
+                        <!-- Dynamic Feedback -->
+
+                        <div
+                            id="service-feedback"
+                            class="mt-3"
+                            role="status"
+                            hidden>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             REAL ID GUIDANCE
+        =========================================== -->
+
+        <section class="section-padding bg-white border-top border-bottom"
+                 aria-labelledby="real-id-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="real-id-heading">
+                        Understanding REAL ID
+                    </h2>
+
+                    <p>
+
+                        Choose identification that meets
+                        your personal and travel needs.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Standard License -->
+
+                    <div class="col-lg-4">
+
+                        <article class="service-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-person-vcard"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Standard license or ID</h3>
+
+                            <p>
+
+                                Provides identification for
+                                everyday purposes. A standard
+                                driver's license also authorizes
+                                driving when valid.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Everyday identification
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Driving privileges for
+                                        valid driver's licenses
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-x-circle text-danger"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Not REAL ID-compliant
+                                        for federal identification
+                                        requirements
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="https://www.hennepincounty.gov/services/licenses-certificates/identification/drivers-license"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="service-link">
+
+                                Official license information
+
+                                <i class="bi bi-box-arrow-up-right"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- REAL ID -->
+
+                    <div class="col-lg-4">
+
+                        <article class="service-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-person-badge"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>REAL ID license or ID</h3>
+
+                            <p>
+
+                                A federally compliant form
+                                of identification that requires
+                                additional documentation during
+                                the application process.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Everyday identification
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Accepted identification
+                                        for domestic air travel
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Meets REAL ID federal
+                                        identification standards
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="licenses.html?service=real-id"
+                                class="service-link">
+
+                                View REAL ID requirements
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Enhanced License -->
+
+                    <div class="col-lg-4">
+
+                        <article class="service-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-shield-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Enhanced license or ID</h3>
+
+                            <p>
+
+                                An identification option for
+                                eligible U.S. citizens that
+                                provides additional border
+                                crossing benefits.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Everyday identification
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Accepted identification
+                                        for domestic air travel
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Certain international
+                                        land and sea border crossings
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="https://www.hennepincounty.gov/services/licenses-certificates/identification/drivers-license"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="service-link">
+
+                                Review county license options
+
+                                <i class="bi bi-box-arrow-up-right"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mb-0">
+
+                    <div class="d-flex align-items-start gap-3">
+
+                        <i class="bi bi-info-circle fs-5"
+                           aria-hidden="true"></i>
+
+                        <div>
+
+                            <strong>
+                                Do you need a REAL ID?
+                            </strong>
+
+                            <p class="mb-2">
+
+                                REAL ID is not the only acceptable
+                                identification for domestic air
+                                travel. Other federally accepted
+                                documents, such as a valid U.S.
+                                passport, may also be used.
+                                Enhanced licenses are not a
+                                substitute for passports for
+                                international air travel.
+
+                            </p>
+
+                            <a
+                                href="https://www.tsa.gov/travel/security-screening/identification"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                View official TSA identification requirements
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+       
+<!-- ==========================================
+     FIRST-TIME DRIVERS
+=========================================== -->
+
+<section class="section-padding"
+         aria-labelledby="first-driver-heading">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2 id="first-driver-heading">
+                Becoming a licensed driver
+            </h2>
+
+            <p>
+                Explore the general steps toward
+                obtaining your first Minnesota
+                driver's license.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Step 1 -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <article class="resource-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-1-circle"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <h3>Study and prepare</h3>
+
+                    <p>
+                        Review Minnesota driving laws,
+                        traffic signs and applicable
+                        driver education requirements.
+                    </p>
+
+                    <a href="https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-english.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="service-link">
+
+                        Driver's manual
+
+                        <i class="bi bi-box-arrow-up-right"
+                           aria-hidden="true"></i>
+
+                        <span class="visually-hidden">
+                            (opens in a new tab)
+                        </span>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+            <!-- Step 2 -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <article class="resource-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-2-circle"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <h3>Obtain a permit</h3>
+
+                    <p>
+                        Meet the applicable eligibility,
+                        knowledge test and vision screening
+                        requirements for an instruction permit.
+                    </p>
+
+                    <a href="https://dps.mn.gov/mydvs"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="service-link">
+
+                        Official testing and application portal
+
+                        <i class="bi bi-box-arrow-up-right"
+                           aria-hidden="true"></i>
+
+                        <span class="visually-hidden">
+                            (opens in a new tab)
+                        </span>
+
+                    </a>
+
+                    <a href="https://commed.spps.org/youth-programs/driver-education/student-resources"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="service-link mt-2">
+
+                        Knowledge test preparation resources
+
+                        <i class="bi bi-box-arrow-up-right"
+                           aria-hidden="true"></i>
+
+                        <span class="visually-hidden">
+                            (opens in a new tab)
+                        </span>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+            <!-- Step 3 -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <article class="resource-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-3-circle"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <h3>Practice driving</h3>
+
+                    <p>
+                        Complete the applicable supervised
+                        driving and permit holding requirements.
+                        Record practice hours if required.
+                    </p>
+
+                    <a href="https://commed.spps.org/youth-programs/driver-education/student-resources"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="service-link">
+
+                        Supervised driving log resources
+
+                        <i class="bi bi-box-arrow-up-right"
+                           aria-hidden="true"></i>
+
+                        <span class="visually-hidden">
+                            (opens in a new tab)
+                        </span>
+
+                    </a>
+
+                    <a href="https://ce.stma.k12.mn.us/adult-program/driver-ed/5-steps-to-a-driver-license"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="service-link mt-2">
+
+                        Teen driver education guidance
+
+                        <i class="bi bi-box-arrow-up-right"
+                           aria-hidden="true"></i>
+
+                        <span class="visually-hidden">
+                            (opens in a new tab)
+                        </span>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+            <!-- Step 4 -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <article class="resource-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-4-circle"
+                           aria-hidden="true"></i>
+                    </div>
+
+                    <h3>Complete your road test</h3>
+
+                    <p>
+                        Review driving skills test requirements,
+                        prepare your documents and select
+                        an authorized exam station.
+                    </p>
+
+                    <a href="licenses.html?service=road-test#services-heading"
+                       class="service-link">
+
+                        Road test requirements
+
+                        <i class="bi bi-arrow-right"
+                           aria-hidden="true"></i>
+
+                    </a>
+
+                    <a href="appointments.html?service=road-test"
+                       class="service-link mt-2">
+
+                        Schedule demo road test
+
+                        <i class="bi bi-arrow-right"
+                           aria-hidden="true"></i>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </div>
+
+        <div class="info-box mb-0">
+
+            <i class="bi bi-info-circle me-2"
+               aria-hidden="true"></i>
+
+            Licensing requirements vary by age,
+            driving experience and applicant circumstances.
+            Confirm current requirements with Minnesota DVS.
+            Educational resources are provided for additional
+            preparation. Appointments created within this
+            prototype are simulated.
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ==========================================
+             BEFORE YOUR VISIT
+        =========================================== -->
+
+        <section class="pb-5"
+                 aria-labelledby="prepare-heading">
+
+            <div class="container">
+
+                <div class="content-panel">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-lg-8">
+
+                            <h2 id="prepare-heading">
+
+                                Before visiting a licensing office
+
+                            </h2>
+
+                            <ul class="list-unstyled mb-0">
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Review the requirements
+                                        for your specific service.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Gather the required
+                                        original or certified
+                                        documents where applicable.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Confirm that your selected
+                                        office provides the service
+                                        you need.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Verify current fees,
+                                        office hours and actual
+                                        appointment requirements.
+
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <div class="col-lg-4">
+
+                            <div class="d-grid gap-3">
+
+                                <a
+                                    href="locations.html"
+                                    class="btn btn-primary">
+
+                                    <i class="bi bi-geo-alt me-2"
+                                       aria-hidden="true"></i>
+
+                                    Find an office
+
+                                </a>
+
+                                <a
+                                    href="resources.html#checklists"
+                                    class="btn btn-outline-primary">
+
+                                    <i class="bi bi-list-check me-2"
+                                       aria-hidden="true"></i>
+
+                                    Review document checklists
+
+                                </a>
+
+                                <a
+                                    href="online-services.html"
+                                    class="btn btn-outline-primary">
+
+                                    <i class="bi bi-laptop me-2"
+                                       aria-hidden="true"></i>
+
+                                    Explore online services
+
+                                </a>
+
+                                <a
+                                    href="https://drive.mn.gov"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="small text-center">
+
+                                    Official DVS transaction portal
+
+                                    <i class="bi bi-box-arrow-up-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                    <span class="visually-hidden">
+                                        (opens in a new tab)
+                                    </span>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             INFORMATION ACCURACY NOTICE
+        =========================================== -->
+
+        <section class="pb-4">
+
+            <div class="container">
+
+                <div class="simulation-note">
+
+                    <i class="bi bi-info-circle me-1"
+                       aria-hidden="true"></i>
+
+                    This academic prototype provides
+                    summarized service information based
+                    on published government resources.
+                    Always verify current requirements
+                    with Minnesota DVS. Appointments
+                    and online transactions created
+                    within this prototype are simulated.
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="site-footer"></div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Centralized DVS Data -->
+    <script src="js/data.js"></script>
+
+    <!-- Shared Website Functionality -->
+    <script src="js/main.js"></script>
+
+    <!-- Account Functionality -->
+    <script src="js/auth.js"></script>
+
+    <!-- Service Page Functionality -->
+    <script src="js/services.js"></script>
+
+</body>
+
+</html>

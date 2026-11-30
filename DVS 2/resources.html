@@ -1,0 +1,1548 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore Minnesota DVS document checklists, frequently asked questions and visit preparation resources.">
+
+    <title>Resources & Help | MN DVS Prototype</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- ==========================================
+             PAGE HEADER
+        =========================================== -->
+
+        <section class="page-header">
+
+            <div class="container">
+
+                <nav aria-label="Breadcrumb">
+
+                    <ol class="breadcrumb">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="breadcrumb-item active"
+                            aria-current="page">
+                            Resources
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+                <h1>Resources & help</h1>
+
+                <p class="mb-0">
+                    Find answers, prepare your documents and
+                    plan your next DVS visit with confidence.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             QUICK NAVIGATION
+        =========================================== -->
+
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>How can we help you?</h2>
+
+                    <p>
+                        Explore resources for your driver
+                        and vehicle needs.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-sm-6 col-lg-3">
+
+                        <article class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-clipboard-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">Document checklists</h3>
+
+                            <p>
+                                Find out what documents you may
+                                need for your selected service.
+                            </p>
+
+                            <a href="#checklists"
+                               class="service-link">
+
+                                Prepare documents
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3">
+
+                        <article class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-question-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">Common questions</h3>
+
+                            <p>
+                                Find answers about appointments,
+                                services and office visits.
+                            </p>
+
+                            <a href="#faq"
+                               class="service-link">
+
+                                Browse questions
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3">
+
+                        <article class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-file-earmark-text"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">Forms & manuals</h3>
+
+                            <p>
+                                Find official driver manuals,
+                                document requirements and
+                                application resources.
+                            </p>
+
+                            <a href="#forms"
+                               class="service-link">
+
+                                Explore resources
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3">
+
+                        <article class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-universal-access"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">Accessibility</h3>
+
+                            <p>
+                                Learn about accommodations,
+                                language assistance and support.
+                            </p>
+
+                            <a href="#accessibility"
+                               class="service-link">
+
+                                Find assistance
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             DOCUMENT CHECKLISTS
+        =========================================== -->
+
+        <section id="checklists"
+                 class="section-padding bg-white"
+                 aria-labelledby="checklists-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="checklists-heading">
+                        Prepare your documents
+                    </h2>
+
+                    <p>
+                        Select a service to create a
+                        service-specific document preparation
+                        checklist.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-8">
+
+                        <div class="content-panel">
+
+                            <label for="resource-service-select"
+                                   class="form-label">
+
+                                Which service are you preparing for?
+
+                            </label>
+
+                            <select id="resource-service-select"
+                                    class="form-select mb-3"
+                                    aria-describedby="resource-service-help">
+
+                                <option value="">
+                                    Select a service
+                                </option>
+
+                            </select>
+
+                            <p id="resource-service-help"
+                               class="form-text">
+
+                                Requirements vary depending on
+                                your selected service and
+                                individual circumstances.
+
+                            </p>
+
+                            <div id="resource-checklist-placeholder"
+                                 class="empty-state mt-4">
+
+                                <i class="bi bi-clipboard fs-1"
+                                   aria-hidden="true"></i>
+
+                                <h3 class="h5 mt-3">
+                                    Select a service to get started
+                                </h3>
+
+                                <p class="mb-0">
+                                    Your document preparation
+                                    checklist will appear here.
+                                </p>
+
+                            </div>
+
+                            <div id="resource-checklist-content"
+                                 class="mt-4"
+                                 hidden>
+
+                                <hr>
+
+                                <h3 id="resource-checklist-title"
+                                    class="h4">
+                                </h3>
+
+                                <p id="resource-checklist-description"
+                                   class="text-muted">
+                                </p>
+
+                                <div class="d-flex
+                                            flex-wrap
+                                            justify-content-between
+                                            align-items-center
+                                            gap-2 mb-2">
+
+                                    <strong class="small">
+                                        Preparation progress
+                                    </strong>
+
+                                    <span id="resource-checklist-count"
+                                          class="small"
+                                          aria-live="polite"
+                                          aria-atomic="true">
+
+                                        0 of 0 items ready
+
+                                    </span>
+
+                                </div>
+
+                                <div id="resource-checklist-progress"
+                                     class="progress mb-4"
+                                     role="progressbar"
+                                     aria-label="Document preparation progress"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100"
+                                     aria-valuenow="0">
+
+                                    <div id="resource-progress-bar"
+                                         class="progress-bar bg-success"
+                                         style="width: 0%">
+                                    </div>
+
+                                </div>
+
+                                <fieldset>
+
+                                    <legend class="h6 mb-3">
+                                        Document checklist
+                                    </legend>
+
+                                    <p class="small text-muted">
+
+                                        Mark each applicable item
+                                        when you have reviewed
+                                        or prepared it.
+
+                                    </p>
+
+                                    <div id="resource-document-list"
+                                         class="document-checklist">
+                                    </div>
+
+                                </fieldset>
+
+                                <div id="resource-checklist-complete"
+                                     class="success-box mt-4"
+                                     role="status"
+                                     hidden>
+
+                                    <i class="bi bi-check-circle me-2"
+                                       aria-hidden="true"></i>
+
+                                    <strong>
+                                        All checklist items marked ready!
+                                    </strong>
+
+                                    <p class="mb-0 mt-2">
+
+                                        Your checklist is complete.
+                                        Confirm that your documents
+                                        meet official requirements
+                                        before visiting an office.
+
+                                    </p>
+
+                                </div>
+
+                                <div id="resource-checklist-notes"
+                                     class="info-box mt-4"
+                                     hidden>
+                                </div>
+
+                                <div class="d-flex flex-wrap
+                                            gap-2 mt-4 no-print">
+
+                                    <button type="button"
+                                            id="reset-resource-checklist"
+                                            class="btn btn-outline-primary">
+
+                                        <i class="bi bi-arrow-counterclockwise me-1"
+                                           aria-hidden="true"></i>
+
+                                        Reset checklist
+
+                                    </button>
+
+                                    <button type="button"
+                                            id="print-resource-checklist"
+                                            class="btn btn-outline-primary">
+
+                                        <i class="bi bi-printer me-1"
+                                           aria-hidden="true"></i>
+
+                                        Print checklist
+
+                                    </button>
+
+                                    <a id="resource-service-link"
+                                       class="btn btn-primary"
+                                       hidden>
+
+                                        View service details
+
+                                        <i class="bi bi-arrow-right ms-1"
+                                           aria-hidden="true"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <aside class="col-lg-4">
+
+                        <div class="content-panel mb-4">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-lightbulb"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Document preparation tips
+                            </h3>
+
+                            <ul class="resource-list">
+
+                                <li>
+                                    Review the requirements for
+                                    your specific service.
+                                </li>
+
+                                <li>
+                                    Bring original or certified
+                                    documents when required.
+                                </li>
+
+                                <li>
+                                    Verify that residency documents
+                                    meet applicable requirements.
+                                </li>
+
+                                <li>
+                                    Check applicable fees and
+                                    accepted payment methods.
+                                </li>
+
+                                <li>
+                                    Confirm office hours and
+                                    service availability
+                                    before visiting.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <div class="content-panel">
+
+                            <h3 class="h5">
+
+                                <i class="bi bi-shield-check me-2"
+                                   aria-hidden="true"></i>
+
+                                Your privacy
+
+                            </h3>
+
+                            <p>
+
+                                Checklist progress is saved locally
+                                in your browser when browser
+                                storage is available.
+
+                            </p>
+
+                            <p>
+
+                                Progress is shared within the same
+                                browser and is not private to an
+                                individual demonstration account.
+
+                            </p>
+
+                            <p class="mb-0">
+
+                                Never enter or upload identification
+                                documents, Social Security numbers,
+                                payment details or other sensitive
+                                information to this prototype.
+
+                            </p>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             FREQUENTLY ASKED QUESTIONS
+        =========================================== -->
+
+        <section id="faq"
+                 class="section-padding"
+                 aria-labelledby="faq-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="faq-heading">
+                        Frequently asked questions
+                    </h2>
+
+                    <p>
+
+                        Find answers to common questions
+                        about DVS services and visit planning.
+
+                    </p>
+
+                </div>
+
+                <div class="content-panel mb-4">
+
+                    <div class="row g-3">
+
+                        <div class="col-md-8">
+
+                            <label for="faq-search"
+                                   class="form-label">
+
+                                Search frequently asked questions
+
+                            </label>
+
+                            <div class="input-group">
+
+                                <span class="input-group-text">
+
+                                    <i class="bi bi-search"
+                                       aria-hidden="true"></i>
+
+                                </span>
+
+                                <input type="search"
+                                       id="faq-search"
+                                       class="form-control"
+                                       placeholder="Search REAL ID, appointments, documents..."
+                                       autocomplete="off">
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <label for="faq-category"
+                                   class="form-label">
+
+                                Category
+
+                            </label>
+
+                            <select id="faq-category"
+                                    class="form-select">
+
+                                <option value="all">
+                                    All categories
+                                </option>
+
+                                <option value="appointments">
+                                    Appointments
+                                </option>
+
+                                <option value="licenses">
+                                    Licenses & IDs
+                                </option>
+
+                                <option value="vehicles">
+                                    Vehicle services
+                                </option>
+
+                                <option value="locations">
+                                    Office locations
+                                </option>
+
+                                <option value="general">
+                                    General information
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex flex-wrap
+                                justify-content-between
+                                align-items-center gap-2 mt-3">
+
+                        <span id="faq-results-count"
+                              class="small text-muted"
+                              aria-live="polite"
+                              aria-atomic="true">
+                        </span>
+
+                        <button type="button"
+                                id="clear-faq-search"
+                                class="btn btn-sm btn-outline-primary">
+
+                            Clear filters
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div id="faq-list"
+                     class="accordion">
+                </div>
+
+                <div id="faq-empty-state"
+                     class="empty-state"
+                     hidden>
+
+                    <i class="bi bi-search fs-1"
+                       aria-hidden="true"></i>
+
+                    <h3 class="h5 mt-3">
+                        No matching questions
+                    </h3>
+
+                    <p>
+                        Try a different keyword or category.
+                    </p>
+
+                    <button type="button"
+                            id="reset-faq-filters"
+                            class="btn btn-outline-primary">
+
+                        Show all questions
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             FIRST-TIME DRIVER GUIDE
+        =========================================== -->
+
+        <section id="first-time-drivers"
+                 class="section-padding bg-white"
+                 aria-labelledby="first-time-drivers-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="first-time-drivers-heading">
+                        Getting your first driver's license
+                    </h2>
+
+                    <p>
+
+                        Understand the general process before
+                        starting your licensing journey.
+
+                    </p>
+
+                </div>
+
+                <div class="info-box mb-4">
+
+                    <i class="bi bi-info-circle me-2"
+                       aria-hidden="true"></i>
+
+                    Requirements vary by age, driving experience
+                    and eligibility. Verify the official Minnesota
+                    licensing requirements for your circumstances.
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-book"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <span class="small text-muted">
+                                Step 1
+                            </span>
+
+                            <h3 class="h5">
+                                Study and prepare
+                            </h3>
+
+                            <p>
+
+                                Review the Minnesota driver's manual
+                                and applicable driver education
+                                requirements.
+
+                            </p>
+
+                            <a href="#driver-manual-resource"
+                               class="service-link">
+
+                                Find the driver's manual
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-pencil-square"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <span class="small text-muted">
+                                Step 2
+                            </span>
+
+                            <h3 class="h5">
+                                Knowledge test
+                            </h3>
+
+                            <p>
+
+                                Prepare for the required knowledge
+                                test and instruction permit process.
+                                Use the official DVS portal to
+                                review testing options.
+
+                            </p>
+
+                            <a href="https://drive.mn.gov/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="service-link">
+
+                                Official testing services
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-car-front"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <span class="small text-muted">
+                                Step 3
+                            </span>
+
+                            <h3 class="h5">
+                                Practice driving
+                            </h3>
+
+                            <p>
+
+                                Complete the supervised driving
+                                and practice requirements that
+                                apply to you.
+
+                            </p>
+
+                            <a href="#driver-manual-resource"
+                               class="service-link">
+
+                                Review driver resources
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-calendar-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <span class="small text-muted">
+                                Step 4
+                            </span>
+
+                            <h3 class="h5">
+                                Road test
+                            </h3>
+
+                            <p>
+
+                                Review road test requirements,
+                                find a compatible exam station
+                                and practice scheduling an
+                                appointment.
+
+                            </p>
+
+                            <a href="licenses.html?service=road-test"
+                               class="service-link">
+
+                                View road test requirements
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             FORMS, MANUALS AND OFFICIAL RESOURCES
+        =========================================== -->
+
+        <section id="forms"
+                 class="section-padding"
+                 aria-labelledby="forms-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="forms-heading">
+                        Forms, manuals & official resources
+                    </h2>
+
+                    <p>
+
+                        Review service requirements and access
+                        relevant official government documents
+                        and application resources.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Driver Manual -->
+
+                    <div class="col-md-6">
+
+                        <article id="driver-manual-resource"
+                                 class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-book"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Minnesota driver's manual
+                            </h3>
+
+                            <p>
+
+                                Study driving laws, road signs,
+                                safe driving practices and
+                                licensing requirements using
+                                the official Class D driver's manual.
+
+                            </p>
+
+                            <a href="https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-english.pdf"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="service-link">
+
+                                Read the driver's manual (PDF)
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- License and ID Documents -->
+
+                    <div class="col-md-6">
+
+                        <article class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-person-vcard"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                License and ID documents
+                            </h3>
+
+                            <p>
+
+                                Review identification requirements
+                                for license renewal, replacement
+                                and REAL ID applications.
+
+                            </p>
+
+                            <div class="d-flex flex-column
+                                        align-items-start gap-2">
+
+                                <a href="licenses.html"
+                                   class="service-link">
+
+                                    View license and ID requirements
+
+                                    <i class="bi bi-arrow-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                </a>
+
+                                <a href="https://assets.dps.mn.gov/files/dvs/dvs-real-id-document-requirements.pdf?v=1786133866"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="service-link">
+
+                                    Official REAL ID document guide (PDF)
+
+                                    <i class="bi bi-box-arrow-up-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                    <span class="visually-hidden">
+                                        (opens in a new tab)
+                                    </span>
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Vehicle Resources -->
+
+                    <div class="col-md-6">
+
+                        <article class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-file-earmark-text"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Vehicle documents and applications
+                            </h3>
+
+                            <p>
+
+                                Learn about documents associated
+                                with vehicle registration,
+                                ownership transfers, license plates
+                                and disability parking certificates.
+
+                            </p>
+
+                            <div class="d-flex flex-column
+                                        align-items-start gap-2">
+
+                                <a href="vehicles.html"
+                                   class="service-link">
+
+                                    View vehicle requirements
+
+                                    <i class="bi bi-arrow-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                </a>
+
+                                <a href="https://dps.mn.gov/divisions/dvs/vehicle/disability-parking-certificates"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="service-link">
+
+                                    Disability parking application and requirements
+
+                                    <i class="bi bi-box-arrow-up-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                    <span class="visually-hidden">
+                                        (opens in a new tab)
+                                    </span>
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Official Online Services -->
+
+                    <div class="col-md-6">
+
+                        <article class="resource-card h-100">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-globe"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Official online services
+                            </h3>
+
+                            <p>
+
+                                Access the official Minnesota DVS
+                                portal for eligible transactions,
+                                application preparation and
+                                appointment scheduling.
+
+                            </p>
+
+                            <a href="https://drive.mn.gov/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="service-link">
+
+                                Visit official DVS portal
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mt-4">
+
+                    <i class="bi bi-info-circle me-2"
+                       aria-hidden="true"></i>
+
+                    Official applications, payments and
+                    government transactions must be completed
+                    through authorized Minnesota DVS channels.
+                    Transactions and appointments within this
+                    prototype are demonstrations only.
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             ACCESSIBILITY AND LANGUAGE ASSISTANCE
+        =========================================== -->
+
+        <section id="accessibility"
+                 class="section-padding bg-white"
+                 aria-labelledby="accessibility-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="accessibility-heading">
+                        Accessibility & language assistance
+                    </h2>
+
+                    <p>
+
+                        Prepare for your visit and find
+                        information about available assistance.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-universal-access"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Accessibility accommodations
+                            </h3>
+
+                            <p>
+
+                                Contact your selected office
+                                before visiting to discuss
+                                accommodation requests and
+                                accessibility needs.
+
+                            </p>
+
+                            <ul class="resource-list">
+
+                                <li>
+                                    Accessible entrances and facilities
+                                </li>
+
+                                <li>
+                                    Mobility assistance
+                                </li>
+
+                                <li>
+                                    Communication accommodations
+                                </li>
+
+                                <li>
+                                    Testing accommodation requests
+                                </li>
+
+                            </ul>
+
+                            <p class="small text-muted">
+
+                                Available accommodations may
+                                vary by office and service.
+
+                            </p>
+
+                            <a href="locations.html"
+                               class="btn btn-outline-primary">
+
+                                Find office contact information
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-translate"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Language assistance
+                            </h3>
+
+                            <p>
+
+                                Ask the appropriate DVS office
+                                about language support, translated
+                                materials and interpretation options.
+
+                            </p>
+
+                            <ul class="resource-list">
+
+                                <li>
+                                    Language assistance inquiries
+                                </li>
+
+                                <li>
+                                    Translated information availability
+                                </li>
+
+                                <li>
+                                    Knowledge test language options
+                                </li>
+
+                                <li>
+                                    Communication support
+                                </li>
+
+                            </ul>
+
+                            <p class="small text-muted">
+
+                                Confirm available language services
+                                before scheduling or visiting.
+
+                            </p>
+
+                            <a href="locations.html"
+                               class="btn btn-outline-primary">
+
+                                Contact an office
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="content-panel mt-4">
+
+                    <h3 class="h5">
+                        Using this website
+                    </h3>
+
+                    <p>
+
+                        This prototype is designed to support
+                        accessible navigation and different
+                        screen sizes.
+
+                    </p>
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+
+                            <i class="bi bi-keyboard me-2"
+                               aria-hidden="true"></i>
+
+                            Keyboard navigation
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <i class="bi bi-phone me-2"
+                               aria-hidden="true"></i>
+
+                            Responsive mobile layouts
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <i class="bi bi-fonts me-2"
+                               aria-hidden="true"></i>
+
+                            Clear headings and readable text
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <i class="bi bi-check2-square me-2"
+                               aria-hidden="true"></i>
+
+                            Labeled forms and controls
+
+                        </div>
+
+                    </div>
+
+                    <p class="small text-muted mt-3 mb-0">
+
+                        Accessibility features are design goals
+                        of this prototype and remain subject
+                        to usability and accessibility testing.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             CONTINUE PLANNING
+        =========================================== -->
+
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Ready to plan your visit?
+                    </h2>
+
+                    <p>
+
+                        Continue exploring services or
+                        schedule a demonstration appointment.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+
+                        <article class="service-card h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-person-vcard"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Find a service
+                            </h3>
+
+                            <p>
+
+                                Review requirements and
+                                available driver and vehicle
+                                service options.
+
+                            </p>
+
+                            <div class="d-flex flex-wrap gap-2">
+
+                                <a href="licenses.html"
+                                   class="btn btn-outline-primary">
+
+                                    Licenses & IDs
+
+                                </a>
+
+                                <a href="vehicles.html"
+                                   class="btn btn-outline-primary">
+
+                                    Vehicles
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="service-card h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-geo-alt"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Compare offices
+                            </h3>
+
+                            <p>
+
+                                Find office locations, hours
+                                and simulated wait times.
+
+                            </p>
+
+                            <a href="locations.html"
+                               class="btn btn-outline-primary">
+
+                                Find an office
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="service-card h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-calendar-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">
+                                Schedule an appointment
+                            </h3>
+
+                            <p>
+
+                                Select a service, compatible
+                                office and demonstration
+                                appointment time.
+
+                            </p>
+
+                            <a href="appointments.html"
+                               class="btn btn-primary">
+
+                                Schedule appointment
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="js/data.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/resources.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,786 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Create a demonstration My DVS account.">
+
+    <title>Create Account | My DVS Account</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- Page Header -->
+
+        <section class="page-header">
+
+            <div class="container">
+
+                <nav aria-label="Breadcrumb">
+
+                    <ol class="breadcrumb">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="breadcrumb-item">
+                            <a href="login.html">My DVS Account</a>
+                        </li>
+
+                        <li class="breadcrumb-item active"
+                            aria-current="page">
+                            Create account
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+                <h1>Create your My DVS account</h1>
+
+                <p class="mb-0">
+                    Access personalized services and manage your
+                    DVS visit preparation in one place.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Registration Section -->
+
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="row justify-content-center g-4">
+
+                    <!-- Registration Form -->
+
+                    <div class="col-lg-7">
+
+                        <div class="content-panel">
+
+                            <div class="text-center mb-4">
+
+                                <div class="service-icon mx-auto mb-3">
+
+                                    <i class="bi bi-person-plus"
+                                       aria-hidden="true"></i>
+
+                                </div>
+
+                                <h2 class="h3">Create an account</h2>
+
+                                <p class="text-muted mb-0">
+                                    Get started with your demonstration
+                                    My DVS account.
+                                </p>
+
+                            </div>
+
+                            <!-- Academic Notice -->
+
+                            <div class="info-box mb-4">
+
+                                <div class="d-flex align-items-start gap-3">
+
+                                    <i class="bi bi-info-circle"
+                                       aria-hidden="true"></i>
+
+                                    <div>
+
+                                        <strong>
+                                            Demonstration registration
+                                        </strong>
+
+                                        <p class="small mb-0 mt-1">
+
+                                            This is an unofficial academic
+                                            prototype. Use fictional names,
+                                            email addresses and passwords.
+
+                                            Do not provide real government
+                                            account information.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div id="register-feedback"
+                                 class="alert alert-danger"
+                                 role="alert"
+                                 hidden>
+                            </div>
+
+                            <form id="register-form"
+                                  method="post">
+
+                                <p class="small text-muted mb-4">
+                                    All fields are required.
+                                </p>
+
+                                <!-- Personal Information -->
+
+                                <h3 class="h5 mb-3">
+                                    Account information
+                                </h3>
+
+                                <div class="row g-3 mb-4">
+
+                                    <div class="col-md-6">
+
+                                        <label for="register-first-name"
+                                               class="form-label">
+
+                                            Demo first name
+
+                                        </label>
+
+                                        <input type="text"
+                                               id="register-first-name"
+                                               name="firstName"
+                                               class="form-control"
+                                               placeholder="Alex"
+                                               autocomplete="off"
+                                               maxlength="50"
+                                               required>
+
+                                    </div>
+
+                                    <div class="col-md-6">
+
+                                        <label for="register-last-name"
+                                               class="form-label">
+
+                                            Demo last name
+
+                                        </label>
+
+                                        <input type="text"
+                                               id="register-last-name"
+                                               name="lastName"
+                                               class="form-control"
+                                               placeholder="Taylor"
+                                               autocomplete="off"
+                                               maxlength="50"
+                                               required>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Email -->
+
+                                <div class="mb-4">
+
+                                    <label for="register-email"
+                                           class="form-label">
+
+                                        Demo email address
+
+                                    </label>
+
+                                    <input type="email"
+                                           id="register-email"
+                                           name="email"
+                                           class="form-control"
+                                           placeholder="alex@example.com"
+                                           autocomplete="off"
+                                           maxlength="254"
+                                           aria-describedby="register-email-help"
+                                           required>
+
+                                    <div id="register-email-help"
+                                         class="form-text">
+
+                                        Use a fictional email address.
+                                        No verification email will be sent.
+
+                                    </div>
+
+                                </div>
+
+                                <hr class="my-4">
+
+                                <!-- Password Section -->
+
+                                <h3 class="h5 mb-3">
+                                    Create your demo password
+                                </h3>
+
+                                <div class="mb-3">
+
+                                    <label for="register-password"
+                                           class="form-label">
+
+                                        Demo password
+
+                                    </label>
+
+                                    <div class="input-group">
+
+                                        <input type="password"
+                                               id="register-password"
+                                               name="password"
+                                               class="form-control"
+                                               placeholder="Create a demo password"
+                                               autocomplete="off"
+                                               minlength="8"
+                                               maxlength="128"
+                                               aria-describedby="password-requirements"
+                                               required>
+
+                                        <button type="button"
+                                                id="toggle-register-password"
+                                                class="btn btn-outline-primary"
+                                                aria-label="Show password"
+                                                aria-pressed="false">
+
+                                            <i class="bi bi-eye"
+                                               aria-hidden="true"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Password Requirements -->
+
+                                <div id="password-requirements"
+                                     class="info-box mb-4">
+
+                                    <strong class="small">
+                                        Password requirements
+                                    </strong>
+
+                                    <ul class="list-unstyled small mb-0 mt-2">
+
+                                        <li id="password-length"
+                                            class="mb-2">
+
+                                            <i class="bi bi-circle me-2"
+                                               aria-hidden="true"></i>
+
+                                            At least 8 characters
+
+                                        </li>
+
+                                        <li id="password-uppercase"
+                                            class="mb-2">
+
+                                            <i class="bi bi-circle me-2"
+                                               aria-hidden="true"></i>
+
+                                            At least one uppercase letter
+
+                                        </li>
+
+                                        <li id="password-lowercase"
+                                            class="mb-2">
+
+                                            <i class="bi bi-circle me-2"
+                                               aria-hidden="true"></i>
+
+                                            At least one lowercase letter
+
+                                        </li>
+
+                                        <li id="password-number">
+
+                                            <i class="bi bi-circle me-2"
+                                               aria-hidden="true"></i>
+
+                                            At least one number
+
+                                        </li>
+
+                                    </ul>
+
+                                </div>
+
+                                <!-- Confirm Password -->
+
+                                <div class="mb-4">
+
+                                    <label for="register-confirm-password"
+                                           class="form-label">
+
+                                        Confirm demo password
+
+                                    </label>
+
+                                    <div class="input-group">
+
+                                        <input type="password"
+                                               id="register-confirm-password"
+                                               name="confirmPassword"
+                                               class="form-control"
+                                               placeholder="Re-enter your demo password"
+                                               autocomplete="off"
+                                               maxlength="128"
+                                               aria-describedby="password-match-feedback"
+                                               required>
+
+                                        <button type="button"
+                                                id="toggle-confirm-password"
+                                                class="btn btn-outline-primary"
+                                                aria-label="Show confirmation password"
+                                                aria-pressed="false">
+
+                                            <i class="bi bi-eye"
+                                               aria-hidden="true"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                    <div id="password-match-feedback"
+                                         class="form-text"
+                                         aria-live="polite">
+
+                                        Both passwords must match.
+
+                                    </div>
+
+                                </div>
+
+                                <hr class="my-4">
+
+                                <!-- Privacy Acknowledgment -->
+
+                                <h3 class="h5 mb-3">
+                                    Privacy acknowledgment
+                                </h3>
+
+                                <div class="warning-box mb-4">
+
+                                    <div class="d-flex align-items-start gap-3">
+
+                                        <i class="bi bi-shield-exclamation"
+                                           aria-hidden="true"></i>
+
+                                        <div>
+
+                                            <strong>
+                                                Protect your personal information
+                                            </strong>
+
+                                            <p class="small mb-0 mt-2">
+
+                                                This prototype is not connected
+                                                to Minnesota DVS. Account
+                                                information is stored locally
+                                                in your browser.
+
+                                                Do not use real passwords,
+                                                driver's license numbers,
+                                                Social Security numbers or
+                                                other sensitive information.
+
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="form-check mb-4">
+
+                                    <input type="checkbox"
+                                           id="register-consent"
+                                           name="consent"
+                                           class="form-check-input"
+                                           required>
+
+                                    <label for="register-consent"
+                                           class="form-check-label">
+
+                                        I understand that this is an academic
+                                        demonstration and agree to use
+                                        fictional account information only.
+
+                                    </label>
+
+                                </div>
+
+                                <!-- Submit -->
+
+                                <div class="d-grid">
+
+                                    <button type="submit"
+                                            id="register-submit"
+                                            class="btn btn-primary">
+
+                                        <i class="bi bi-person-plus me-2"
+                                           aria-hidden="true"></i>
+
+                                        Create demo account
+
+                                    </button>
+
+                                </div>
+
+                            </form>
+
+                            <hr class="my-4">
+
+                            <!-- Login Navigation -->
+
+                            <div class="text-center">
+
+                                <h3 class="h6">
+                                    Already have an account?
+                                </h3>
+
+                                <p class="small text-muted">
+
+                                    Sign in to access your existing
+                                    demonstration account.
+
+                                </p>
+
+                                <a href="login.html"
+                                   class="btn btn-outline-primary">
+
+                                    Sign in
+
+                                    <i class="bi bi-arrow-right ms-2"
+                                       aria-hidden="true"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                        <div class="text-center mt-4">
+
+                            <a href="index.html"
+                               class="service-link">
+
+                                <i class="bi bi-arrow-left me-2"
+                                   aria-hidden="true"></i>
+
+                                Continue without an account
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Sidebar -->
+
+                    <aside class="col-lg-4"
+                           aria-label="Account information">
+
+                        <!-- Account Benefits -->
+
+                        <div class="content-panel mb-4">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-person-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h2 class="h5 mb-3">
+                                Benefits of a My DVS account
+                            </h2>
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-calendar-check fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+                                        Appointment management
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        Access your saved demonstration
+                                        appointments and manage your plans.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <hr class="my-1">
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-clipboard-check fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+                                        Document preparation
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        Review personalized checklists
+                                        and preparation progress.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <hr class="my-1">
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-laptop fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+                                        Online services
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        Explore simulated driver and
+                                        vehicle service transactions.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <hr class="my-1">
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-clock-history fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+                                        Transaction history
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        Review your completed
+                                        demonstration transactions.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Example Account -->
+
+                        <div class="content-panel mb-4">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-lightbulb"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h2 class="h5">
+                                Example account information
+                            </h2>
+
+                            <p class="small text-muted">
+
+                                You can use fictional information
+                                like the following when testing.
+
+                            </p>
+
+                            <div class="py-2">
+
+                                <span class="small text-muted">
+                                    First name
+                                </span>
+
+                                <p class="fw-semibold mb-0">
+                                    Alex
+                                </p>
+
+                            </div>
+
+                            <hr class="my-2">
+
+                            <div class="py-2">
+
+                                <span class="small text-muted">
+                                    Last name
+                                </span>
+
+                                <p class="fw-semibold mb-0">
+                                    Taylor
+                                </p>
+
+                            </div>
+
+                            <hr class="my-2">
+
+                            <div class="py-2">
+
+                                <span class="small text-muted">
+                                    Demo email
+                                </span>
+
+                                <p class="fw-semibold mb-0 text-break">
+                                    alex@example.com
+                                </p>
+
+                            </div>
+
+                            <hr class="my-2">
+
+                            <div class="py-2">
+
+                                <span class="small text-muted">
+                                    Demo password
+                                </span>
+
+                                <p class="fw-semibold mb-0">
+                                    DemoPass123
+                                </p>
+
+                            </div>
+
+                            <div class="simulation-note mt-3">
+
+                                These are example values for
+                                demonstration purposes only.
+
+                            </div>
+
+                        </div>
+
+                        <!-- Guest Access -->
+
+                        <div class="content-panel mb-4">
+
+                            <h2 class="h5">
+
+                                <i class="bi bi-person me-2"
+                                   aria-hidden="true"></i>
+
+                                Is an account required?
+
+                            </h2>
+
+                            <p>
+
+                                No. You can browse services, compare
+                                offices, prepare documents and schedule
+                                demonstration appointments as a guest.
+
+                            </p>
+
+                            <a href="index.html"
+                               class="btn btn-outline-primary">
+
+                                Continue as a guest
+
+                            </a>
+
+                        </div>
+
+                        <!-- Help -->
+
+                        <div class="content-panel">
+
+                            <h2 class="h5">
+
+                                <i class="bi bi-question-circle me-2"
+                                   aria-hidden="true"></i>
+
+                                Need help?
+
+                            </h2>
+
+                            <p>
+
+                                Find answers to common questions
+                                and explore available assistance.
+
+                            </p>
+
+                            <a href="resources.html"
+                               class="service-link">
+
+                                Visit Resources & Help
+
+                                <i class="bi bi-arrow-right ms-1"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+
+    <div id="site-footer"></div>
+
+    <!-- JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

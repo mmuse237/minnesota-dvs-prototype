@@ -1,0 +1,639 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Sign in to your demonstration My DVS account.">
+
+    <title>Sign In | My DVS Account</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- Page Header -->
+
+        <section class="page-header">
+
+            <div class="container">
+
+                <nav aria-label="Breadcrumb">
+
+                    <ol class="breadcrumb">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="breadcrumb-item active"
+                            aria-current="page">
+
+                            My DVS Account
+
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+                <h1>My DVS account</h1>
+
+                <p class="mb-0">
+                    Manage your appointments, prepare for your visit
+                    and explore online services.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Login Section -->
+
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="row justify-content-center g-4">
+
+                    <!-- Login Form -->
+
+                    <div class="col-lg-6 col-md-8">
+
+                        <div class="content-panel">
+
+                            <div class="text-center mb-4">
+
+                                <div class="service-icon mx-auto mb-3">
+
+                                    <i class="bi bi-person-circle"
+                                       aria-hidden="true"></i>
+
+                                </div>
+
+                                <h2 class="h3">Welcome to My DVS</h2>
+
+                                <p class="text-muted">
+
+                                    Sign in to access your demonstration account.
+
+                                </p>
+
+                            </div>
+
+                            <!-- Academic Notice -->
+
+                            <div class="info-box mb-4">
+
+                                <div class="d-flex align-items-start gap-2">
+
+                                    <i class="bi bi-info-circle"
+                                       aria-hidden="true"></i>
+
+                                    <div>
+
+                                        <strong>Demonstration account</strong>
+
+                                        <p class="small mb-0 mt-1">
+
+                                            This is an unofficial academic prototype.
+                                            Use fictional credentials only.
+                                            Do not enter your real government
+                                            account information or passwords.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Login Feedback -->
+
+                            <div id="login-feedback"
+                                 class="alert alert-danger"
+                                 role="alert"
+                                 hidden>
+                            </div>
+
+                            <!-- Sign In Form -->
+
+                            <form id="login-form">
+
+                                <!-- Email -->
+
+                                <div class="mb-4">
+
+                                    <label for="login-email"
+                                           class="form-label">
+
+                                        Demo email address
+
+                                    </label>
+
+                                    <input type="email"
+                                           id="login-email"
+                                           name="email"
+                                           class="form-control"
+                                           placeholder="name@example.com"
+                                           autocomplete="off"
+                                           maxlength="254"
+                                           required>
+
+                                    <div class="form-text">
+
+                                        Use the fictional email associated
+                                        with your demonstration account.
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Password -->
+
+                                <div class="mb-4">
+
+                                    <label for="login-password"
+                                           class="form-label">
+
+                                        Demo password
+
+                                    </label>
+
+                                    <div class="input-group">
+
+                                        <input type="password"
+                                               id="login-password"
+                                               name="password"
+                                               class="form-control"
+                                               placeholder="Enter demo password"
+                                               autocomplete="off"
+                                               maxlength="128"
+                                               required>
+
+                                        <button type="button"
+                                                id="toggle-login-password"
+                                                class="btn btn-outline-primary"
+                                                aria-label="Show password"
+                                                aria-pressed="false">
+
+                                            <i class="bi bi-eye"
+                                               aria-hidden="true"></i>
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- Submit -->
+
+                                <div class="d-grid">
+
+                                    <button type="submit"
+                                            id="login-submit"
+                                            class="btn btn-primary">
+
+                                        Sign in
+
+                                        <i class="bi bi-arrow-right ms-2"
+                                           aria-hidden="true"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </form>
+
+                            <!-- Demo Access -->
+
+                            <div class="d-flex align-items-center gap-3 my-4">
+
+                                <hr class="flex-grow-1">
+
+                                <span class="small text-muted">OR</span>
+
+                                <hr class="flex-grow-1">
+
+                            </div>
+
+                            <div class="d-grid">
+
+                                <button type="button"
+                                        id="demo-login"
+                                        class="btn btn-outline-primary">
+
+                                    <i class="bi bi-person-check me-2"
+                                       aria-hidden="true"></i>
+
+                                    Try demo account
+
+                                </button>
+
+                            </div>
+
+                            <p class="small text-muted text-center mt-3">
+
+                                Explore the account features without
+                                creating an account.
+
+                            </p>
+
+                            <hr class="my-4">
+
+                            <!-- Registration -->
+
+                            <div class="text-center">
+
+                                <h3 class="h6">New to My DVS?</h3>
+
+                                <p class="small text-muted">
+
+                                    Create a demonstration account to
+                                    explore the personalized experience.
+
+                                </p>
+
+                                <a href="register.html"
+                                   class="btn btn-outline-primary">
+
+                                    Create an account
+
+                                    <i class="bi bi-arrow-right ms-2"
+                                       aria-hidden="true"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Guest Navigation -->
+
+                        <div class="text-center mt-4">
+
+                            <a href="index.html"
+                               class="service-link">
+
+                                <i class="bi bi-arrow-left me-2"
+                                   aria-hidden="true"></i>
+
+                                Continue without signing in
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Account Benefits -->
+
+                    <aside class="col-lg-4"
+                           aria-label="Account benefits">
+
+                        <div class="content-panel mb-4">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-person-vcard"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h2 class="h5 mb-3">
+
+                                What can you do with My DVS?
+
+                            </h2>
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-calendar-check fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+
+                                        Manage appointments
+
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        View, schedule, reschedule
+                                        or cancel demonstration appointments.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <hr class="my-1">
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-clipboard-check fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+
+                                        Prepare your documents
+
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        Access document checklists
+                                        and track your preparation progress.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <hr class="my-1">
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-laptop fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+
+                                        Explore online services
+
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        Experience simulated digital
+                                        driver and vehicle transactions.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <hr class="my-1">
+
+                            <div class="d-flex align-items-start gap-3 py-3">
+
+                                <i class="bi bi-clock-history fs-4 text-primary"
+                                   aria-hidden="true"></i>
+
+                                <div>
+
+                                    <h3 class="h6 mb-1">
+
+                                        Review account activity
+
+                                    </h3>
+
+                                    <p class="small text-muted mb-0">
+
+                                        Review your demonstration
+                                        transaction history.
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Privacy -->
+
+                        <div class="content-panel mb-4">
+
+                            <div class="service-icon mb-3">
+
+                                <i class="bi bi-shield-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h2 class="h5">Privacy and security</h2>
+
+                            <p>
+
+                                This academic prototype uses local
+                                browser storage to demonstrate account
+                                functionality.
+
+                            </p>
+
+                            <p class="small text-muted mb-0">
+
+                                It is not a secure government
+                                authentication system. Account data
+                                is not submitted to Minnesota DVS.
+
+                            </p>
+
+                        </div>
+
+                        <!-- Assistance -->
+
+                        <div class="content-panel">
+
+                            <h2 class="h5">
+
+                                <i class="bi bi-question-circle me-2"
+                                   aria-hidden="true"></i>
+
+                                Need assistance?
+
+                            </h2>
+
+                            <p>
+
+                                Explore frequently asked questions,
+                                document requirements and visit
+                                preparation resources.
+
+                            </p>
+
+                            <a href="resources.html"
+                               class="service-link">
+
+                                Visit Resources & Help
+
+                                <i class="bi bi-arrow-right ms-1"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Guest Services -->
+
+        <section class="section-padding bg-white">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>No account? No problem.</h2>
+
+                    <p>
+
+                        You can still explore these services
+                        without signing in.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+
+                        <article class="service-card h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-person-vcard"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">Licenses & IDs</h3>
+
+                            <p>
+
+                                Explore license renewal,
+                                REAL ID and driver requirements.
+
+                            </p>
+
+                            <a href="licenses.html"
+                               class="btn btn-outline-primary">
+
+                                View services
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="service-card h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-geo-alt"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">Find an office</h3>
+
+                            <p>
+
+                                Compare office locations,
+                                services and simulated wait times.
+
+                            </p>
+
+                            <a href="locations.html"
+                               class="btn btn-outline-primary">
+
+                                Explore locations
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="service-card h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-calendar-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3 class="h5">Appointments</h3>
+
+                            <p>
+
+                                Schedule a demonstration appointment
+                                without creating an account.
+
+                            </p>
+
+                            <a href="appointments.html"
+                               class="btn btn-outline-primary">
+
+                                Schedule appointment
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+
+    <div id="site-footer"></div>
+
+    <!-- JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore Minnesota vehicle registration, title transfers, license plates and disability parking services. Unofficial academic prototype.">
+
+    <title>Vehicles | Minnesota DVS Prototype</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body data-service-category="vehicles">
+
+    <!-- Shared Header -->
+    <div id="site-header"></div>
+
+    <noscript>
+        <div class="alert alert-warning m-3">
+
+            Please enable JavaScript to explore vehicle
+            services and interactive document checklists.
+
+            <a href="https://dps.mn.gov/divisions/dvs">
+                Visit the official Minnesota DVS website.
+            </a>
+
+        </div>
+    </noscript>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- ==========================================
+             PAGE HEADER
+        =========================================== -->
+
+        <section class="page-header">
+
+            <div class="container">
+
+                <nav aria-label="Breadcrumb">
+
+                    <ol class="breadcrumb">
+
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li class="breadcrumb-item active"
+                            aria-current="page">
+
+                            Vehicles
+
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-9">
+
+                        <h1>Vehicle Services</h1>
+
+                        <p class="mb-0">
+
+                            Renew your vehicle registration,
+                            transfer ownership, explore license
+                            plate services and prepare the
+                            documents needed for your transaction.
+
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-3 d-none d-lg-block text-end">
+
+                        <i class="bi bi-car-front display-3"
+                           aria-hidden="true"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             SERVICE AVAILABILITY GUIDE
+        =========================================== -->
+
+        <section class="pt-4"
+                 aria-labelledby="availability-heading">
+
+            <div class="container">
+
+                <div class="content-panel">
+
+                    <h2 id="availability-heading"
+                        class="h5">
+
+                        Understand your service options
+
+                    </h2>
+
+                    <p class="text-muted">
+
+                        Review the service labels to determine
+                        which transaction methods are available.
+
+                    </p>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+
+                            <span class="status-badge status-online">
+
+                                <i class="bi bi-globe"
+                                   aria-hidden="true"></i>
+
+                                Online options available
+
+                            </span>
+
+                            <p class="small mb-0 mt-2">
+
+                                Eligible transactions can be
+                                completed online through an
+                                official service provider.
+
+                            </p>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <span class="status-badge status-online">
+
+                                <i class="bi bi-arrow-left-right"
+                                   aria-hidden="true"></i>
+
+                                Multiple service options
+
+                            </span>
+
+                            <p class="small mb-0 mt-2">
+
+                                Online, mail, drop-off or
+                                in-person options may be
+                                available depending on the
+                                transaction and service provider.
+
+                            </p>
+
+                        </div>
+
+                        <div class="col-md-4">
+
+                            <span class="status-badge status-in-person">
+
+                                <i class="bi bi-building"
+                                   aria-hidden="true"></i>
+
+                                In-person service
+
+                            </span>
+
+                            <p class="small mb-0 mt-2">
+
+                                Certain transactions require
+                                visiting an authorized motor
+                                vehicle office.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             SERVICE SELECTION AND DETAILS
+        =========================================== -->
+
+        <section class="section-padding"
+                 aria-labelledby="services-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="services-heading">
+                        What service do you need?
+                    </h2>
+
+                    <p>
+
+                        Select a vehicle service to review
+                        its requirements, application process
+                        and available next steps.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Service Selection Sidebar -->
+
+                    <div class="col-lg-4">
+
+                        <aside class="content-panel"
+                               aria-labelledby="service-menu-heading">
+
+                            <h3 id="service-menu-heading"
+                                class="h5 mb-3">
+
+                                Vehicle services
+
+                            </h3>
+
+                            <!-- Generated by services.js -->
+
+                            <div
+                                id="service-list"
+                                class="list-group"
+                                aria-label="Available vehicle services">
+                            </div>
+
+                            <hr class="my-4">
+
+                            <div class="small">
+
+                                <h4 class="h6">
+
+                                    <i class="bi bi-info-circle me-1"
+                                       aria-hidden="true"></i>
+
+                                    Need another service?
+
+                                </h4>
+
+                                <p class="text-muted">
+
+                                    Additional motor vehicle
+                                    transactions are available
+                                    through the official
+                                    Minnesota DVS website.
+
+                                </p>
+
+                                <a
+                                    href="https://dps.mn.gov/divisions/dvs"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Official DVS website
+
+                                    <i class="bi bi-box-arrow-up-right"
+                                       aria-hidden="true"></i>
+
+                                    <span class="visually-hidden">
+                                        (opens in a new tab)
+                                    </span>
+
+                                </a>
+
+                            </div>
+
+                        </aside>
+
+                        <!-- Quick Links -->
+
+                        <div class="content-panel mt-4">
+
+                            <h3 class="h5">
+                                Quick links
+                            </h3>
+
+                            <div class="d-grid gap-2 mt-3">
+
+                                <a
+                                    href="locations.html"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-geo-alt me-2"
+                                       aria-hidden="true"></i>
+
+                                    Find a motor vehicle office
+
+                                </a>
+
+                                <a
+                                    href="appointments.html"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-calendar-plus me-2"
+                                       aria-hidden="true"></i>
+
+                                    Schedule demo appointment
+
+                                </a>
+
+                                <a
+                                    href="resources.html#checklists"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-list-check me-2"
+                                       aria-hidden="true"></i>
+
+                                    Document checklists
+
+                                </a>
+
+                                <a
+                                    href="https://drive.mn.gov"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-outline-primary text-start">
+
+                                    <i class="bi bi-globe me-2"
+                                       aria-hidden="true"></i>
+
+                                    Official online services
+
+                                    <i class="bi bi-box-arrow-up-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                    <span class="visually-hidden">
+                                        (opens in a new tab)
+                                    </span>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Selected Service Details -->
+
+                    <div class="col-lg-8">
+
+                        <section
+                            id="service-details"
+                            class="content-panel"
+                            aria-label="Selected vehicle service information"
+                            tabindex="-1">
+
+                            <!-- Generated by services.js -->
+
+                            <div class="empty-state">
+
+                                <div class="service-icon mx-auto">
+
+                                    <i class="bi bi-car-front"
+                                       aria-hidden="true"></i>
+
+                                </div>
+
+                                <h3>Select a service</h3>
+
+                                <p>
+
+                                    Choose a vehicle service
+                                    to view its application
+                                    instructions, document
+                                    requirements and service
+                                    options.
+
+                                </p>
+
+                            </div>
+
+                        </section>
+
+                        <!-- Dynamic Feedback -->
+
+                        <div
+                            id="service-feedback"
+                            class="mt-3"
+                            role="status"
+                            hidden>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             VEHICLE REGISTRATION RENEWAL
+        =========================================== -->
+
+        <section class="section-padding bg-white border-top border-bottom"
+                 aria-labelledby="renewal-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="renewal-heading">
+                        Renew your vehicle registration
+                    </h2>
+
+                    <p>
+
+                        Choose an available renewal method
+                        that works best for you.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Online Renewal -->
+
+                    <div class="col-lg-4">
+
+                        <article class="service-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-laptop"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Renew online</h3>
+
+                            <span class="status-badge status-online">
+
+                                Online options available
+
+                            </span>
+
+                            <p>
+
+                                Eligible vehicle owners can
+                                renew their registration
+                                through the official Minnesota
+                                DVS online service.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        No office visit for
+                                        eligible transactions
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Prepare renewal and
+                                        insurance information
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Complete payment through
+                                        the official service
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="https://drive.mn.gov"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-primary">
+
+                                Official online renewal
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- In-Person Renewal -->
+
+                    <div class="col-lg-4">
+
+                        <article class="service-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-building"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Renew in person</h3>
+
+                            <span class="status-badge status-in-person">
+
+                                Office visit
+
+                            </span>
+
+                            <p>
+
+                                Visit a motor vehicle office
+                                that provides registration
+                                renewal services.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Assistance from office staff
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Bring renewal and
+                                        insurance information
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Check office hours and
+                                        accepted payment methods
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="locations.html?service=registration-renewal"
+                                class="btn btn-outline-primary">
+
+                                Find a compatible office
+
+                                <i class="bi bi-arrow-right ms-1"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Mail and Drop-Off Renewal -->
+
+                    <div class="col-lg-4">
+
+                        <article class="service-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-envelope"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Mail or drop-off</h3>
+
+                            <span class="status-badge status-online">
+
+                                Where available
+
+                            </span>
+
+                            <p>
+
+                                Some local service providers,
+                                including Hennepin County,
+                                offer mail or drop-off
+                                registration renewal options.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-3">
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Follow the provider's
+                                        published instructions
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Include required renewal
+                                        and insurance information
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+                                        Allow for processing
+                                        and delivery time
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="https://www.hennepincounty.gov/services/licenses-certificates/vehicle/license-tabs"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-primary">
+
+                                County renewal instructions
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mb-0">
+
+                    <div class="d-flex align-items-start gap-3">
+
+                        <i class="bi bi-info-circle fs-5"
+                           aria-hidden="true"></i>
+
+                        <div>
+
+                            <strong>
+                                Prepare your insurance information
+                            </strong>
+
+                            <p class="mb-0">
+
+                                Minnesota vehicle registration
+                                renewal requires applicable
+                                insurance information. Have
+                                your insurance company name,
+                                policy number and policy
+                                expiration date available
+                                when completing the official
+                                transaction.
+
+                                Do not enter this information
+                                into our academic prototype.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             BUYING OR SELLING A VEHICLE
+        =========================================== -->
+
+        <section class="section-padding"
+                 aria-labelledby="ownership-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="ownership-heading">
+                        Buying or selling a vehicle
+                    </h2>
+
+                    <p>
+
+                        Understand the responsibilities
+                        involved in transferring vehicle
+                        ownership.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Buyer Responsibilities -->
+
+                    <div class="col-md-6">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-cart-check"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>For vehicle buyers</h3>
+
+                            <p class="text-muted">
+
+                                Prepare the necessary documents
+                                to transfer ownership into
+                                your name.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-4">
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Obtain a properly
+                                        completed vehicle title.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Review any existing liens
+                                        and obtain a lien release
+                                        when required.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Prepare applicable
+                                        insurance and vehicle
+                                        information.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Complete the title
+                                        transfer and pay
+                                        applicable taxes and fees.
+
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="vehicles.html?service=title-transfer"
+                                class="btn btn-primary">
+
+                                View title transfer requirements
+
+                                <i class="bi bi-arrow-right ms-1"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Seller Responsibilities -->
+
+                    <div class="col-md-6">
+
+                        <article class="content-panel h-100">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-cash-coin"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>For vehicle sellers</h3>
+
+                            <p class="text-muted">
+
+                                Complete the required ownership
+                                transfer responsibilities
+                                when selling your vehicle.
+
+                            </p>
+
+                            <ul class="list-unstyled mb-4">
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Complete and sign the
+                                        appropriate sections
+                                        of the vehicle title.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Provide required
+                                        odometer disclosures
+                                        when applicable.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Provide required lien
+                                        release documentation
+                                        when applicable.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Complete applicable
+                                        seller reporting through
+                                        the official DVS service.
+
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                            <a
+                                href="https://drive.mn.gov"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-outline-primary">
+
+                                Official vehicle sale services
+
+                                <i class="bi bi-box-arrow-up-right ms-1"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mb-0">
+
+                    <i class="bi bi-info-circle me-2"
+                       aria-hidden="true"></i>
+
+                    Title transfer requirements vary by
+                    vehicle type, ownership circumstances
+                    and applicable exemptions. Review
+                    official instructions before completing
+                    your transaction.
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             NEW MINNESOTA RESIDENTS
+        =========================================== -->
+
+        <section class="section-padding bg-white border-top border-bottom"
+                 aria-labelledby="resident-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="resident-heading">
+                        New to Minnesota?
+                    </h2>
+
+                    <p>
+
+                        Prepare to register your vehicle
+                        and update your driving credentials
+                        after establishing residency.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+
+                        <article class="resource-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-1-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Gather ownership documents</h3>
+
+                            <p>
+
+                                Prepare your out-of-state
+                                vehicle title or other
+                                applicable ownership and
+                                registration documents.
+
+                            </p>
+
+                            <a
+                                href="vehicles.html?service=vehicle-registration"
+                                class="service-link">
+
+                                Registration requirements
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="resource-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-2-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Prepare insurance information</h3>
+
+                            <p>
+
+                                Confirm that your vehicle
+                                meets applicable Minnesota
+                                insurance requirements
+                                before registration.
+
+                            </p>
+
+                            <a
+                                href="https://dps.mn.gov/divisions/dvs"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="service-link">
+
+                                Official vehicle information
+
+                                <i class="bi bi-box-arrow-up-right"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="resource-card">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-3-circle"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Complete your registration</h3>
+
+                            <p>
+
+                                Review registration deadlines,
+                                applicable taxes and fees,
+                                and find a motor vehicle office
+                                that supports your transaction.
+
+                            </p>
+
+                            <a
+                                href="locations.html?service=vehicle-registration"
+                                class="service-link">
+
+                                Find a registration office
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <div class="info-box mb-0">
+
+                    <div class="d-flex align-items-start gap-3">
+
+                        <i class="bi bi-person-vcard fs-5"
+                           aria-hidden="true"></i>
+
+                        <div>
+
+                            <strong>
+                                Remember your driver's license
+                            </strong>
+
+                            <p class="mb-2">
+
+                                New residents should also review
+                                Minnesota driver's license
+                                application requirements and
+                                applicable deadlines.
+
+                            </p>
+
+                            <a href="licenses.html">
+
+                                Explore license and ID services
+
+                                <i class="bi bi-arrow-right ms-1"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             ADDITIONAL VEHICLE SERVICES
+        =========================================== -->
+
+        <section class="section-padding"
+                 aria-labelledby="additional-heading">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2 id="additional-heading">
+                        Additional vehicle services
+                    </h2>
+
+                    <p>
+
+                        Find official information for
+                        specialized vehicle transactions.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Specialty Plates -->
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-card-text"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Specialty license plates</h3>
+
+                            <p>
+
+                                Explore specialized and
+                                personalized license plate
+                                options and applicable
+                                eligibility requirements.
+
+                            </p>
+
+                            <a
+                                href="vehicles.html?service=license-plates"
+                                class="service-link">
+
+                                License plate services
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Disability Parking -->
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-universal-access"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Disability parking</h3>
+
+                            <p>
+
+                                Review eligibility and
+                                application requirements
+                                for disability parking
+                                certificates.
+
+                            </p>
+
+                            <a
+                                href="vehicles.html?service=disability-permit"
+                                class="service-link">
+
+                                Certificate requirements
+
+                                <i class="bi bi-arrow-right"
+                                   aria-hidden="true"></i>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Duplicate Title -->
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-file-earmark-text"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Duplicate vehicle title</h3>
+
+                            <p>
+
+                                Find official instructions
+                                for replacing a lost,
+                                damaged or unavailable
+                                Minnesota vehicle title.
+
+                            </p>
+
+                            <a
+                                href="https://drive.mn.gov"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="service-link">
+
+                                Official title services
+
+                                <i class="bi bi-box-arrow-up-right"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <!-- Other Vehicle Types -->
+
+                    <div class="col-md-6 col-lg-3">
+
+                        <article class="resource-card">
+
+                            <div class="resource-icon">
+
+                                <i class="bi bi-truck"
+                                   aria-hidden="true"></i>
+
+                            </div>
+
+                            <h3>Other vehicle types</h3>
+
+                            <p>
+
+                                Find information about
+                                motorcycles, trailers,
+                                commercial vehicles and
+                                other registration categories.
+
+                            </p>
+
+                            <a
+                                href="https://dps.mn.gov/divisions/dvs"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="service-link">
+
+                                Official vehicle services
+
+                                <i class="bi bi-box-arrow-up-right"
+                                   aria-hidden="true"></i>
+
+                                <span class="visually-hidden">
+                                    (opens in a new tab)
+                                </span>
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             BEFORE YOUR VISIT
+        =========================================== -->
+
+        <section class="pb-5"
+                 aria-labelledby="prepare-heading">
+
+            <div class="container">
+
+                <div class="content-panel">
+
+                    <div class="row align-items-center g-4">
+
+                        <div class="col-lg-8">
+
+                            <h2 id="prepare-heading">
+
+                                Before visiting a motor vehicle office
+
+                            </h2>
+
+                            <ul class="list-unstyled mb-0">
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Review the requirements
+                                        for your selected
+                                        vehicle transaction.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Gather required ownership,
+                                        registration and insurance
+                                        information.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2 mb-3">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Confirm that your chosen
+                                        office provides the
+                                        required service.
+
+                                    </span>
+
+                                </li>
+
+                                <li class="d-flex gap-2">
+
+                                    <i class="bi bi-check-circle text-success"
+                                       aria-hidden="true"></i>
+
+                                    <span>
+
+                                        Verify current taxes,
+                                        fees, office hours and
+                                        accepted payment methods.
+
+                                    </span>
+
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <div class="col-lg-4">
+
+                            <div class="d-grid gap-3">
+
+                                <a
+                                    href="locations.html"
+                                    class="btn btn-primary">
+
+                                    <i class="bi bi-geo-alt me-2"
+                                       aria-hidden="true"></i>
+
+                                    Find an office
+
+                                </a>
+
+                                <a
+                                    href="resources.html#checklists"
+                                    class="btn btn-outline-primary">
+
+                                    <i class="bi bi-list-check me-2"
+                                       aria-hidden="true"></i>
+
+                                    Review document checklists
+
+                                </a>
+
+                                <a
+                                    href="https://drive.mn.gov"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-outline-primary">
+
+                                    Official DVS portal
+
+                                    <i class="bi bi-box-arrow-up-right ms-1"
+                                       aria-hidden="true"></i>
+
+                                    <span class="visually-hidden">
+                                        (opens in a new tab)
+                                    </span>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+             INFORMATION ACCURACY NOTICE
+        =========================================== -->
+
+        <section class="pb-4">
+
+            <div class="container">
+
+                <div class="simulation-note">
+
+                    <i class="bi bi-info-circle me-1"
+                       aria-hidden="true"></i>
+
+                    This academic prototype provides
+                    summarized vehicle service information
+                    based on published government resources.
+                    Verify current requirements, fees and
+                    transaction options with the official
+                    service provider. No payments or actual
+                    vehicle transactions are processed here.
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <div id="site-footer"></div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Centralized DVS Data -->
+    <script src="js/data.js"></script>
+
+    <!-- Shared Website Functionality -->
+    <script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+
+    <!-- Service Page Functionality -->
+    <script src="js/services.js"></script>
+
+</body>
+
+</html>
