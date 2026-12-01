@@ -1317,7 +1317,7 @@
 
             result = {
 
-                label: "Online preparation available",
+                label: "Online & in-person",
 
                 className: "status-hybrid",
 
@@ -1329,7 +1329,7 @@
 
             result = {
 
-                label: "Multiple service options",
+                label: "Multiple options (check requirements)",
 
                 className: "status-online",
 
@@ -1341,7 +1341,7 @@
 
             result = {
 
-                label: "Online options available",
+                label: "Online available",
 
                 className: "status-online",
 
@@ -1359,7 +1359,7 @@
 
             result = {
 
-                label: "In-person service",
+                label: "In-person visit required",
 
                 className: "status-in-person",
 

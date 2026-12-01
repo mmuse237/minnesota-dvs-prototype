@@ -1044,3 +1044,22 @@ button, input, select, textarea {
         padding: 0 !important;
     }
 }
+
+/* Compact homepage and in-page navigation */
+.compact-home .section-padding { padding: 28px 0; }
+.compact-home .section-heading { margin-bottom: 16px; }
+.quick-action { display:flex; align-items:center; gap:.75rem; padding:.85rem 1rem; min-height:52px; border:1px solid #cbd5e1; border-radius:.5rem; background:#fff; color:#003865; font-weight:600; text-decoration:none; }
+.quick-action:hover { background:#edf4fa; text-decoration:underline; }
+.quick-more { padding: .8rem 1rem; }
+.quick-more summary { cursor:pointer; color:#003865; }
+.page-jump { display:flex; flex-wrap:wrap; gap:.5rem 1rem; align-items:center; padding-top:1rem; padding-bottom:.5rem; }
+.page-jump a { padding:.35rem 0; text-decoration:underline; }
+.page-jump ~ section [id] { scroll-margin-top: 100px; }
+@media(max-width:576px) {
+ .compact-home .hero { padding:24px 16px; }
+ .compact-home .section-padding { padding:22px 0; }
+ .compact-home .service-card,.compact-home .content-panel { padding:16px; }
+ .section-padding { padding:28px 0; }
+ .section-heading { margin-bottom:16px; }
+ .page-jump { gap:.25rem .85rem; }
+}

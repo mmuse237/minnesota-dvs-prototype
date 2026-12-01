@@ -119,7 +119,7 @@ const SERVICE_TYPES = {
 
     online: {
 
-        label: "Online options available",
+        label: "Online available",
 
         className: "status-online",
 
@@ -130,7 +130,7 @@ const SERVICE_TYPES = {
 
     inPerson: {
 
-        label: "In-person service",
+        label: "In-person visit required",
 
         className: "status-in-person",
 
@@ -141,7 +141,7 @@ const SERVICE_TYPES = {
 
     hybrid: {
 
-        label: "Online preparation available",
+        label: "Online & in-person",
 
         className: "status-hybrid",
 
@@ -152,7 +152,7 @@ const SERVICE_TYPES = {
 
     multiple: {
 
-        label: "Multiple service options",
+        label: "Multiple options (check requirements)",
 
         className: "status-online",
 
