@@ -1,104 +1,56 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Plan and schedule a simulated Minnesota DVS appointment.">
-
-    <title>Schedule an Appointment | MN DVS Prototype</title>
-
-    <!-- Bootstrap CSS -->
-
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
-    <!-- Bootstrap Icons -->
-
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
-        rel="stylesheet">
-
-    <!-- Custom CSS -->
-
-    <link rel="stylesheet" href="css/style.css">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Plan and schedule a simulated Minnesota DVS appointment." name="description"/>
+<title>Schedule an Appointment | MN DVS Prototype</title>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<!-- Custom CSS -->
+<link href="css/style.css" rel="stylesheet"/>
 </head>
-
 <body>
-
-    <!-- Shared Header -->
-
-    <div id="site-header"></div>
-
-    <main id="main-content" tabindex="-1">
-
-        <!-- Page Header -->
-
-        <section class="page-header">
-
-            <div class="container">
-
-                <nav aria-label="Breadcrumb">
-
-                    <ol class="breadcrumb">
-
-                        <li class="breadcrumb-item">
-
-                            <a href="index.html">Home</a>
-
-                        </li>
-
-                        <li class="breadcrumb-item active"
-                            aria-current="page">
+<!-- Shared Header -->
+<div id="site-header"></div>
+<main id="main-content" tabindex="-1">
+<!-- Page Header -->
+<section class="page-header">
+<div class="container">
+<nav aria-label="Breadcrumb">
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a href="index.html">Home</a>
+</li>
+<li aria-current="page" class="breadcrumb-item active">
 
                             Appointments
 
                         </li>
-
-                    </ol>
-
-                </nav>
-
-                <h1>Schedule an appointment</h1>
-
-                <p class="mb-0">
+</ol>
+</nav>
+<h1>Schedule an appointment</h1>
+<p class="mb-0">
 
                     Choose your service, find a compatible office
                     and select a convenient appointment time.
 
                 </p>
-
-            </div>
-
-        </section>
-
-        <!-- Appointment Scheduling -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <!-- Simulation Notice -->
-
-                <div class="info-box mb-4">
-
-                    <div class="d-flex align-items-start gap-3">
-
-                        <i class="bi bi-info-circle fs-4"
-                           aria-hidden="true"></i>
-
-                        <div>
-
-                            <strong>Demonstration appointment system</strong>
-
-                            <p class="mb-0 mt-1">
+</div>
+</section>
+<!-- Appointment Scheduling -->
+<section class="section-padding">
+<div class="container">
+<!-- Simulation Notice -->
+<div class="info-box mb-4">
+<div class="d-flex align-items-start gap-3">
+<i aria-hidden="true" class="bi bi-info-circle fs-4"></i>
+<div>
+<strong>Demonstration appointment system</strong>
+<p class="mb-0 mt-1">
 
                                 This academic prototype allows you
                                 to explore the appointment scheduling
@@ -107,543 +59,294 @@
                                 appointment will be created.
 
                             </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <div class="row g-4">
-
-                    <!-- Main Appointment Form -->
-
-                    <div class="col-lg-8">
-
-                        <div class="content-panel">
-
-                            <!-- Appointment Progress -->
-
-                            <nav aria-label="Appointment progress">
-
-                                <ol class="stepper list-unstyled"
-                                    id="appointment-stepper">
-
-                                    <li class="step active"
-                                        data-step="1"
-                                        aria-current="step">
-
-                                        <span class="step-number">
+</div>
+</div>
+</div>
+<div class="row g-4">
+<!-- Main Appointment Form -->
+<div class="col-lg-8">
+<div class="content-panel">
+<!-- Appointment Progress -->
+<nav aria-label="Appointment progress">
+<ol class="stepper list-unstyled" id="appointment-stepper">
+<li aria-current="step" class="step active" data-step="1">
+<span class="step-number">
                                             1
                                         </span>
-
-                                        <span class="step-label">
+<span class="step-label">
                                             Service
                                         </span>
-
-                                    </li>
-
-                                    <li class="step" data-step="2">
-
-                                        <span class="step-number">
+</li>
+<li class="step" data-step="2">
+<span class="step-number">
                                             2
                                         </span>
-
-                                        <span class="step-label">
+<span class="step-label">
                                             Office
                                         </span>
-
-                                    </li>
-
-                                    <li class="step" data-step="3">
-
-                                        <span class="step-number">
+</li>
+<li class="step" data-step="3">
+<span class="step-number">
                                             3
                                         </span>
-
-                                        <span class="step-label">
-                                            Date & Time
+<span class="step-label">
+                                            Date &amp; Time
                                         </span>
-
-                                    </li>
-
-                                    <li class="step" data-step="4">
-
-                                        <span class="step-number">
+</li>
+<li class="step" data-step="4">
+<span class="step-number">
                                             4
                                         </span>
-
-                                        <span class="step-label">
+<span class="step-label">
                                             Review
                                         </span>
-
-                                    </li>
-
-                                </ol>
-
-                            </nav>
-
-                            <hr class="my-4">
-
-                            <!-- Current Step Indicator -->
-
-                            <p class="small text-muted mb-3"
-                               id="appointment-step-status"
-                               aria-live="polite">
+</li>
+</ol>
+</nav>
+<hr class="my-4"/>
+<!-- Current Step Indicator -->
+<p aria-live="polite" class="small text-muted mb-3" id="appointment-step-status">
 
                                 Step 1 of 4
 
                             </p>
-
-                            <!-- Form Feedback -->
-
-                            <div id="appointment-feedback"
-                                 role="alert"
-                                 hidden>
-
-                            </div>
-
-                            <form id="appointment-form" novalidate>
-
-                                <!-- ==========================
+<!-- Form Feedback -->
+<div hidden="" id="appointment-feedback" role="alert">
+</div>
+<form id="appointment-form" novalidate="">
+<!-- ==========================
                                      STEP 1: SELECT SERVICE
                                 =========================== -->
-
-                                <section
-                                    class="appointment-panel"
-                                    id="appointment-step-1"
-                                    aria-labelledby="step-1-heading">
-
-                                    <h2 class="h3"
-                                        id="step-1-heading"
-                                        tabindex="-1">
+<section aria-labelledby="step-1-heading" class="appointment-panel" id="appointment-step-1">
+<h2 class="h3" id="step-1-heading" tabindex="-1">
 
                                         Select your service
 
                                     </h2>
-
-                                    <p class="text-muted">
+<p class="text-muted">
 
                                         What would you like to
                                         accomplish during your visit?
 
                                     </p>
-
-                                    <fieldset>
-
-                                        <legend class="h6 mb-3">
+<fieldset>
+<legend class="h6 mb-3">
 
                                             Available appointment services
 
                                         </legend>
-
-                                        <div
-                                            id="appointment-service-list"
-                                            class="d-grid gap-3">
-
-                                            <p class="text-muted">
+<div class="d-grid gap-3" id="appointment-service-list">
+<p class="text-muted">
 
                                                 Loading appointment services...
 
                                             </p>
-
-                                        </div>
-
-                                    </fieldset>
-
-                                    <!-- Service Information -->
-
-                                    <div
-                                        id="appointment-service-details"
-                                        class="info-box mt-4"
-                                        hidden>
-
-                                    </div>
-
-                                    <div
-                                        id="service-selection-error"
-                                        class="error-message mt-3"
-                                        role="alert">
-
-                                    </div>
-
-                                    <div class="appointment-actions
-                                                d-flex flex-wrap
-                                                justify-content-between
-                                                gap-3 mt-4">
-
-                                        <a href="index.html"
-                                           class="btn btn-outline-primary">
-
-                                            <i class="bi bi-arrow-left me-2"
-                                               aria-hidden="true"></i>
+</div>
+</fieldset>
+<!-- Service Information -->
+<div class="info-box mt-4" hidden="" id="appointment-service-details">
+</div>
+<div class="error-message mt-3" id="service-selection-error" role="alert">
+</div>
+<div class="appointment-actions d-flex flex-wrap justify-content-between gap-3 mt-4">
+<a class="btn btn-outline-primary" href="index.html">
+<i aria-hidden="true" class="bi bi-arrow-left me-2"></i>
 
                                             Back to home
 
                                         </a>
-
-                                        <button
-                                            type="button"
-                                            class="btn btn-primary"
-                                            data-next-step="2">
+<button class="btn btn-primary" data-next-step="2" type="button">
 
                                             Continue to office selection
 
-                                            <i class="bi bi-arrow-right ms-2"
-                                               aria-hidden="true"></i>
-
-                                        </button>
-
-                                    </div>
-
-                                </section>
-
-                                <!-- ==========================
+                                            <i aria-hidden="true" class="bi bi-arrow-right ms-2"></i>
+</button>
+</div>
+</section>
+<!-- ==========================
                                      STEP 2: SELECT OFFICE
                                 =========================== -->
-
-                                <section
-                                    class="appointment-panel"
-                                    id="appointment-step-2"
-                                    aria-labelledby="step-2-heading"
-                                    hidden>
-
-                                    <h2 class="h3"
-                                        id="step-2-heading"
-                                        tabindex="-1">
+<section aria-labelledby="step-2-heading" class="appointment-panel" hidden="" id="appointment-step-2">
+<h2 class="h3" id="step-2-heading" tabindex="-1">
 
                                         Choose an office
 
                                     </h2>
-
-                                    <p class="text-muted">
+<p class="text-muted">
 
                                         Select an office that provides
                                         your requested service.
 
                                     </p>
-
-                                    <div
-                                        id="selected-service-summary"
-                                        class="info-box mb-4">
-
-                                    </div>
-
-                                    <!-- Office Search -->
-
-                                    <div class="mb-3">
-
-                                        <label
-                                            for="appointment-office-search"
-                                            class="form-label">
+<div class="info-box mb-4" id="selected-service-summary">
+</div>
+<!-- Office Search -->
+<div class="mb-3">
+<label class="form-label" for="appointment-office-search">
 
                                             Search compatible offices
 
                                         </label>
-
-                                        <div class="input-group">
-
-                                            <span class="input-group-text">
-
-                                                <i class="bi bi-search"
-                                                   aria-hidden="true"></i>
-
-                                            </span>
-
-                                            <input
-                                                type="search"
-                                                class="form-control"
-                                                id="appointment-office-search"
-                                                placeholder="e.g. Bloomington or 55431">
-
-                                        </div>
-
-                                        <div class="form-text">
+<div class="input-group">
+<span class="input-group-text">
+<i aria-hidden="true" class="bi bi-search"></i>
+</span>
+<input class="form-control" id="appointment-office-search" placeholder="e.g. Bloomington or 55431" type="search"/>
+</div>
+<div class="form-text">
 
                                             Search by office name,
                                             city or ZIP code.
 
                                         </div>
-
-                                    </div>
-
-                                    <!-- Office Sorting -->
-
-                                    <div class="mb-4">
-
-                                        <label
-                                            for="appointment-office-sort"
-                                            class="form-label">
+</div>
+<!-- Office Sorting -->
+<div class="mb-4">
+<label class="form-label" for="appointment-office-sort">
 
                                             Sort offices by
 
                                         </label>
-
-                                        <select
-                                            class="form-select"
-                                            id="appointment-office-sort">
-
-                                            <option value="wait">
+<select class="form-select" id="appointment-office-sort">
+<option value="wait">
 
                                                 Shortest simulated wait
 
                                             </option>
-
-                                            <option value="name">
+<option value="name">
 
                                                 Office name
 
                                             </option>
-
-                                            <option value="city">
+<option value="city">
 
                                                 City
 
                                             </option>
-
-                                        </select>
-
-                                    </div>
-
-                                    <fieldset>
-
-                                        <legend class="h6 mb-3">
+</select>
+</div>
+<fieldset>
+<legend class="h6 mb-3">
 
                                             Compatible office locations
 
                                         </legend>
-
-                                        <p
-                                            id="appointment-office-count"
-                                            class="small text-muted"
-                                            aria-live="polite">
-
-                                        </p>
-
-                                        <div
-                                            id="appointment-office-list"
-                                            class="d-grid gap-3">
-
-                                        </div>
-
-                                    </fieldset>
-
-                                    <div
-                                        id="appointment-office-empty"
-                                        class="empty-state mt-3"
-                                        hidden>
-
-                                        <i class="bi bi-building fs-2"
-                                           aria-hidden="true"></i>
-
-                                        <h3 class="h5 mt-3">
+<p aria-live="polite" class="small text-muted" id="appointment-office-count">
+</p>
+<div class="d-grid gap-3" id="appointment-office-list">
+</div>
+</fieldset>
+<div class="empty-state mt-3" hidden="" id="appointment-office-empty">
+<i aria-hidden="true" class="bi bi-building fs-2"></i>
+<h3 class="h5 mt-3">
 
                                             No matching offices
 
                                         </h3>
-
-                                        <p>
+<p>
 
                                             Try a different city or ZIP code,
                                             or select another service.
 
                                         </p>
-
-                                        <button
-                                            type="button"
-                                            class="btn btn-outline-primary"
-                                            id="clear-appointment-office-search">
+<button class="btn btn-outline-primary" id="clear-appointment-office-search" type="button">
 
                                             Clear office search
 
                                         </button>
-
-                                    </div>
-
-                                    <div
-                                        id="office-selection-error"
-                                        class="error-message mt-3"
-                                        role="alert">
-
-                                    </div>
-
-                                    <div class="appointment-actions
-                                                d-flex flex-wrap
-                                                justify-content-between
-                                                gap-3 mt-4">
-
-                                        <button
-                                            type="button"
-                                            class="btn btn-outline-primary"
-                                            data-back-step="1">
-
-                                            <i class="bi bi-arrow-left me-2"
-                                               aria-hidden="true"></i>
+</div>
+<div class="error-message mt-3" id="office-selection-error" role="alert">
+</div>
+<div class="appointment-actions d-flex flex-wrap justify-content-between gap-3 mt-4">
+<button class="btn btn-outline-primary" data-back-step="1" type="button">
+<i aria-hidden="true" class="bi bi-arrow-left me-2"></i>
 
                                             Back
 
                                         </button>
+<button class="btn btn-primary" data-next-step="3" type="button">
 
-                                        <button
-                                            type="button"
-                                            class="btn btn-primary"
-                                            data-next-step="3">
+                                            Continue to date &amp; time
 
-                                            Continue to date & time
-
-                                            <i class="bi bi-arrow-right ms-2"
-                                               aria-hidden="true"></i>
-
-                                        </button>
-
-                                    </div>
-
-                                </section>
-
-                                <!-- ==========================
+                                            <i aria-hidden="true" class="bi bi-arrow-right ms-2"></i>
+</button>
+</div>
+</section>
+<!-- ==========================
                                      STEP 3: DATE AND TIME
                                 =========================== -->
-
-                                <section
-                                    class="appointment-panel"
-                                    id="appointment-step-3"
-                                    aria-labelledby="step-3-heading"
-                                    hidden>
-
-                                    <h2 class="h3"
-                                        id="step-3-heading"
-                                        tabindex="-1">
+<section aria-labelledby="step-3-heading" class="appointment-panel" hidden="" id="appointment-step-3">
+<h2 class="h3" id="step-3-heading" tabindex="-1">
 
                                         Select a date and time
 
                                     </h2>
-
-                                    <p class="text-muted">
+<p class="text-muted">
 
                                         Choose a convenient date and
                                         an available demonstration
                                         appointment time.
 
                                     </p>
-
-                                    <div
-                                        id="selected-office-summary"
-                                        class="info-box mb-4">
-
-                                    </div>
-
-                                    <!-- Date Selection -->
-
-                                    <div class="mb-4">
-
-                                        <label
-                                            for="appointment-date"
-                                            class="form-label">
+<div class="info-box mb-4" id="selected-office-summary">
+</div>
+<!-- Date Selection -->
+<div class="mb-4">
+<label class="form-label" for="appointment-date">
 
                                             Appointment date
 
-                                            <span class="text-danger"
-                                                  aria-hidden="true">*</span>
+                                            <span aria-hidden="true" class="text-danger">*</span>
+</label>
+<input aria-describedby="appointment-date-help" class="form-control" id="appointment-date" name="appointment-date" required="" type="date"/>
+<div class="form-text" id="appointment-date-help">
 
-                                        </label>
-
-                                        <input
-                                            type="date"
-                                            class="form-control"
-                                            id="appointment-date"
-                                            name="appointment-date"
-                                            aria-describedby="appointment-date-help"
-                                            required>
-
-                                        <div
-                                            id="appointment-date-help"
-                                            class="form-text">
-
-                                            Choose a future date with
-                                            simulated appointment availability.
+                                            Choose today or a future weekday. Only remaining simulated slots within office hours are offered (Central Time).
 
                                         </div>
-
-                                        <div
-                                            id="date-selection-error"
-                                            class="error-message"
-                                            role="alert">
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- Time Selection -->
-
-                                    <fieldset>
-
-                                        <legend class="h5 mb-3">
+<div class="error-message" id="date-selection-error" role="alert">
+</div>
+</div>
+<!-- Time Selection -->
+<fieldset>
+<legend class="h5 mb-3">
 
                                             Available appointment times
 
                                         </legend>
-
-                                        <div class="d-flex flex-wrap
-                                                    gap-3 small mb-3">
-
-                                            <span>
-
-                                                <i class="bi bi-circle text-success me-1"
-                                                   aria-hidden="true"></i>
+<div class="d-flex flex-wrap gap-3 small mb-3">
+<span>
+<i aria-hidden="true" class="bi bi-circle text-success me-1"></i>
 
                                                 Available
 
                                             </span>
-
-                                            <span>
-
-                                                <i class="bi bi-circle-fill text-primary me-1"
-                                                   aria-hidden="true"></i>
+<span>
+<i aria-hidden="true" class="bi bi-circle-fill text-primary me-1"></i>
 
                                                 Selected
 
                                             </span>
-
-                                            <span>
-
-                                                <i class="bi bi-x-circle text-muted me-1"
-                                                   aria-hidden="true"></i>
+<span>
+<i aria-hidden="true" class="bi bi-x-circle text-muted me-1"></i>
 
                                                 Unavailable
 
                                             </span>
-
-                                        </div>
-
-                                        <div
-                                            id="appointment-time-message"
-                                            class="info-box mb-3">
+</div>
+<div class="info-box mb-3" id="appointment-time-message">
 
                                             Select a date to view
                                             available appointment times.
 
                                         </div>
-
-                                        <div
-                                            id="appointment-time-slots"
-                                            class="time-slots"
-                                            aria-label="Available time slots">
-
-                                        </div>
-
-                                    </fieldset>
-
-                                    <div
-                                        id="time-selection-error"
-                                        class="error-message mt-3"
-                                        role="alert">
-
-                                    </div>
-
-                                    <div class="simulation-note mt-4">
-
-                                        <i class="bi bi-info-circle me-1"
-                                           aria-hidden="true"></i>
+<div aria-label="Available time slots" class="time-slots" id="appointment-time-slots">
+</div>
+</fieldset>
+<div class="error-message mt-3" id="time-selection-error" role="alert">
+</div>
+<div class="simulation-note mt-4">
+<i aria-hidden="true" class="bi bi-info-circle me-1"></i>
 
                                         Appointment times are simulated
                                         for usability testing and are
@@ -651,267 +354,153 @@
                                         scheduling systems.
 
                                     </div>
-
-                                    <div class="appointment-actions
-                                                d-flex flex-wrap
-                                                justify-content-between
-                                                gap-3 mt-4">
-
-                                        <button
-                                            type="button"
-                                            class="btn btn-outline-primary"
-                                            data-back-step="2">
-
-                                            <i class="bi bi-arrow-left me-2"
-                                               aria-hidden="true"></i>
+<div class="appointment-actions d-flex flex-wrap justify-content-between gap-3 mt-4">
+<button class="btn btn-outline-primary" data-back-step="2" type="button">
+<i aria-hidden="true" class="bi bi-arrow-left me-2"></i>
 
                                             Back
 
                                         </button>
-
-                                        <button
-                                            type="button"
-                                            class="btn btn-primary"
-                                            data-next-step="4">
+<button class="btn btn-primary" data-next-step="4" type="button">
 
                                             Review appointment
 
-                                            <i class="bi bi-arrow-right ms-2"
-                                               aria-hidden="true"></i>
-
-                                        </button>
-
-                                    </div>
-
-                                </section>
-
-                                <!-- ==========================
+                                            <i aria-hidden="true" class="bi bi-arrow-right ms-2"></i>
+</button>
+</div>
+</section>
+<!-- ==========================
                                      STEP 4: REVIEW
                                 =========================== -->
-
-                                <section
-                                    class="appointment-panel"
-                                    id="appointment-step-4"
-                                    aria-labelledby="step-4-heading"
-                                    hidden>
-
-                                    <h2 class="h3"
-                                        id="step-4-heading"
-                                        tabindex="-1">
+<section aria-labelledby="step-4-heading" class="appointment-panel" hidden="" id="appointment-step-4">
+<h2 class="h3" id="step-4-heading" tabindex="-1">
 
                                         Review your appointment
 
                                     </h2>
-
-                                    <p class="text-muted">
+<p class="text-muted">
 
                                         Confirm that your selections
                                         are correct before scheduling
                                         your demonstration appointment.
 
                                     </p>
-
-                                    <!-- Appointment Review -->
-
-                                    <div class="content-panel mb-4">
-
-                                        <div class="summary-row
-                                                    d-flex
-                                                    justify-content-between
-                                                    align-items-start
-                                                    gap-3 py-3">
-
-                                            <div>
-
-                                                <div class="small text-muted">
+<!-- Appointment Review -->
+<div class="content-panel mb-4">
+<div class="summary-row d-flex justify-content-between align-items-start gap-3 py-3">
+<div>
+<div class="small text-muted">
 
                                                     Service
 
                                                 </div>
-
-                                                <strong id="review-service">
+<strong id="review-service">
 
                                                     Not selected
 
                                                 </strong>
-
-                                            </div>
-
-                                            <button
-                                                type="button"
-                                                class="btn btn-sm btn-outline-primary"
-                                                data-edit-step="1"
-                                                aria-label="Change selected service">
+</div>
+<button aria-label="Change selected service" class="btn btn-sm btn-outline-primary" data-edit-step="1" type="button">
 
                                                 Change
 
                                             </button>
-
-                                        </div>
-
-                                        <hr class="my-0">
-
-                                        <div class="summary-row
-                                                    d-flex
-                                                    justify-content-between
-                                                    align-items-start
-                                                    gap-3 py-3">
-
-                                            <div>
-
-                                                <div class="small text-muted">
+</div>
+<hr class="my-0"/>
+<div class="summary-row d-flex justify-content-between align-items-start gap-3 py-3">
+<div>
+<div class="small text-muted">
 
                                                     Office location
 
                                                 </div>
-
-                                                <strong id="review-office">
+<strong id="review-office">
 
                                                     Not selected
 
                                                 </strong>
-
-                                                <div
-                                                    id="review-office-address"
-                                                    class="small text-muted">
-
-                                                </div>
-
-                                            </div>
-
-                                            <button
-                                                type="button"
-                                                class="btn btn-sm btn-outline-primary"
-                                                data-edit-step="2"
-                                                aria-label="Change selected office">
+<div class="small text-muted" id="review-office-address">
+</div>
+</div>
+<button aria-label="Change selected office" class="btn btn-sm btn-outline-primary" data-edit-step="2" type="button">
 
                                                 Change
 
                                             </button>
-
-                                        </div>
-
-                                        <hr class="my-0">
-
-                                        <div class="summary-row
-                                                    d-flex
-                                                    justify-content-between
-                                                    align-items-start
-                                                    gap-3 py-3">
-
-                                            <div>
-
-                                                <div class="small text-muted">
+</div>
+<hr class="my-0"/>
+<div class="summary-row d-flex justify-content-between align-items-start gap-3 py-3">
+<div>
+<div class="small text-muted">
 
                                                     Appointment date
 
                                                 </div>
-
-                                                <strong id="review-date">
+<strong id="review-date">
 
                                                     Not selected
 
                                                 </strong>
-
-                                            </div>
-
-                                            <button
-                                                type="button"
-                                                class="btn btn-sm btn-outline-primary"
-                                                data-edit-step="3"
-                                                aria-label="Change appointment date">
+</div>
+<button aria-label="Change appointment date" class="btn btn-sm btn-outline-primary" data-edit-step="3" type="button">
 
                                                 Change
 
                                             </button>
-
-                                        </div>
-
-                                        <hr class="my-0">
-
-                                        <div class="summary-row
-                                                    d-flex
-                                                    justify-content-between
-                                                    align-items-start
-                                                    gap-3 py-3">
-
-                                            <div>
-
-                                                <div class="small text-muted">
+</div>
+<hr class="my-0"/>
+<div class="summary-row d-flex justify-content-between align-items-start gap-3 py-3">
+<div>
+<div class="small text-muted">
 
                                                     Appointment time
 
                                                 </div>
-
-                                                <strong id="review-time">
+<strong id="review-time">
 
                                                     Not selected
 
                                                 </strong>
-
-                                            </div>
-
-                                            <button
-                                                type="button"
-                                                class="btn btn-sm btn-outline-primary"
-                                                data-edit-step="3"
-                                                aria-label="Change appointment time">
+</div>
+<button aria-label="Change appointment time" class="btn btn-sm btn-outline-primary" data-edit-step="3" type="button">
 
                                                 Change
 
                                             </button>
-
-                                        </div>
-
-                                    </div>
-
-                                    <!-- Service-Specific Documents -->
-
-                                    <div class="content-panel mb-4">
-
-                                        <h3 class="h5">
-
-                                            <i class="bi bi-clipboard-check me-2"
-                                               aria-hidden="true"></i>
+</div>
+</div>
+<!-- Service-Specific Documents -->
+<div class="content-panel mb-4">
+<h3 class="h5">
+<i aria-hidden="true" class="bi bi-clipboard-check me-2"></i>
 
                                             Documents to prepare
 
                                         </h3>
-
-                                        <p class="text-muted small">
+<p class="text-muted small">
 
                                             Review the documents associated
                                             with your selected service.
 
                                         </p>
-
-                                        <ul
-                                            id="review-documents"
-                                            class="resource-list">
-
-                                        </ul>
-
-                                        <p class="small text-muted mb-0">
+<ul class="resource-list" id="review-documents">
+</ul>
+<p class="small text-muted mb-0">
 
                                             Your confirmation page will
                                             include an interactive document
                                             preparation checklist.
 
                                         </p>
-
-                                    </div>
-
-                                    <!-- Demonstration Acknowledgment -->
-
-                                    <div class="warning-box mb-4">
-
-                                        <strong>
+</div>
+<!-- Demonstration Acknowledgment -->
+<div class="warning-box mb-4">
+<strong>
 
                                             Before confirming
 
                                         </strong>
-
-                                        <p class="mt-2">
+<p class="mt-2">
 
                                             This appointment is for
                                             demonstration purposes only.
@@ -919,286 +508,182 @@
                                             on this confirmation.
 
                                         </p>
-
-                                        <div class="form-check">
-
-                                            <input
-                                                class="form-check-input"
-                                                type="checkbox"
-                                                id="appointment-acknowledgment"
-                                                name="appointment-acknowledgment"
-                                                required>
-
-                                            <label
-                                                class="form-check-label"
-                                                for="appointment-acknowledgment">
+<div class="form-check">
+<input class="form-check-input" id="appointment-acknowledgment" name="appointment-acknowledgment" required="" type="checkbox"/>
+<label class="form-check-label" for="appointment-acknowledgment">
 
                                                 I understand that this is
                                                 a simulated appointment.
 
                                             </label>
-
-                                        </div>
-
-                                        <div
-                                            id="acknowledgment-error"
-                                            class="error-message mt-2"
-                                            role="alert">
-
-                                        </div>
-
-                                    </div>
-
-                                    <div class="appointment-actions
-                                                d-flex flex-wrap
-                                                justify-content-between
-                                                gap-3 mt-4">
-
-                                        <button
-                                            type="button"
-                                            class="btn btn-outline-primary"
-                                            data-back-step="3">
-
-                                            <i class="bi bi-arrow-left me-2"
-                                               aria-hidden="true"></i>
+</div>
+<div class="error-message mt-2" id="acknowledgment-error" role="alert">
+</div>
+</div>
+<div class="appointment-actions d-flex flex-wrap justify-content-between gap-3 mt-4">
+<button class="btn btn-outline-primary" data-back-step="3" type="button">
+<i aria-hidden="true" class="bi bi-arrow-left me-2"></i>
 
                                             Back
 
                                         </button>
-
-                                        <button
-                                            type="submit"
-                                            class="btn btn-primary"
-                                            id="confirm-appointment">
-
-                                            <i class="bi bi-check-circle me-2"
-                                               aria-hidden="true"></i>
+<button class="btn btn-primary" id="confirm-appointment" type="submit">
+<i aria-hidden="true" class="bi bi-check-circle me-2"></i>
 
                                             Confirm demo appointment
 
                                         </button>
-
-                                    </div>
-
-                                </section>
-
-                            </form>
-
-                        </div>
-
-                    </div>
-
-                    <!-- ==========================
+</div>
+</section>
+</form>
+</div>
+</div>
+<!-- ==========================
                          APPOINTMENT SIDEBAR
                     =========================== -->
-
-                    <aside class="col-lg-4"
-                           aria-label="Appointment information">
-
-                        <!-- Current Selection -->
-
-                        <div class="content-panel mb-4">
-
-                            <h2 class="h5 mb-3">
-
-                                <i class="bi bi-calendar-check me-2"
-                                   aria-hidden="true"></i>
+<aside aria-label="Appointment information" class="col-lg-4">
+<!-- Current Selection -->
+<div class="content-panel mb-4">
+<h2 class="h5 mb-3">
+<i aria-hidden="true" class="bi bi-calendar-check me-2"></i>
 
                                 Your appointment
 
                             </h2>
-
-                            <p class="small text-muted">
+<p class="small text-muted">
 
                                 Your selections will appear here
                                 as you complete each step.
 
                             </p>
-
-                            <div class="summary-row py-3">
-
-                                <div class="small text-muted">
+<div class="summary-row py-3">
+<div class="small text-muted">
 
                                     Service
 
                                 </div>
-
-                                <strong id="summary-service">
+<strong id="summary-service">
 
                                     Not selected
 
                                 </strong>
-
-                            </div>
-
-                            <hr class="my-0">
-
-                            <div class="summary-row py-3">
-
-                                <div class="small text-muted">
+</div>
+<hr class="my-0"/>
+<div class="summary-row py-3">
+<div class="small text-muted">
 
                                     Office
 
                                 </div>
-
-                                <strong id="summary-office">
+<strong id="summary-office">
 
                                     Not selected
 
                                 </strong>
-
-                            </div>
-
-                            <hr class="my-0">
-
-                            <div class="summary-row py-3">
-
-                                <div class="small text-muted">
+</div>
+<hr class="my-0"/>
+<div class="summary-row py-3">
+<div class="small text-muted">
 
                                     Date
 
                                 </div>
-
-                                <strong id="summary-date">
+<strong id="summary-date">
 
                                     Not selected
 
                                 </strong>
-
-                            </div>
-
-                            <hr class="my-0">
-
-                            <div class="summary-row py-3">
-
-                                <div class="small text-muted">
+</div>
+<hr class="my-0"/>
+<div class="summary-row py-3">
+<div class="small text-muted">
 
                                     Time
 
                                 </div>
-
-                                <strong id="summary-time">
+<strong id="summary-time">
 
                                     Not selected
 
                                 </strong>
-
-                            </div>
-
-                            <div class="simulation-note mt-3">
+</div>
+<div class="simulation-note mt-3">
 
                                 Your appointment will not be
                                 submitted to the Minnesota DVS.
 
                             </div>
-
-                        </div>
-
-                        <!-- Manage Appointments -->
-
-                        <div class="content-panel mb-4">
-
-                            <div class="service-icon mb-3">
-
-                                <i class="bi bi-calendar2-event"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <h2 class="h5">
+</div>
+<!-- Manage Appointments -->
+<div class="content-panel mb-4">
+<div class="service-icon mb-3">
+<i aria-hidden="true" class="bi bi-calendar2-event"></i>
+</div>
+<h2 class="h5">
 
                                 Already have an appointment?
 
                             </h2>
-
-                            <p>
+<p>
 
                                 View, reschedule or cancel
                                 your saved demonstration
                                 appointments.
 
                             </p>
-
-                            <a
-                                href="manage-appointments.html"
-                                class="btn btn-outline-primary w-100">
+<a class="btn btn-outline-primary w-100" href="manage-appointments.html">
 
                                 Manage appointments
 
-                                <i class="bi bi-arrow-right ms-2"
-                                   aria-hidden="true"></i>
-
-                            </a>
-
-                        </div>
-
-                        <!-- Visit Preparation -->
-
-                        <div class="content-panel mb-4">
-
-                            <h2 class="h5">
-
-                                <i class="bi bi-clipboard-check me-2"
-                                   aria-hidden="true"></i>
+                                <i aria-hidden="true" class="bi bi-arrow-right ms-2"></i>
+</a>
+</div>
+<!-- Visit Preparation -->
+<div class="content-panel mb-4"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading">
+<i aria-hidden="true" class="bi bi-clipboard-check me-2"></i>
 
                                 Prepare for your visit
 
-                            </h2>
+                            </h2></summary><div class="pt-3">
 
-                            <ul class="resource-list">
-
-                                <li>
+<ul class="resource-list">
+<li>
 
                                     Review your service requirements.
 
                                 </li>
-
-                                <li>
+<li>
 
                                     Prepare the necessary documents.
 
                                 </li>
-
-                                <li>
+<li>
 
                                     Verify the office address and hours.
 
                                 </li>
-
-                                <li>
+<li>
 
                                     Confirm any applicable fees.
 
                                 </li>
-
-                            </ul>
-
-                            <a href="resources.html#checklists"
-                               class="service-link">
+</ul>
+<a class="service-link" href="resources.html#checklists">
 
                                 View document checklists
 
-                                <i class="bi bi-arrow-right ms-1"
-                                   aria-hidden="true"></i>
-
-                            </a>
-
-                        </div>
-
-                        <!-- Accessibility -->
-
-                        <div class="content-panel">
-
-                            <h2 class="h5">
-
-                                <i class="bi bi-universal-access me-2"
-                                   aria-hidden="true"></i>
+                                <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i>
+</a>
+</div></details></div>
+<!-- Accessibility -->
+<div class="content-panel"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading">
+<i aria-hidden="true" class="bi bi-universal-access me-2"></i>
 
                                 Accessibility and assistance
 
-                            </h2>
+                            </h2></summary><div class="pt-3">
 
-                            <p>
+<p>
 
                                 Contact the appropriate DVS office
                                 to confirm available accommodations,
@@ -1206,194 +691,115 @@
                                 accessibility needs.
 
                             </p>
-
-                            <a href="resources.html#accessibility"
-                               class="service-link">
+<a class="service-link" href="resources.html#accessibility">
 
                                 Accessibility resources
 
-                                <i class="bi bi-arrow-right ms-1"
-                                   aria-hidden="true"></i>
+                                <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i>
+</a>
+</div></details></div>
+</aside>
+</div>
+</div>
+</section>
+<!-- Additional Appointment Information -->
+<section class="section-padding bg-white">
+<div class="container"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading">Before scheduling your appointment</h2></summary><div class="pt-3">
+<div class="section-heading">
 
-                            </a>
-
-                        </div>
-
-                    </aside>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Additional Appointment Information -->
-
-        <section class="section-padding bg-white">
-
-            <div class="container">
-
-                <div class="section-heading">
-
-                    <h2>Before scheduling your appointment</h2>
-
-                    <p>
+<p>
 
                         Make sure an appointment is appropriate
                         for the service you need.
 
                     </p>
-
-                </div>
-
-                <div class="row g-4">
-
-                    <div class="col-md-4">
-
-                        <article class="service-card">
-
-                            <div class="service-icon">
-
-                                <i class="bi bi-laptop"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <h3>Explore online options</h3>
-
-                            <p>
+</div>
+<div class="row g-4">
+<div class="col-md-4">
+<article class="service-card">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-laptop"></i>
+</div>
+<h3>Explore online options</h3>
+<p>
 
                                 Some services can be completed online,
                                 while others allow you to prepare
                                 before visiting an office.
 
                             </p>
-
-                            <a href="licenses.html"
-                               class="service-link">
+<a class="service-link" href="licenses.html">
 
                                 Explore license services
 
-                                <i class="bi bi-arrow-right"
-                                   aria-hidden="true"></i>
-
-                            </a>
-
-                            <a href="vehicles.html"
-                               class="service-link mt-2">
+                                <i aria-hidden="true" class="bi bi-arrow-right"></i>
+</a>
+<a class="service-link mt-2" href="vehicles.html">
 
                                 Explore vehicle services
 
-                                <i class="bi bi-arrow-right"
-                                   aria-hidden="true"></i>
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-md-4">
-
-                        <article class="service-card">
-
-                            <div class="service-icon">
-
-                                <i class="bi bi-geo-alt"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <h3>Compare office locations</h3>
-
-                            <p>
+                                <i aria-hidden="true" class="bi bi-arrow-right"></i>
+</a>
+</article>
+</div>
+<div class="col-md-4">
+<article class="service-card">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-geo-alt"></i>
+</div>
+<h3>Compare office locations</h3>
+<p>
 
                                 Review available services, published
                                 office hours and simulated wait times
                                 before choosing an office.
 
                             </p>
-
-                            <a href="locations.html"
-                               class="service-link">
+<a class="service-link" href="locations.html">
 
                                 Find an office
 
-                                <i class="bi bi-arrow-right"
-                                   aria-hidden="true"></i>
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-md-4">
-
-                        <article class="service-card">
-
-                            <div class="service-icon">
-
-                                <i class="bi bi-question-circle"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <h3>Find answers and resources</h3>
-
-                            <p>
+                                <i aria-hidden="true" class="bi bi-arrow-right"></i>
+</a>
+</article>
+</div>
+<div class="col-md-4">
+<article class="service-card">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-question-circle"></i>
+</div>
+<h3>Find answers and resources</h3>
+<p>
 
                                 Explore frequently asked questions,
                                 document requirements and helpful
                                 information for planning your visit.
 
                             </p>
-
-                            <a href="resources.html"
-                               class="service-link">
+<a class="service-link" href="resources.html">
 
                                 View resources
 
-                                <i class="bi bi-arrow-right"
-                                   aria-hidden="true"></i>
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Shared Footer -->
-
-    <div id="site-footer"></div>
-
-    <!-- Bootstrap JavaScript -->
-
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
-    </script>
-
-    <!-- Website Data -->
-
-    <script src="js/data.js"></script>
-
-    <!-- Shared Functionality -->
-
-    <script src="js/main.js"></script>
+                                <i aria-hidden="true" class="bi bi-arrow-right"></i>
+</a>
+</article>
+</div>
+</div>
+</div></details></div>
+</section>
+</main>
+<!-- Shared Footer -->
+<div id="site-footer"></div>
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+<!-- Website Data -->
+<script src="js/data.js"></script>
+<!-- Shared Functionality -->
+<script src="js/main.js"></script>
 <script src="js/auth.js"></script>
-
-    <!-- Appointment Functionality -->
-
-    <script src="js/appointments.js"></script>
-
+<!-- Appointment Functionality -->
+<script src="js/appointments.js"></script>
+<script src="js/disclosures.js"></script>
 </body>
-
 </html>

@@ -764,7 +764,7 @@ function initializeOfficeSearch() {
 
     if (!form || !input) return;
 
-    input.placeholder = "e.g. Bloomington or 55431";
+    input.placeholder = "e.g. Eagan or 55122";
 
     form.addEventListener("submit", event => {
 
@@ -781,7 +781,7 @@ function initializeOfficeSearch() {
         if (!query) {
 
             if (error) {
-                error.textContent = "Enter a city or ZIP code.";
+                error.textContent = "Enter a city, county or ZIP code.";
             }
 
             input.setAttribute("aria-invalid", "true");
@@ -1459,6 +1459,22 @@ function refreshSharedWaitTimes() {
 
 /* ---------- Return Current Office Estimates ---------- */
 
+// Published weekly schedule, evaluated in Minnesota time (not live closure data).
+function getOfficeOperatingStatus(office, now = new Date()) {
+    const parts = Object.fromEntries(new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/Chicago", weekday: "short", hour: "2-digit",
+        minute: "2-digit", hourCycle: "h23"
+    }).formatToParts(now).map(p => [p.type, p.value]));
+    const hours = office.hours || "";
+    if (parts.weekday === "Sat" || parts.weekday === "Sun") return "Closed";
+    const range = hours.includes("Tue:") ? hours.split(";")[parts.weekday === "Tue" ? 1 : 0] : hours;
+    const matches = [...range.matchAll(/(\d{1,2}):(\d{2})\s*(AM|PM)/gi)];
+    if (matches.length !== 2) return "Hours unknown";
+    const minutes = m => (Number(m[1]) % 12 + (m[3].toUpperCase() === "PM" ? 12 : 0)) * 60 + Number(m[2]);
+    const current = Number(parts.hour) * 60 + Number(parts.minute);
+    return current >= minutes(matches[0]) && current < minutes(matches[1]) ? "Open" : "Closed";
+}
+
 function getSharedOfficeWaitTimes() {
 
     const state = advanceSharedWaitTimes();
@@ -1467,6 +1483,7 @@ function getSharedOfficeWaitTimes() {
 
         ...office,
 
+        operatingStatus: getOfficeOperatingStatus(office),
         waitTime: state.offices[office.id]
 
     }));
@@ -1494,7 +1511,7 @@ function renderOfficePreview() {
 
         .sort((a, b) =>
 
-            a.waitTime - b.waitTime ||
+            (a.waitTime ?? Infinity) - (b.waitTime ?? Infinity) ||
 
             a.name.localeCompare(b.name)
 
@@ -1553,8 +1570,7 @@ function renderOfficePreview() {
 
         <p class="small text-muted mb-3">
 
-            Three offices with the shortest
-            current simulated wait times.
+            Up to three offices with the shortest simulated waits, including after-hours demonstrations.
 
         </p>
 
@@ -1581,15 +1597,15 @@ function renderOfficePreview() {
 
                 <div class="text-end">
 
-                    <div class="fw-bold ${getWaitTimeClass(office.waitTime)}">
+                    <div class="fw-bold ${office.waitTime == null ? "text-muted" : getWaitTimeClass(office.waitTime)}">
 
-                        ${office.waitTime} min
+                        ${office.waitTime == null ? escapeHTML(office.operatingStatus) : `${office.waitTime} min`}
 
                     </div>
 
                     <div class="small text-muted">
 
-                        ${office.waitTime === 0
+                        ${escapeHTML(office.operatingStatus)} · ${office.waitTime == null ? "Estimate unavailable" : office.waitTime === 0
 
                             ? "No estimated wait"
 
@@ -1638,8 +1654,7 @@ function renderOfficePreview() {
             processing activity and changing office demand.
 
             These are hypothetical estimates, not live
-            government data or confirmation that an
-            office is currently open.
+            government data. Open/closed status follows published weekly hours in Central Time; verify holidays and closures with the office.
 
         </div>
 

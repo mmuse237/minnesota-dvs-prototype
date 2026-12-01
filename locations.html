@@ -151,7 +151,7 @@
 
                     <p class="text-muted">
 
-                        Search by city, ZIP code or office name.
+                        Find nearby selected offices by Minnesota city, county or ZIP code, or search by office name.
                         Select a service to find compatible locations.
 
                     </p>
@@ -167,7 +167,7 @@
                                 <label for="office-search"
                                        class="form-label">
 
-                                    City, ZIP code or office name
+                                    City, county, ZIP code or office name
 
                                 </label>
 
@@ -176,7 +176,7 @@
                                     id="office-search"
                                     name="location"
                                     class="form-control"
-                                    placeholder="e.g. Bloomington or 55431"
+                                    placeholder="e.g. Eagan or 55122"
                                     autocomplete="off">
 
                             </div>
@@ -249,6 +249,7 @@
                                     name="sort"
                                     class="form-select">
 
+                                    <option value="distance">Nearest office</option>
                                     <option value="wait">
 
                                         Shortest estimated wait
@@ -310,7 +311,7 @@
 
                             Search covers the selected offices
                             included in this prototype, rather than
-                            every DVS location in Minnesota.
+                            every DVS location in Minnesota. ZIP distances are approximate straight-line estimates using ZIP-area coordinates from Zippopotam.us and approximate office-area coordinates. ZIP lookup requires internet access.
 
                         </p>
 
@@ -546,6 +547,7 @@
                  aria-labelledby="office-types-heading">
 
             <div class="container">
+<details class="compact-disclosure section-disclosure" data-expand-section><summary>Choose the right type of office</summary><div class="pt-3">
 
                 <div class="section-heading">
 
@@ -788,7 +790,8 @@
 
                 </div>
 
-            </div>
+            </div></details>
+</div>
 
         </section>
 
@@ -800,6 +803,7 @@
                  aria-labelledby="visit-heading">
 
             <div class="container">
+<details class="compact-disclosure section-disclosure" data-expand-section><summary>Prepare before visiting an office</summary><div class="pt-3">
 
                 <div class="section-heading">
 
@@ -953,7 +957,8 @@
 
                 </div>
 
-            </div>
+            </div></details>
+</div>
 
         </section>
 
@@ -1132,6 +1137,27 @@
     <!-- Office Locator Functionality -->
     <script src="js/locations.js"></script>
 
+<script>
+(function () {
+    function revealTarget() {
+        let id;
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+        const target = document.getElementById(id);
+        if (!target) return;
+        const disclosures = [...target.querySelectorAll('details[data-expand-section]')];
+        for (let el = target; el; el = el.parentElement) if (el.matches('details[data-expand-section]')) disclosures.push(el);
+        if (!disclosures.length) return;
+        disclosures.forEach(el => el.open = true);
+        target.scrollIntoView({block: 'start'});
+    }
+    window.addEventListener('hashchange', revealTarget);
+    window.addEventListener('DOMContentLoaded', revealTarget);
+    document.addEventListener('click', event => {
+        const link = event.target.closest('a[href^="#"]');
+        if (link && link.hash === location.hash) revealTarget();
+    });
+})();
+</script>
 </body>
 
 </html>

@@ -1,134 +1,74 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Manage your demonstration My DVS account, appointments and online services.">
-
-    <title>Account Dashboard | My DVS</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
-          rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Manage your demonstration My DVS account, appointments and online services." name="description"/>
+<title>Account Dashboard | My DVS</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
 </head>
-
 <body>
-
-    <div id="site-header"></div>
-
-    <main id="main-content" tabindex="-1" hidden>
-
-        <!-- Page Header -->
-
-        <section class="page-header">
-
-            <div class="container">
-
-                <nav aria-label="Breadcrumb">
-
-                    <ol class="breadcrumb">
-
-                        <li class="breadcrumb-item">
-                            <a href="index.html">Home</a>
-                        </li>
-
-                        <li class="breadcrumb-item active"
-                            aria-current="page">
+<div id="site-header"></div>
+<main hidden="" id="main-content" tabindex="-1">
+<!-- Page Header -->
+<section class="page-header">
+<div class="container">
+<nav aria-label="Breadcrumb">
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a href="index.html">Home</a>
+</li>
+<li aria-current="page" class="breadcrumb-item active">
                             My DVS Account
                         </li>
-
-                    </ol>
-
-                </nav>
-
-                <div class="d-flex flex-wrap
-                            justify-content-between
-                            align-items-center gap-3">
-
-                    <div>
-
-                        <h1>
-                            Welcome, <span data-user-first-name>User</span>!
+</ol>
+</nav>
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+<div>
+<h1>
+                            Welcome, <span data-user-first-name="">User</span>!
                         </h1>
-
-                        <p class="mb-0">
+<p class="mb-0">
 
                             Manage your DVS services and visit
                             preparation in one convenient place.
 
                         </p>
-
-                    </div>
-
-                    <button type="button"
-                            id="logout-button"
-                            class="btn btn-outline-primary"
-                            data-logout>
-
-                        <i class="bi bi-box-arrow-right me-2"
-                           aria-hidden="true"></i>
+</div>
+<button class="btn btn-outline-primary" data-logout="" id="logout-button" type="button">
+<i aria-hidden="true" class="bi bi-box-arrow-right me-2"></i>
 
                         Sign out
 
                     </button>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Dashboard Content -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <!-- Registration Success -->
-
-                <div id="registration-success"
-                     class="success-box mb-4"
-                     role="status"
-                     hidden>
-
-                    <i class="bi bi-check-circle-fill me-2"
-                       aria-hidden="true"></i>
-
-                    <strong>Account created successfully!</strong>
-
-                    <p class="mb-0 mt-2">
+</div>
+</div>
+</section>
+<!-- Dashboard Content -->
+<section class="section-padding">
+<div class="container">
+<!-- Registration Success -->
+<div class="success-box mb-4" hidden="" id="registration-success" role="status">
+<i aria-hidden="true" class="bi bi-check-circle-fill me-2"></i>
+<strong>Account created successfully!</strong>
+<p class="mb-0 mt-2">
 
                         Welcome to My DVS. Your demonstration
                         account is ready to use.
 
                     </p>
-
-                </div>
-
-                <!-- Simulation Notice -->
-
-                <div class="info-box mb-4">
-
-                    <div class="d-flex align-items-start gap-3">
-
-                        <i class="bi bi-info-circle fs-5"
-                           aria-hidden="true"></i>
-
-                        <div>
-
-                            <strong>Demonstration account</strong>
-
-                            <p class="small mb-0 mt-1">
+</div>
+<!-- Simulation Notice -->
+<div class="info-box mb-4">
+<div class="d-flex align-items-start gap-3">
+<i aria-hidden="true" class="bi bi-info-circle fs-5"></i>
+<div>
+<strong>Demonstration account</strong>
+<p class="small mb-0 mt-1">
 
                                 This is an unofficial academic prototype.
                                 Appointments, account information and
@@ -137,759 +77,474 @@
                                 No information is submitted to Minnesota DVS.
 
                             </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Dashboard Overview -->
-
-                <div class="section-heading">
-
-                    <h2>Account overview</h2>
-
-                    <p>
+</div>
+</div>
+</div>
+<!-- Dashboard Overview -->
+<div class="section-heading">
+<h2>Account overview</h2>
+<p>
                         Review your activity and preparation progress.
                     </p>
-
-                </div>
-
-                <div class="row g-4 mb-5">
-
-                    <div class="col-sm-6 col-lg-3">
-
-                        <article class="content-panel h-100">
-
-                            <div class="service-icon mb-3">
-
-                                <i class="bi bi-calendar-check"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <p class="text-muted small mb-1">
+</div>
+<div class="row g-4 mb-5">
+<div class="col-sm-6 col-lg-3">
+<article class="content-panel h-100">
+<div class="service-icon mb-3">
+<i aria-hidden="true" class="bi bi-calendar-check"></i>
+</div>
+<p class="text-muted small mb-1">
                                 Upcoming appointments
                             </p>
-
-                            <h3 id="dashboard-appointment-count"
-                                class="display-6 fw-bold mb-2">
+<h3 class="display-6 fw-bold mb-2" id="dashboard-appointment-count">
 
                                 0
 
                             </h3>
-
-                            <a href="manage-appointments.html"
-                               class="service-link">
+<a class="service-link" href="manage-appointments.html">
 
                                 View appointments
 
                                 <i class="bi bi-arrow-right ms-1"></i>
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-sm-6 col-lg-3">
-
-                        <article class="content-panel h-100">
-
-                            <div class="service-icon mb-3">
-
-                                <i class="bi bi-clipboard-check"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <p class="text-muted small mb-1">
+</a>
+</article>
+</div>
+<div class="col-sm-6 col-lg-3">
+<article class="content-panel h-100">
+<div class="service-icon mb-3">
+<i aria-hidden="true" class="bi bi-clipboard-check"></i>
+</div>
+<p class="text-muted small mb-1">
                                 Completed checklists
                             </p>
-
-                            <h3 id="dashboard-checklist-count"
-                                class="display-6 fw-bold mb-2">
+<h3 class="display-6 fw-bold mb-2" id="dashboard-checklist-count">
 
                                 0
 
                             </h3>
-
-                            <a href="resources.html#checklists"
-                               class="service-link">
+<a class="service-link" href="resources.html#checklists">
 
                                 Prepare documents
 
                                 <i class="bi bi-arrow-right ms-1"></i>
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-sm-6 col-lg-3">
-
-                        <article class="content-panel h-100">
-
-                            <div class="service-icon mb-3">
-
-                                <i class="bi bi-receipt"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <p class="text-muted small mb-1">
+</a>
+</article>
+</div>
+<div class="col-sm-6 col-lg-3">
+<article class="content-panel h-100">
+<div class="service-icon mb-3">
+<i aria-hidden="true" class="bi bi-receipt"></i>
+</div>
+<p class="text-muted small mb-1">
                                 Online transactions
                             </p>
-
-                            <h3 id="dashboard-transaction-count"
-                                class="display-6 fw-bold mb-2">
+<h3 class="display-6 fw-bold mb-2" id="dashboard-transaction-count">
 
                                 0
 
                             </h3>
-
-                            <a href="#transaction-history"
-                               class="service-link">
+<a class="service-link" href="#transaction-history">
 
                                 View activity
 
                                 <i class="bi bi-arrow-right ms-1"></i>
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                    <div class="col-sm-6 col-lg-3">
-
-                        <article class="content-panel h-100">
-
-                            <div class="service-icon mb-3">
-
-                                <i class="bi bi-bell"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <p class="text-muted small mb-1">
+</a>
+</article>
+</div>
+<div class="col-sm-6 col-lg-3">
+<article class="content-panel h-100">
+<div class="service-icon mb-3">
+<i aria-hidden="true" class="bi bi-bell"></i>
+</div>
+<p class="text-muted small mb-1">
                                 Notifications
                             </p>
-
-                            <h3 id="dashboard-notification-count"
-                                class="display-6 fw-bold mb-2">
+<h3 class="display-6 fw-bold mb-2" id="dashboard-notification-count">
 
                                 0
 
                             </h3>
-
-                            <a href="#notifications"
-                               class="service-link">
+<a class="service-link" href="#notifications">
 
                                 View notifications
 
                                 <i class="bi bi-arrow-right ms-1"></i>
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-                <div class="row g-4">
-
-                    <!-- Main Dashboard Column -->
-
-                    <div class="col-lg-8">
-
-                        <!-- Appointments -->
-
-                        <div class="content-panel mb-4">
-
-                            <div class="d-flex flex-wrap
-                                        justify-content-between
-                                        align-items-center gap-3 mb-4">
-
-                                <div>
-
-                                    <h2 class="h4 mb-1">
-
-                                        <i class="bi bi-calendar-event me-2"
-                                           aria-hidden="true"></i>
+</a>
+</article>
+</div>
+</div>
+<div class="row g-4">
+<!-- Main Dashboard Column -->
+<div class="col-lg-8">
+<!-- Appointments -->
+<div class="content-panel mb-4">
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+<div>
+<h2 class="h4 mb-1">
+<i aria-hidden="true" class="bi bi-calendar-event me-2"></i>
 
                                         Upcoming appointments
 
                                     </h2>
-
-                                    <p class="small text-muted mb-0">
+<p class="small text-muted mb-0">
 
                                         Review your scheduled demonstration visits.
 
                                     </p>
-
-                                </div>
-
-                                <a href="appointments.html"
-                                   class="btn btn-primary">
-
-                                    <i class="bi bi-plus-lg me-1"></i>
+</div>
+<a class="btn btn-primary" href="appointments.html">
+<i class="bi bi-plus-lg me-1"></i>
 
                                     New appointment
 
                                 </a>
-
-                            </div>
-
-                            <div id="dashboard-appointments"></div>
-
-                            <div id="dashboard-appointments-empty"
-                                 class="empty-state">
-
-                                <i class="bi bi-calendar2-x fs-1"
-                                   aria-hidden="true"></i>
-
-                                <h3 class="h5 mt-3">
+</div>
+<div id="dashboard-appointments"></div>
+<div class="empty-state" id="dashboard-appointments-empty">
+<i aria-hidden="true" class="bi bi-calendar2-x fs-1"></i>
+<h3 class="h5 mt-3">
 
                                     No upcoming appointments
 
                                 </h3>
-
-                                <p>
+<p>
 
                                     Schedule a demonstration appointment
                                     when you are ready to plan your visit.
 
                                 </p>
-
-                                <a href="appointments.html"
-                                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="appointments.html">
 
                                     Schedule appointment
 
                                 </a>
-
-                            </div>
-
-                            <div class="mt-4">
-
-                                <a href="manage-appointments.html"
-                                   class="service-link">
+</div>
+<div class="mt-4">
+<a class="service-link" href="manage-appointments.html">
 
                                     Manage all appointments
 
                                     <i class="bi bi-arrow-right ms-1"></i>
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                        <!-- Quick Actions -->
-
-                        <div class="content-panel mb-4">
-
-                            <h2 class="h4 mb-1">Quick actions</h2>
-
-                            <p class="text-muted mb-4">
+</a>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="content-panel mb-4">
+<h2 class="h4 mb-1">Quick actions</h2>
+<p class="text-muted mb-4">
 
                                 Access frequently used services.
 
                             </p>
-
-                            <div class="row g-3">
-
-                                <div class="col-md-6">
-
-                                    <article class="service-card h-100">
-
-                                        <div class="service-icon">
-
-                                            <i class="bi bi-laptop"
-                                               aria-hidden="true"></i>
-
-                                        </div>
-
-                                        <h3 class="h5">Online services</h3>
-
-                                        <p>
+<div class="row g-3">
+<div class="col-md-6">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-laptop"></i>
+</div>
+<h3 class="h5">Online services</h3>
+<p>
 
                                             Explore simulated driver
                                             and vehicle transactions.
 
                                         </p>
-
-                                        <a href="online-services.html"
-                                           class="btn btn-primary">
+<a class="btn btn-primary" href="online-services.html">
 
                                             Explore online services
 
                                         </a>
-
-                                    </article>
-
-                                </div>
-
-                                <div class="col-md-6">
-
-                                    <article class="service-card h-100">
-
-                                        <div class="service-icon">
-
-                                            <i class="bi bi-geo-alt"
-                                               aria-hidden="true"></i>
-
-                                        </div>
-
-                                        <h3 class="h5">Find an office</h3>
-
-                                        <p>
+</article>
+</div>
+<div class="col-md-6">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-geo-alt"></i>
+</div>
+<h3 class="h5">Find an office</h3>
+<p>
 
                                             Compare locations, services
                                             and simulated wait times.
 
                                         </p>
-
-                                        <a href="locations.html"
-                                           class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="locations.html">
 
                                             Find locations
 
                                         </a>
-
-                                    </article>
-
-                                </div>
-
-                                <div class="col-md-6">
-
-                                    <article class="service-card h-100">
-
-                                        <div class="service-icon">
-
-                                            <i class="bi bi-clipboard-check"
-                                               aria-hidden="true"></i>
-
-                                        </div>
-
-                                        <h3 class="h5">Prepare documents</h3>
-
-                                        <p>
+</article>
+</div>
+<div class="col-md-6">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-clipboard-check"></i>
+</div>
+<h3 class="h5">Prepare documents</h3>
+<p>
 
                                             Review requirements and
                                             track checklist progress.
 
                                         </p>
-
-                                        <a href="resources.html#checklists"
-                                           class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="resources.html#checklists">
 
                                             Document checklists
 
                                         </a>
-
-                                    </article>
-
-                                </div>
-
-                                <div class="col-md-6">
-
-                                    <article class="service-card h-100">
-
-                                        <div class="service-icon">
-
-                                            <i class="bi bi-question-circle"
-                                               aria-hidden="true"></i>
-
-                                        </div>
-
-                                        <h3 class="h5">Resources & help</h3>
-
-                                        <p>
+</article>
+</div>
+<div class="col-md-6">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-question-circle"></i>
+</div>
+<h3 class="h5">Resources &amp; help</h3>
+<p>
 
                                             Find answers, guidance
                                             and accessibility resources.
 
                                         </p>
-
-                                        <a href="resources.html"
-                                           class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="resources.html">
 
                                             Get assistance
 
                                         </a>
-
-                                    </article>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <!-- Document Preparation -->
-
-                        <div class="content-panel mb-4">
-
-                            <h2 class="h4">
-
-                                <i class="bi bi-clipboard-data me-2"
-                                   aria-hidden="true"></i>
+</article>
+</div>
+</div>
+</div>
+<!-- Document Preparation -->
+<div class="content-panel mb-4"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading">
+<i aria-hidden="true" class="bi bi-clipboard-data me-2"></i>
 
                                 Document preparation
 
-                            </h2>
+                            </h2></summary><div class="pt-3">
 
-                            <p class="text-muted">
+<p class="text-muted">
 
                                 Continue working on your saved
                                 service checklists.
 
                             </p>
-
-                            <div id="dashboard-checklists"></div>
-
-                            <div id="dashboard-checklists-empty"
-                                 class="empty-state">
-
-                                <i class="bi bi-clipboard fs-1"
-                                   aria-hidden="true"></i>
-
-                                <h3 class="h5 mt-3">
+<div id="dashboard-checklists"></div>
+<div class="empty-state" id="dashboard-checklists-empty">
+<i aria-hidden="true" class="bi bi-clipboard fs-1"></i>
+<h3 class="h5 mt-3">
 
                                     No saved checklist progress
 
                                 </h3>
-
-                                <p>
+<p>
 
                                     Select a service and begin preparing
                                     your required documents.
 
                                 </p>
-
-                                <a href="resources.html#checklists"
-                                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="resources.html#checklists">
 
                                     Start a checklist
 
                                 </a>
-
-                            </div>
-
-                        </div>
-
-                        <!-- Transaction History -->
-
-                        <div id="transaction-history"
-                             class="content-panel mb-4">
-
-                            <h2 class="h4">
-
-                                <i class="bi bi-clock-history me-2"
-                                   aria-hidden="true"></i>
+</div>
+</div></details></div>
+<!-- Transaction History -->
+<div class="content-panel mb-4" id="transaction-history"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading">
+<i aria-hidden="true" class="bi bi-clock-history me-2"></i>
 
                                 Transaction history
 
-                            </h2>
+                            </h2></summary><div class="pt-3">
 
-                            <p class="text-muted">
+<p class="text-muted">
 
                                 Review your completed demonstration
                                 online transactions.
 
                             </p>
-
-                            <div id="dashboard-transactions"></div>
-
-                            <div id="dashboard-transactions-empty"
-                                 class="empty-state">
-
-                                <i class="bi bi-receipt fs-1"
-                                   aria-hidden="true"></i>
-
-                                <h3 class="h5 mt-3">
+<div id="dashboard-transactions"></div>
+<div class="empty-state" id="dashboard-transactions-empty">
+<i aria-hidden="true" class="bi bi-receipt fs-1"></i>
+<h3 class="h5 mt-3">
 
                                     No transactions yet
 
                                 </h3>
-
-                                <p>
+<p>
 
                                     Your completed demonstration
                                     transactions will appear here.
 
                                 </p>
-
-                                <a href="online-services.html"
-                                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="online-services.html">
 
                                     Explore online services
 
                                 </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Dashboard Sidebar -->
-
-                    <aside class="col-lg-4"
-                           aria-label="Account details and notifications">
-
-                        <!-- Profile -->
-
-                        <div class="content-panel mb-4">
-
-                            <div class="text-center mb-4">
-
-                                <div class="rounded-circle
-                                            d-flex
-                                            align-items-center
-                                            justify-content-center
-                                            mx-auto mb-3"
-
-                                     style="width:76px;
+</div>
+</div></details></div>
+</div>
+<!-- Dashboard Sidebar -->
+<aside aria-label="Account details and notifications" class="col-lg-4">
+<!-- Profile -->
+<div class="content-panel mb-4">
+<div class="text-center mb-4">
+<div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" data-user-initials="" style="width:76px;
                                             height:76px;
                                             background:#e8f1f8;
                                             color:#003865;
                                             font-size:26px;
-                                            font-weight:700;"
-
-                                     data-user-initials>
+                                            font-weight:700;">
 
                                     DU
 
                                 </div>
-
-                                <h2 class="h4 mb-1"
-                                    data-user-full-name>
+<h2 class="h4 mb-1" data-user-full-name="">
 
                                     Demo User
 
                                 </h2>
-
-                                <span class="status-badge status-online">
-
-                                    <i class="bi bi-check-circle me-1"></i>
+<span class="status-badge status-online">
+<i class="bi bi-check-circle me-1"></i>
 
                                     Signed in
 
                                 </span>
-
-                            </div>
-
-                            <hr>
-
-                            <div class="py-2">
-
-                                <span class="small text-muted">
+</div>
+<hr/>
+<div class="py-2">
+<span class="small text-muted">
                                     Email address
                                 </span>
-
-                                <p class="fw-semibold text-break mb-0"
-                                   data-user-email>
+<p class="fw-semibold text-break mb-0" data-user-email="">
 
                                     —
 
                                 </p>
-
-                            </div>
-
-                            <hr class="my-2">
-
-                            <div class="py-2">
-
-                                <span class="small text-muted">
+</div>
+<hr class="my-2"/>
+<div class="py-2">
+<span class="small text-muted">
                                     Account type
                                 </span>
-
-                                <p class="fw-semibold mb-0"
-                                   data-user-account-type>
+<p class="fw-semibold mb-0" data-user-account-type="">
 
                                     —
 
                                 </p>
-
-                            </div>
-
-                            <hr class="my-2">
-
-                            <div class="py-2">
-
-                                <span class="small text-muted">
+</div>
+<hr class="my-2"/>
+<div class="py-2">
+<span class="small text-muted">
                                     Member since
                                 </span>
-
-                                <p class="fw-semibold mb-0"
-                                   data-user-created>
+<p class="fw-semibold mb-0" data-user-created="">
 
                                     —
 
                                 </p>
-
-                            </div>
-
-                            <hr>
-
-                            <div class="d-grid">
-
-                                <button type="button"
-                                        class="btn btn-outline-primary"
-                                        data-logout>
-
-                                    <i class="bi bi-box-arrow-right me-2"></i>
+</div>
+<hr/>
+<div class="d-grid">
+<button class="btn btn-outline-primary" data-logout="" type="button">
+<i class="bi bi-box-arrow-right me-2"></i>
 
                                     Sign out
 
                                 </button>
-
-                            </div>
-
-                        </div>
-
-                        <!-- Notifications -->
-
-                        <div id="notifications"
-                             class="content-panel mb-4">
-
-                            <h2 class="h5 mb-3">
-
-                                <i class="bi bi-bell me-2"
-                                   aria-hidden="true"></i>
+</div>
+</div>
+<!-- Notifications -->
+<div class="content-panel mb-4" id="notifications">
+<h2 class="h5 mb-3">
+<i aria-hidden="true" class="bi bi-bell me-2"></i>
 
                                 Notifications
 
                             </h2>
-
-                            <div id="dashboard-notifications"></div>
-
-                            <div id="dashboard-notifications-empty"
-                                 class="text-center py-3">
-
-                                <i class="bi bi-bell-slash fs-2 text-muted"
-                                   aria-hidden="true"></i>
-
-                                <p class="small text-muted mt-3 mb-0">
+<div id="dashboard-notifications"></div>
+<div class="text-center py-3" id="dashboard-notifications-empty">
+<i aria-hidden="true" class="bi bi-bell-slash fs-2 text-muted"></i>
+<p class="small text-muted mt-3 mb-0">
 
                                     You're all caught up.
 
                                 </p>
-
-                            </div>
-
-                            <div class="simulation-note mt-3">
+</div>
+<div class="simulation-note mt-3">
 
                                 Notifications are displayed within
                                 this prototype. No emails or text
                                 messages are sent.
 
                             </div>
+</div>
+<!-- Privacy and Session -->
+<div class="content-panel mb-4"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading">Account privacy</h2></summary><div class="pt-3">
+<div class="service-icon mb-3">
+<i aria-hidden="true" class="bi bi-shield-check"></i>
+</div>
 
-                        </div>
-
-                        <!-- Privacy and Session -->
-
-                        <div class="content-panel mb-4">
-
-                            <div class="service-icon mb-3">
-
-                                <i class="bi bi-shield-check"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <h2 class="h5">Account privacy</h2>
-
-                            <p class="small">
+<p class="small">
 
                                 Your demonstration session expires
                                 after 30 minutes of inactivity on
                                 account pages.
 
                             </p>
-
-                            <p class="small">
+<p class="small">
 
                                 Appointment and checklist information
                                 is shared within this browser and is
                                 not isolated by account.
 
                             </p>
-
-                            <p class="small text-muted mb-0">
+<p class="small text-muted mb-0">
 
                                 Never enter real identification
                                 numbers, passwords or payment
                                 information into this prototype.
 
                             </p>
-
-                        </div>
-
-                        <!-- Assistance -->
-
-                        <div class="content-panel">
-
-                            <h2 class="h5">
-
-                                <i class="bi bi-headset me-2"
-                                   aria-hidden="true"></i>
+</div></details></div>
+<!-- Assistance -->
+<div class="content-panel"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading">
+<i aria-hidden="true" class="bi bi-headset me-2"></i>
 
                                 Need assistance?
 
-                            </h2>
+                            </h2></summary><div class="pt-3">
 
-                            <p>
+<p>
 
                                 Find service information, frequently
                                 asked questions and visit preparation
                                 guidance.
 
                             </p>
+<a class="service-link" href="resources.html">
 
-                            <a href="resources.html"
-                               class="service-link">
-
-                                Resources & Help
+                                Resources &amp; Help
 
                                 <i class="bi bi-arrow-right ms-1"></i>
-
-                            </a>
-
-                        </div>
-
-                    </aside>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <div id="site-footer"></div>
-
-    <!-- JavaScript -->
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
-    </script>
-
-    <script src="js/data.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/auth.js"></script>
-
-    
-    <!-- Dashboard Functionality -->
-
-    <script>
+</a>
+</div></details></div>
+</aside>
+</div>
+</div>
+</section>
+</main>
+<div id="site-footer"></div>
+<!-- JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<!-- Dashboard Functionality -->
+<script>
 
         "use strict";
 
@@ -1748,7 +1403,6 @@
         });
 
     </script>
-
+<script src="js/disclosures.js"></script>
 </body>
-
 </html>

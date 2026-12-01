@@ -541,6 +541,7 @@
                  aria-labelledby="faq-heading">
 
             <div class="container">
+<details class="compact-disclosure section-disclosure" data-expand-section><summary>Browse frequently asked questions</summary><div class="pt-3">
 
                 <div class="section-heading">
 
@@ -682,7 +683,8 @@
 
                 </div>
 
-            </div>
+            </div></details>
+</div>
 
         </section>
 
@@ -695,6 +697,7 @@
                  aria-labelledby="first-time-drivers-heading">
 
             <div class="container">
+<details class="compact-disclosure section-disclosure" data-expand-section><summary>First-time driver guide</summary><div class="pt-3">
 
                 <div class="section-heading">
 
@@ -898,7 +901,8 @@
 
                 </div>
 
-            </div>
+            </div></details>
+</div>
 
         </section>
 
@@ -911,6 +915,7 @@
                  aria-labelledby="forms-heading">
 
             <div class="container">
+<details class="compact-disclosure section-disclosure" data-expand-section><summary>Forms and manuals</summary><div class="pt-3">
 
                 <div class="section-heading">
 
@@ -1159,7 +1164,8 @@
 
                 </div>
 
-            </div>
+            </div></details>
+</div>
 
         </section>
 
@@ -1172,6 +1178,7 @@
                  aria-labelledby="accessibility-heading">
 
             <div class="container">
+<details class="compact-disclosure section-disclosure" data-expand-section><summary>Accessibility and language assistance</summary><div class="pt-3">
 
                 <div class="section-heading">
 
@@ -1379,7 +1386,8 @@
 
                 </div>
 
-            </div>
+            </div></details>
+</div>
 
         </section>
 
@@ -1545,6 +1553,27 @@
 
     <script src="js/resources.js"></script>
 
+<script>
+(function () {
+    function revealTarget() {
+        let id;
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+        const target = document.getElementById(id);
+        if (!target) return;
+        const disclosures = [...target.querySelectorAll('details[data-expand-section]')];
+        for (let el = target; el; el = el.parentElement) if (el.matches('details[data-expand-section]')) disclosures.push(el);
+        if (!disclosures.length) return;
+        disclosures.forEach(el => el.open = true);
+        target.scrollIntoView({block: 'start'});
+    }
+    window.addEventListener('hashchange', revealTarget);
+    window.addEventListener('DOMContentLoaded', revealTarget);
+    document.addEventListener('click', event => {
+        const link = event.target.closest('a[href^="#"]');
+        if (link && link.hash === location.hash) revealTarget();
+    });
+})();
+</script>
 </body>
 
 </html>

@@ -1063,3 +1063,25 @@ button, input, select, textarea {
  .section-heading { margin-bottom:16px; }
  .page-jump { gap:.25rem .85rem; }
 }
+
+/* Compact, keyboard-accessible progressive disclosure */
+.compact-office { padding: 16px; margin-bottom: 0; }
+.compact-disclosure { border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
+.compact-disclosure > summary { cursor: pointer; color: var(--primary); font-weight: 600; min-height: 32px; padding: 5px 0; }
+.compact-disclosure > summary:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.section-disclosure > summary { font-size: 1.1rem; min-height: 44px; }
+section:has(> .container > .section-disclosure) { padding-top: 12px; padding-bottom: 12px; }
+#faq-list .accordion-button { min-height: 44px; padding: 10px 14px; }
+#faq-list .accordion-item { margin-bottom: 4px !important; }
+
+/* Service guidance disclosures */
+.disclosure-heading { display:inline; font-size:inherit; font-weight:inherit; margin:0; }
+.section-disclosure .section-heading { margin-bottom: 12px; }
+.section-disclosure .section-heading p { margin-bottom: 0; }
+
+/* Compact account and appointment guidance */
+.content-panel:has(> .section-disclosure) { padding: 10px; }
+.compact-appointment { padding: 16px; }
+.compact-appointment hr { margin: 10px 0; }
+.compact-appointment .d-grid { gap: .5rem !important; }
+@media(max-width:576px) { .compact-appointment .btn { flex: 1 1 auto; } }

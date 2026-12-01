@@ -49,15 +49,16 @@ or mobile browser without installing additional software.
 ### Office Locations
 
 - 14 selected DVS locations in the Twin Cities area.
-- Search by city, ZIP code, or office name.
+- Search by Minnesota city, county, ZIP code or office name. Built-in metro city and county coordinates support proximity searches; additional geographic lookups use external services. Distances are approximate straight-line estimates, not driving distances. If lookup fails, exact matching remains available.
 - Filter by service and office type.
-- Sort by estimated wait time.
-- Simulated wait time updates.
+- Sort by approximate distance (geographic search), estimated wait time, office name or city.
+- Compact office cards with expandable details.
+- Simulated wait times update during and outside business hours for demonstrations. Separate office status follows published weekly hours in Central Time; holiday and unexpected closures are not verified. Appointment times must be future slots within office hours.
 - Office information and directions.
 
 ### Appointment Management
 
-- Step-by-step appointment booking.
+- Step-by-step appointment booking with Central Time validation, same-day future slots and published office-hour restrictions.
 - Service and office selection.
 - Date and time selection.
 - Appointment confirmation numbers.
@@ -85,7 +86,7 @@ Simulated workflows for:
 
 ### Resources and Accessibility
 
-- Searchable frequently asked questions.
+- Searchable frequently asked questions with expandable answers.
 - Interactive document checklists.
 - Official forms and educational resources.
 - Responsive layouts.
@@ -122,15 +123,24 @@ The design incorporates usability principles including
 visibility of system status, consistency, error prevention,
 recognition rather than recall, and user control and freedom.
 
+## Final usability refinements
+
+- Shortened homepage with quick entry points and consistent service availability labels.
+- City, county and ZIP proximity search for selected offices, with approximate distances.
+- Compact office and appointment cards with expandable details.
+- Expandable supplementary guidance across service, resource and account pages.
+- Jump links that reveal relevant collapsed guidance.
+- Essential task controls and document requirements remain accessible.
+
 ## Accessibility Testing
 
 The prototype incorporates responsive design and
 accessibility-oriented interface features.
 
-The homepage was evaluated using the WAVE Web
+An earlier version of the homepage was evaluated using the WAVE Web
 Accessibility Evaluation Tool.
 
-Homepage results:
+Earlier homepage results (repeat testing on the final layout):
 
 - AIM Score: 10/10
 - Accessibility errors: 0
@@ -169,8 +179,7 @@ fictional information.
 
 No database or backend server configuration is required.
 
-An internet connection is recommended for Bootstrap,
-Bootstrap Icons, and external government resources.
+An internet connection is needed for CDN-hosted Bootstrap and Bootstrap Icons, external geographic lookups, and external government resources.
 
 ## Project Structure
 
@@ -182,6 +191,7 @@ minnesota-dvs-prototype/
 │   ├── appointments.js
 │   ├── auth.js
 │   ├── data.js
+│   ├── disclosures.js
 │   ├── locations.js
 │   ├── main.js
 │   ├── online-services.js
@@ -204,7 +214,9 @@ minnesota-dvs-prototype/
 
 ## Prototype Limitations
 
-- Wait times and appointment availability are simulated.
+- Wait times and appointment availability are simulated. Wait estimates remain visible after hours for demonstration purposes; office status is displayed separately.
+- Scheduling uses the device clock in Central Time and stored weekly office hours; holiday and unexpected closures are not verified.
+- Duplicate appointment prevention is limited to browser storage, not a shared reservation system.
 - Office coverage is limited to selected Minnesota locations.
 - Appointments are not connected to official DVS systems.
 - Online transactions do not process actual government
@@ -218,7 +230,7 @@ minnesota-dvs-prototype/
 
 - Expand office coverage throughout Minnesota.
 - Integrate real-time wait time and appointment data.
-- Implement geographic nearest-location searching.
+- Expand proximity search to statewide office coverage and driving distances.
 - Introduce secure backend authentication and data storage.
 - Support additional languages and accessibility preferences.
 - Expand online service functionality.
@@ -248,3 +260,10 @@ minnesota-dvs-prototype/
 
 - WAVE Web Accessibility Evaluation Tool:
   https://wave.webaim.org/
+
+### Geographic lookup
+Metro city centers and seven county reference points are approximate built-in coordinates. Other Minnesota city/county searches attempt ArcGIS geocoding; ZIP searches use Zippopotam.us. County searches rank from the county reference point, not county boundaries. External lookups require internet access and may fail; exact office matching remains available.
+
+## Release validation
+
+Static validation checked all 12 HTML pages, 205 local references and 13 JavaScript files or inline scripts. No missing local references, duplicate static IDs or JavaScript syntax errors were detected. Final browser, mobile, live geographic API and WAVE testing remain necessary before deployment.

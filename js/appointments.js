@@ -100,24 +100,37 @@
         return `${year}-${month}-${day}`;
     }
 
+    // Calendar and clock are always interpreted in Minnesota time.
+    function centralNow(now = new Date()) {
+        return new Intl.DateTimeFormat("sv-SE", {
+            timeZone: "America/Chicago", year: "numeric", month: "2-digit",
+            day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+        }).format(now);
+    }
+
     function minBookingDate() {
-
-        const date = new Date();
-
-        date.setDate(date.getDate() + 1);
-
-        return dateString(date);
+        return centralNow().slice(0, 10);
     }
 
     function maxBookingDate() {
+        const date = new Date(`${minBookingDate()}T00:00:00Z`);
+        date.setUTCDate(date.getUTCDate() + BOOKING_WINDOW);
+        return date.toISOString().slice(0, 10);
+    }
 
-        const date = new Date();
-
-        date.setDate(
-            date.getDate() + BOOKING_WINDOW
-        );
-
-        return dateString(date);
+    // Published hours from the prototype dataset; not a live booking feed.
+    function officeBookingHours(office, date) {
+        if (!office) return null;
+        const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
+        if (weekday === 0 || weekday === 6) return null;
+        const hours = office.hours || "";
+        const range = hours.includes("Tue:")
+            ? (weekday === 2 ? hours.split(";")[1] : hours.split(";")[0])
+            : hours;
+        const matches = [...range.matchAll(/(\d{1,2}):(\d{2})\s*(AM|PM)/gi)];
+        if (matches.length !== 2) return null;
+        const minutes = m => (Number(m[1]) % 12 + (m[3].toUpperCase() === "PM" ? 12 : 0)) * 60 + Number(m[2]);
+        return [minutes(matches[0]), minutes(matches[1])];
     }
 
     function displayTime(time) {
@@ -142,15 +155,15 @@
             return false;
         }
 
-        const parsed = new Date(`${date}T12:00:00`);
+        const parsed = new Date(`${date}T12:00:00Z`);
 
         return (
             !Number.isNaN(parsed.getTime()) &&
-            dateString(parsed) === date &&
+            parsed.toISOString().slice(0, 10) === date &&
             date >= minBookingDate() &&
             date <= maxBookingDate() &&
-            parsed.getDay() !== 0 &&
-            parsed.getDay() !== 6
+            parsed.getUTCDay() !== 0 &&
+            parsed.getUTCDay() !== 6
         );
     }
 
@@ -334,21 +347,14 @@
 
         const slots = [];
 
-        // Demonstration schedule:
-        // Monday-Friday, 9 AM to 3:30 PM.
-        // Lunch period excluded.
-
-        for (let hour = 9; hour < 16; hour++) {
-
-            if (hour === 12) {
-                continue;
-            }
-
-            for (const minute of [0, 30]) {
-
-                const time =
-                    `${String(hour).padStart(2, "0")}:` +
-                    `${String(minute).padStart(2, "0")}`;
+        const hours = officeBookingHours(officeById(officeId), date);
+        if (!hours) return [];
+        const now = centralNow();
+        // Simulated 30-minute slots, excluding the noon lunch period.
+        for (let start = Math.ceil(hours[0] / 30) * 30; start + 30 <= hours[1]; start += 30) {
+                if (start >= 720 && start < 780) continue;
+                const time = `${String(Math.floor(start / 60)).padStart(2, "0")}:${String(start % 60).padStart(2, "0")}`;
+                if (`${date} ${time}` <= now) continue;
 
                 const seed = hashString(
                     `${officeId}-${date}-${time}`
@@ -376,7 +382,6 @@
                         !simulatedUnavailable &&
                         !alreadyBooked
                 });
-            }
         }
 
         return slots;
@@ -802,14 +807,14 @@
 
                                 <div class="small mt-2">
 
-                                    Simulated walk-in wait:
+                                    ${safe(office.operatingStatus || "Hours unknown")} · Simulated walk-in wait:
 
                                     <strong>
 
                                         ${Number.isFinite(Number(office.waitTime))
                                             && office.waitTime != null
                                             ? `${Number(office.waitTime)} min`
-                                            : "Unavailable"}
+                                            : (office.operatingStatus || "Unavailable")}
 
                                     </strong>
 
@@ -943,7 +948,7 @@
 
             setText(
                 "appointment-time-message",
-                `${availableCount} simulated appointment times available.`
+                availableCount ? `${availableCount} simulated appointment times available (Central Time).` : "No remaining appointment times. Choose another date or office."
             );
 
             show("appointment-time-message");
@@ -993,7 +998,7 @@
 
                     setText(
                         "date-selection-error",
-                        "Choose a weekday within the next 60 days."
+                        "Choose today or a future weekday within the next 60 days."
                     );
 
                     selection.date = "";
@@ -1144,7 +1149,7 @@
 
                     setText(
                         "date-selection-error",
-                        "Please choose an eligible weekday within the next 60 days."
+                        "Please choose today or a future weekday within the next 60 days."
                     );
 
                     $("appointment-date").focus();
@@ -1273,6 +1278,8 @@
                     `Selected office: ${officeName(selection.officeId)}`
                 );
 
+                $("appointment-date").min = minBookingDate();
+                $("appointment-date").max = maxBookingDate();
                 $("appointment-date").value =
                     selection.date;
 
@@ -1494,6 +1501,22 @@
             }
 
         });
+
+        // Refresh only when a slot expires, preserving keyboard focus otherwise.
+        let lastClock = centralNow();
+        setInterval(() => {
+            const now = centralNow();
+            if (now === lastClock) return;
+            lastClock = now;
+            if (currentStep === 3) {
+                $("appointment-date").min = minBookingDate();
+                $("appointment-date").max = maxBookingDate();
+                const buttons = [...$("appointment-time-slots").querySelectorAll("[data-time]")];
+                if (buttons.some(button => `${selection.date} ${button.dataset.time}` <= now) || !isValidDate(selection.date)) {
+                    renderTimeSlots();
+                }
+            }
+        }, 1000);
 
         renderServices();
 
@@ -2045,7 +2068,7 @@
 
             return `
 
-                <article class="content-panel">
+                <article class="content-panel compact-appointment">
 
                     <div class="d-flex flex-wrap
                                 justify-content-between
@@ -2061,12 +2084,7 @@
 
                             </h3>
 
-                            <p class="small text-muted mb-0">
-
-                                Reference:
-                                ${safe(appointment.reference)}
-
-                            </p>
+                            
 
                         </div>
 
@@ -2099,11 +2117,7 @@
 
                                 </strong>
 
-                                <div class="small text-muted">
-
-                                    ${safe(officeAddress(office))}
-
-                                </div>
+                                
 
                             </div>
 
@@ -2144,8 +2158,11 @@
 
                     </div>
 
-                    <hr>
-
+                    <details class="compact-disclosure my-3">
+                        <summary>Appointment information</summary>
+                        <div class="small pt-2">Reference: ${safe(appointment.reference)}</div>
+                        <div class="small">${safe(officeAddress(office))}</div>
+                    </details>
                     <div class="d-flex flex-wrap gap-2">
 
                         <a
@@ -2621,6 +2638,18 @@
             .addEventListener("click", () => {
 
                 if (!rescheduleReference) {
+                    return;
+                }
+                try {
+                    const appointment = findAppointment(rescheduleReference);
+                    if (!appointment || getStatus(appointment) !== "upcoming") {
+                        rescheduleModal.hide();
+                        renderManagement();
+                        return;
+                    }
+                } catch {
+                    rescheduleModal.hide();
+                    renderManagement();
                     return;
                 }
 

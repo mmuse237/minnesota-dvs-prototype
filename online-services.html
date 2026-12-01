@@ -1,113 +1,64 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Explore simulated Minnesota DVS online services.">
-
-    <title>Online Services | My DVS</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
-          rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Explore simulated Minnesota DVS online services." name="description"/>
+<title>Online Services | My DVS</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
 </head>
-
 <body>
-
-    <div id="site-header"></div>
-
-    <main id="main-content" tabindex="-1" hidden>
-
-        <!-- Page Header -->
-
-        <section class="page-header">
-
-            <div class="container">
-
-                <nav aria-label="Breadcrumb">
-
-                    <ol class="breadcrumb">
-
-                        <li class="breadcrumb-item">
-                            <a href="index.html">Home</a>
-                        </li>
-
-                        <li class="breadcrumb-item">
-                            <a href="dashboard.html">My DVS Account</a>
-                        </li>
-
-                        <li class="breadcrumb-item active"
-                            aria-current="page">
+<div id="site-header"></div>
+<main hidden="" id="main-content" tabindex="-1">
+<!-- Page Header -->
+<section class="page-header">
+<div class="container">
+<nav aria-label="Breadcrumb">
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a href="index.html">Home</a>
+</li>
+<li class="breadcrumb-item">
+<a href="dashboard.html">My DVS Account</a>
+</li>
+<li aria-current="page" class="breadcrumb-item active">
                             Online services
                         </li>
-
-                    </ol>
-
-                </nav>
-
-                <div class="d-flex flex-wrap
-                            justify-content-between
-                            align-items-center gap-3">
-
-                    <div>
-
-                        <h1>Online services</h1>
-
-                        <p class="mb-0">
+</ol>
+</nav>
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+<div>
+<h1>Online services</h1>
+<p class="mb-0">
 
                             Explore digital driver and vehicle
                             services from your My DVS account.
 
                         </p>
-
-                    </div>
-
-                    <a href="dashboard.html"
-                       class="btn btn-outline-primary">
-
-                        <i class="bi bi-arrow-left me-2"
-                           aria-hidden="true"></i>
+</div>
+<a class="btn btn-outline-primary" href="dashboard.html">
+<i aria-hidden="true" class="bi bi-arrow-left me-2"></i>
 
                         My account
 
                     </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Online Services Content -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <!-- Simulation Notice -->
-
-                <div class="info-box mb-4">
-
-                    <div class="d-flex align-items-start gap-3">
-
-                        <i class="bi bi-info-circle fs-5"
-                           aria-hidden="true"></i>
-
-                        <div>
-
-                            <strong>Online service demonstration</strong>
-
-                            <p class="small mb-0 mt-1">
+</div>
+</div>
+</section>
+<!-- Online Services Content -->
+<section class="section-padding">
+<div class="container">
+<!-- Simulation Notice -->
+<div class="info-box mb-4">
+<div class="d-flex align-items-start gap-3">
+<i aria-hidden="true" class="bi bi-info-circle fs-5"></i>
+<div>
+<strong>Online service demonstration</strong>
+<p class="small mb-0 mt-1">
 
                                 These transactions are simulated for
                                 academic purposes. No applications,
@@ -118,600 +69,344 @@
                                 visit to complete the actual process.
 
                             </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Account Status -->
-
-                <div class="content-panel mb-4">
-
-                    <div class="d-flex flex-wrap
-                                align-items-center
-                                justify-content-between gap-3">
-
-                        <div class="d-flex align-items-center gap-3">
-
-                            <div class="service-icon mb-0">
-
-                                <i class="bi bi-person-check"
-                                   aria-hidden="true"></i>
-
-                            </div>
-
-                            <div>
-
-                                <h2 class="h5 mb-1"
-                                    data-user-full-name>
+</div>
+</div>
+</div>
+<!-- Account Status -->
+<div class="content-panel mb-4">
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-3">
+<div class="service-icon mb-0">
+<i aria-hidden="true" class="bi bi-person-check"></i>
+</div>
+<div>
+<h2 class="h5 mb-1" data-user-full-name="">
 
                                     Demo User
 
                                 </h2>
-
-                                <p class="small text-muted mb-0"
-                                   data-user-email>
+<p class="small text-muted mb-0" data-user-email="">
 
                                     demo@example.com
 
                                 </p>
-
-                            </div>
-
-                        </div>
-
-                        <span class="status-badge status-online">
-
-                            <i class="bi bi-check-circle me-1"
-                               aria-hidden="true"></i>
+</div>
+</div>
+<span class="status-badge status-online">
+<i aria-hidden="true" class="bi bi-check-circle me-1"></i>
 
                             Signed in
 
                         </span>
-
-                    </div>
-
-                </div>
-
-                <!-- Available Services -->
-
-                <section id="available-services"
-                         aria-labelledby="available-services-heading">
-
-                    <div class="section-heading">
-
-                        <h2 id="available-services-heading">
+</div>
+</div>
+<!-- Available Services -->
+<section aria-labelledby="available-services-heading" id="available-services">
+<div class="section-heading">
+<h2 id="available-services-heading">
 
                             Available online services
 
                         </h2>
-
-                        <p>
+<p>
 
                             Select a service to begin a
                             demonstration transaction.
 
                         </p>
-
-                    </div>
-
-                    <!-- Search and Filters -->
-
-                    <div class="content-panel mb-4">
-
-                        <div class="row g-3 align-items-end">
-
-                            <div class="col-md-7">
-
-                                <label for="online-service-search"
-                                       class="form-label">
+</div>
+<!-- Search and Filters -->
+<div class="content-panel mb-4">
+<div class="row g-3 align-items-end">
+<div class="col-md-7">
+<label class="form-label" for="online-service-search">
 
                                     Search online services
 
                                 </label>
-
-                                <div class="input-group">
-
-                                    <span class="input-group-text">
-
-                                        <i class="bi bi-search"
-                                           aria-hidden="true"></i>
-
-                                    </span>
-
-                                    <input type="search"
-                                           id="online-service-search"
-                                           class="form-control"
-                                           placeholder="e.g. vehicle tabs or license"
-                                           autocomplete="off">
-
-                                </div>
-
-                            </div>
-
-                            <div class="col-md-3">
-
-                                <label for="online-service-category"
-                                       class="form-label">
+<div class="input-group">
+<span class="input-group-text">
+<i aria-hidden="true" class="bi bi-search"></i>
+</span>
+<input autocomplete="off" class="form-control" id="online-service-search" placeholder="e.g. vehicle tabs or license" type="search"/>
+</div>
+</div>
+<div class="col-md-3">
+<label class="form-label" for="online-service-category">
 
                                     Service category
 
                                 </label>
-
-                                <select id="online-service-category"
-                                        class="form-select">
-
-                                    <option value="all">
+<select class="form-select" id="online-service-category">
+<option value="all">
                                         All services
                                     </option>
-
-                                    <option value="driver">
-                                        Licenses & IDs
+<option value="driver">
+                                        Licenses &amp; IDs
                                     </option>
-
-                                    <option value="vehicle">
+<option value="vehicle">
                                         Vehicles
                                     </option>
-
-                                </select>
-
-                            </div>
-
-                            <div class="col-md-2">
-
-                                <button type="button"
-                                        id="reset-online-filters"
-                                        class="btn btn-outline-primary w-100">
+</select>
+</div>
+<div class="col-md-2">
+<button class="btn btn-outline-primary w-100" id="reset-online-filters" type="button">
 
                                     Reset
 
                                 </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <p id="online-service-results-count"
-                       class="small text-muted"
-                       aria-live="polite">
+</div>
+</div>
+</div>
+<p aria-live="polite" class="small text-muted" id="online-service-results-count">
 
                         Showing 4 services
 
                     </p>
-
-                    <!-- Service Cards -->
-
-                    <div id="online-service-list"
-                         class="row g-4 mb-5">
-
-                        <!-- Vehicle Tabs -->
-
-                        <div class="col-md-6 col-lg-3"
-                             data-online-card
-                             data-category="vehicle"
-                             data-search="vehicle tabs registration renewal car">
-
-                            <article class="service-card h-100">
-
-                                <div class="service-icon">
-
-                                    <i class="bi bi-car-front"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <div class="mb-3">
-
-                                    <span class="status-badge status-online">
+<!-- Service Cards -->
+<div class="row g-4 mb-5" id="online-service-list">
+<!-- Vehicle Tabs -->
+<div class="col-md-6 col-lg-3" data-category="vehicle" data-online-card="" data-search="vehicle tabs registration renewal car">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-car-front"></i>
+</div>
+<div class="mb-3">
+<span class="status-badge status-online">
 
                                         Online service demo
 
                                     </span>
-
-                                </div>
-
-                                <h3 class="h5">
+</div>
+<h3 class="h5">
                                     Renew vehicle tabs
                                 </h3>
-
-                                <p>
+<p>
 
                                     Explore the process of renewing
                                     vehicle registration and tabs.
 
                                 </p>
-
-                                <ul class="small text-muted ps-3">
-
-                                    <li>Review sample vehicle details</li>
-                                    <li>Review renewal information</li>
-                                    <li>Receive a demo confirmation</li>
-
-                                </ul>
-
-                                <button type="button"
-                                        class="btn btn-primary w-100 mt-auto"
-                                        data-start-service="tabs-renewal">
+<ul class="small text-muted ps-3">
+<li>Review sample vehicle details</li>
+<li>Review renewal information</li>
+<li>Receive a demo confirmation</li>
+</ul>
+<button class="btn btn-primary w-100 mt-auto" data-start-service="tabs-renewal" type="button">
 
                                     Start renewal
 
-                                    <i class="bi bi-arrow-right ms-1"
-                                       aria-hidden="true"></i>
-
-                                </button>
-
-                            </article>
-
-                        </div>
-
-                        <!-- License Pre-Application -->
-
-                        <div class="col-md-6 col-lg-3"
-                             data-online-card
-                             data-category="driver"
-                             data-search="driver drivers license renewal pre application identification id">
-
-                            <article class="service-card h-100">
-
-                                <div class="service-icon">
-
-                                    <i class="bi bi-person-vcard"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <div class="mb-3">
-
-                                    <span class="status-badge status-hybrid">
+                                    <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i>
+</button>
+</article>
+</div>
+<!-- License Pre-Application -->
+<div class="col-md-6 col-lg-3" data-category="driver" data-online-card="" data-search="driver drivers license renewal pre application identification id">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-person-vcard"></i>
+</div>
+<div class="mb-3">
+<span class="status-badge status-hybrid">
 
                                         Online preparation
 
                                     </span>
-
-                                </div>
-
-                                <h3 class="h5">
+</div>
+<h3 class="h5">
                                     License pre-application
                                 </h3>
-
-                                <p>
+<p>
 
                                     Prepare a sample driver's license
                                     application before visiting an office.
 
                                 </p>
-
-                                <ul class="small text-muted ps-3">
-
-                                    <li>Choose an application type</li>
-                                    <li>Review preparation requirements</li>
-                                    <li>Plan an in-person visit</li>
-
-                                </ul>
-
-                                <button type="button"
-                                        class="btn btn-primary w-100 mt-auto"
-                                        data-start-service="license-preapplication">
+<ul class="small text-muted ps-3">
+<li>Choose an application type</li>
+<li>Review preparation requirements</li>
+<li>Plan an in-person visit</li>
+</ul>
+<button class="btn btn-primary w-100 mt-auto" data-start-service="license-preapplication" type="button">
 
                                     Start pre-application
 
-                                    <i class="bi bi-arrow-right ms-1"
-                                       aria-hidden="true"></i>
-
-                                </button>
-
-                            </article>
-
-                        </div>
-
-                        <!-- Address Change -->
-
-                        <div class="col-md-6 col-lg-3"
-                             data-online-card
-                             data-category="driver"
-                             data-search="address change update moving residence license">
-
-                            <article class="service-card h-100">
-
-                                <div class="service-icon">
-
-                                    <i class="bi bi-house-door"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <div class="mb-3">
-
-                                    <span class="status-badge status-hybrid">
+                                    <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i>
+</button>
+</article>
+</div>
+<!-- Address Change -->
+<div class="col-md-6 col-lg-3" data-category="driver" data-online-card="" data-search="address change update moving residence license">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-house-door"></i>
+</div>
+<div class="mb-3">
+<span class="status-badge status-hybrid">
 
                                         Online preparation
 
                                     </span>
-
-                                </div>
-
-                                <h3 class="h5">
+</div>
+<h3 class="h5">
                                     Change your address
                                 </h3>
-
-                                <p>
+<p>
 
                                     Explore the preparation process
                                     for updating your driver's
                                     license address.
 
                                 </p>
-
-                                <ul class="small text-muted ps-3">
-
-                                    <li>Review fictional address details</li>
-                                    <li>Review next steps</li>
-                                    <li>Prepare for an office visit</li>
-
-                                </ul>
-
-                                <button type="button"
-                                        class="btn btn-primary w-100 mt-auto"
-                                        data-start-service="address-change">
+<ul class="small text-muted ps-3">
+<li>Review fictional address details</li>
+<li>Review next steps</li>
+<li>Prepare for an office visit</li>
+</ul>
+<button class="btn btn-primary w-100 mt-auto" data-start-service="address-change" type="button">
 
                                     Start address change
 
-                                    <i class="bi bi-arrow-right ms-1"
-                                       aria-hidden="true"></i>
-
-                                </button>
-
-                            </article>
-
-                        </div>
-
-                        <!-- Duplicate License -->
-
-                        <div class="col-md-6 col-lg-3"
-                             data-online-card
-                             data-category="driver"
-                             data-search="duplicate replacement lost stolen damaged driver license id">
-
-                            <article class="service-card h-100">
-
-                                <div class="service-icon">
-
-                                    <i class="bi bi-card-heading"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <div class="mb-3">
-
-                                    <span class="status-badge status-hybrid">
+                                    <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i>
+</button>
+</article>
+</div>
+<!-- Duplicate License -->
+<div class="col-md-6 col-lg-3" data-category="driver" data-online-card="" data-search="duplicate replacement lost stolen damaged driver license id">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-card-heading"></i>
+</div>
+<div class="mb-3">
+<span class="status-badge status-hybrid">
 
                                         Online preparation
 
                                     </span>
-
-                                </div>
-
-                                <h3 class="h5">
+</div>
+<h3 class="h5">
                                     Replace a license
                                 </h3>
-
-                                <p>
+<p>
 
                                     Prepare a sample request to
                                     replace a lost, stolen or
                                     damaged driver's license.
 
                                 </p>
-
-                                <ul class="small text-muted ps-3">
-
-                                    <li>Select replacement reason</li>
-                                    <li>Review sample request</li>
-                                    <li>Receive preparation guidance</li>
-
-                                </ul>
-
-                                <button type="button"
-                                        class="btn btn-primary w-100 mt-auto"
-                                        data-start-service="license-replacement">
+<ul class="small text-muted ps-3">
+<li>Select replacement reason</li>
+<li>Review sample request</li>
+<li>Receive preparation guidance</li>
+</ul>
+<button class="btn btn-primary w-100 mt-auto" data-start-service="license-replacement" type="button">
 
                                     Start replacement
 
-                                    <i class="bi bi-arrow-right ms-1"
-                                       aria-hidden="true"></i>
-
-                                </button>
-
-                            </article>
-
-                        </div>
-
-                    </div>
-
-                    <!-- No Search Results -->
-
-                    <div id="online-services-empty"
-                         class="empty-state mb-5"
-                         hidden>
-
-                        <i class="bi bi-search fs-1"
-                           aria-hidden="true"></i>
-
-                        <h3 class="h5 mt-3">
+                                    <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i>
+</button>
+</article>
+</div>
+</div>
+<!-- No Search Results -->
+<div class="empty-state mb-5" hidden="" id="online-services-empty">
+<i aria-hidden="true" class="bi bi-search fs-1"></i>
+<h3 class="h5 mt-3">
                             No matching services
                         </h3>
-
-                        <p>
+<p>
 
                             Try another search term or
                             select a different category.
 
                         </p>
-
-                        <button type="button"
-                                id="clear-online-search"
-                                class="btn btn-outline-primary">
+<button class="btn btn-outline-primary" id="clear-online-search" type="button">
 
                             Clear filters
 
                         </button>
-
-                    </div>
-
-                </section>
-
-                <!-- Transaction Workflow -->
-
-                <section id="transaction-workflow"
-                         class="mb-5"
-                         aria-labelledby="transaction-title"
-                         hidden>
-
-                    <div class="content-panel">
-
-                        <div class="d-flex flex-wrap
-                                    justify-content-between
-                                    align-items-center gap-3 mb-4">
-
-                            <div>
-
-                                <span class="status-badge status-hybrid mb-2">
+</div>
+</section>
+<!-- Transaction Workflow -->
+<section aria-labelledby="transaction-title" class="mb-5" hidden="" id="transaction-workflow">
+<div class="content-panel">
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+<div>
+<span class="status-badge status-hybrid mb-2">
 
                                     Simulated transaction
 
                                 </span>
-
-                                <h2 id="transaction-title"
-                                    class="h3 mb-1"
-                                    tabindex="-1">
+<h2 class="h3 mb-1" id="transaction-title" tabindex="-1">
 
                                     Online service
 
                                 </h2>
-
-                                <p id="transaction-description"
-                                   class="text-muted mb-0">
+<p class="text-muted mb-0" id="transaction-description">
 
                                     Complete the following steps.
 
                                 </p>
-
-                            </div>
-
-                            <button type="button"
-                                    id="cancel-transaction"
-                                    class="btn btn-outline-primary">
-
-                                <i class="bi bi-x-lg me-1"
-                                   aria-hidden="true"></i>
+</div>
+<button class="btn btn-outline-primary" id="cancel-transaction" type="button">
+<i aria-hidden="true" class="bi bi-x-lg me-1"></i>
 
                                 Exit transaction
 
                             </button>
-
-                        </div>
-
-                        <!-- Progress Indicator -->
-
-                        <ol class="stepper list-unstyled mb-4"
-                            aria-label="Transaction progress">
-
-                            <li class="step active"
-                                data-transaction-step="1"
-                                aria-current="step">
-
-                                <span class="step-number">1</span>
-
-                                <span class="step-label">
+</div>
+<!-- Progress Indicator -->
+<ol aria-label="Transaction progress" class="stepper list-unstyled mb-4">
+<li aria-current="step" class="step active" data-transaction-step="1">
+<span class="step-number">1</span>
+<span class="step-label">
                                     Service details
                                 </span>
-
-                            </li>
-
-                            <li class="step"
-                                data-transaction-step="2">
-
-                                <span class="step-number">2</span>
-
-                                <span class="step-label">
+</li>
+<li class="step" data-transaction-step="2">
+<span class="step-number">2</span>
+<span class="step-label">
                                     Review
                                 </span>
-
-                            </li>
-
-                            <li class="step"
-                                data-transaction-step="3">
-
-                                <span class="step-number">3</span>
-
-                                <span class="step-label">
+</li>
+<li class="step" data-transaction-step="3">
+<span class="step-number">3</span>
+<span class="step-label">
                                     Confirmation
                                 </span>
-
-                            </li>
-
-                        </ol>
-
-                        <!-- Feedback -->
-
-                        <div id="transaction-feedback"
-                             class="alert alert-danger"
-                             role="alert"
-                             hidden>
-                        </div>
-
-                        <!-- Step 1 -->
-
-                        <div id="transaction-step-1"
-                             class="appointment-panel">
-
-                            <h3 class="h4">
+</li>
+</ol>
+<!-- Feedback -->
+<div class="alert alert-danger" hidden="" id="transaction-feedback" role="alert">
+</div>
+<!-- Step 1 -->
+<div class="appointment-panel" id="transaction-step-1">
+<h3 class="h4">
                                 Service details
                             </h3>
-
-                            <p class="text-muted">
+<p class="text-muted">
 
                                 Review the fictional information
                                 and select the appropriate options.
 
                             </p>
-
-                            <div class="warning-box mb-4">
-
-                                <i class="bi bi-shield-exclamation me-2"
-                                   aria-hidden="true"></i>
-
-                                <strong>Use sample information only.</strong>
-
-                                <p class="small mb-0 mt-2">
+<div class="warning-box mb-4">
+<i aria-hidden="true" class="bi bi-shield-exclamation me-2"></i>
+<strong>Use sample information only.</strong>
+<p class="small mb-0 mt-2">
 
                                     Do not enter real identification
                                     numbers, residential addresses,
                                     vehicle information or payment details.
 
                                 </p>
-
-                            </div>
-
-                            <form id="transaction-form">
-
-                                <!-- Dynamic Service Fields -->
-
-                                <div id="transaction-fields"></div>
-
-                                <div class="form-check mt-4">
-
-                                    <input type="checkbox"
-                                           id="transaction-consent"
-                                           class="form-check-input"
-                                           required>
-
-                                    <label for="transaction-consent"
-                                           class="form-check-label">
+</div>
+<form id="transaction-form">
+<!-- Dynamic Service Fields -->
+<div id="transaction-fields"></div>
+<div class="form-check mt-4">
+<input class="form-check-input" id="transaction-consent" required="" type="checkbox"/>
+<label class="form-check-label" for="transaction-consent">
 
                                         I understand that this is a
                                         simulated service and that
@@ -719,102 +414,59 @@
                                         be submitted.
 
                                     </label>
-
-                                </div>
-
-                                <div class="appointment-actions mt-4">
-
-                                    <button type="button"
-                                            id="transaction-back-to-services"
-                                            class="btn btn-outline-primary">
-
-                                        <i class="bi bi-arrow-left me-1"
-                                           aria-hidden="true"></i>
+</div>
+<div class="appointment-actions mt-4">
+<button class="btn btn-outline-primary" id="transaction-back-to-services" type="button">
+<i aria-hidden="true" class="bi bi-arrow-left me-1"></i>
 
                                         Back to services
 
                                     </button>
-
-                                    <button type="submit"
-                                            class="btn btn-primary">
+<button class="btn btn-primary" type="submit">
 
                                         Review transaction
 
-                                        <i class="bi bi-arrow-right ms-1"
-                                           aria-hidden="true"></i>
-
-                                    </button>
-
-                                </div>
-
-                            </form>
-
-                        </div>
-
-                        <!-- Step 2 -->
-
-                        <div id="transaction-step-2"
-                             class="appointment-panel"
-                             hidden>
-
-                            <h3 class="h4">
+                                        <i aria-hidden="true" class="bi bi-arrow-right ms-1"></i>
+</button>
+</div>
+</form>
+</div>
+<!-- Step 2 -->
+<div class="appointment-panel" hidden="" id="transaction-step-2">
+<h3 class="h4">
                                 Review your transaction
                             </h3>
-
-                            <p class="text-muted">
+<p class="text-muted">
 
                                 Verify the information below
                                 before recording your
                                 demonstration transaction.
 
                             </p>
-
-                            <div class="border rounded-3 p-3 mb-4">
-
-                                <div id="transaction-review"></div>
-
-                            </div>
-
-                            <div id="transaction-next-steps"
-                                 class="info-box mb-4">
-                            </div>
-
-                            <!-- No Payment Notice -->
-
-                            <div class="success-box mb-4">
-
-                                <div class="d-flex
-                                            justify-content-between
-                                            align-items-center gap-3">
-
-                                    <div>
-
-                                        <strong>Demonstration total</strong>
-
-                                        <p class="small mb-0 mt-1">
+<div class="border rounded-3 p-3 mb-4">
+<div id="transaction-review"></div>
+</div>
+<div class="info-box mb-4" id="transaction-next-steps">
+</div>
+<!-- No Payment Notice -->
+<div class="success-box mb-4">
+<div class="d-flex justify-content-between align-items-center gap-3">
+<div>
+<strong>Demonstration total</strong>
+<p class="small mb-0 mt-1">
 
                                             No actual payment is required.
 
                                         </p>
-
-                                    </div>
-
-                                    <span class="h4 mb-0">
+</div>
+<span class="h4 mb-0">
                                         $0.00
                                     </span>
-
-                                </div>
-
-                            </div>
-
-                            <div class="form-check mb-4">
-
-                                <input type="checkbox"
-                                       id="confirm-transaction-consent"
-                                       class="form-check-input">
-
-                                <label for="confirm-transaction-consent"
-                                       class="form-check-label">
+</div>
+</div>
+<div class="form-check mb-4">
+<input class="form-check-input" id="confirm-transaction-consent" type="checkbox"/>
+<label class="form-check-label" for="confirm-transaction-consent">
 
                                     I have reviewed the sample
                                     information and understand
@@ -822,133 +474,77 @@
                                     DVS transaction.
 
                                 </label>
-
-                            </div>
-
-                            <div class="appointment-actions">
-
-                                <button type="button"
-                                        id="edit-transaction"
-                                        class="btn btn-outline-primary">
-
-                                    <i class="bi bi-arrow-left me-1"
-                                       aria-hidden="true"></i>
+</div>
+<div class="appointment-actions">
+<button class="btn btn-outline-primary" id="edit-transaction" type="button">
+<i aria-hidden="true" class="bi bi-arrow-left me-1"></i>
 
                                     Edit information
 
                                 </button>
-
-                                <button type="button"
-                                        id="confirm-transaction"
-                                        class="btn btn-primary"
-                                        disabled>
-
-                                    <i class="bi bi-check-circle me-1"
-                                       aria-hidden="true"></i>
+<button class="btn btn-primary" disabled="" id="confirm-transaction" type="button">
+<i aria-hidden="true" class="bi bi-check-circle me-1"></i>
 
                                     Complete demo transaction
 
                                 </button>
-
-                            </div>
-
-                        </div>
-
-                        <!-- Step 3 -->
-
-                        <div id="transaction-step-3"
-                             class="appointment-panel"
-                             hidden>
-
-                            <div class="confirmation-header text-center mb-4">
-
-                                <div class="confirmation-icon mx-auto">
-
-                                    <i class="bi bi-check-lg"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <h3 class="h3 mt-3"
-                                    id="transaction-success-heading"
-                                    tabindex="-1">
+</div>
+</div>
+<!-- Step 3 -->
+<div class="appointment-panel" hidden="" id="transaction-step-3">
+<div class="confirmation-header text-center mb-4">
+<div class="confirmation-icon mx-auto">
+<i aria-hidden="true" class="bi bi-check-lg"></i>
+</div>
+<h3 class="h3 mt-3" id="transaction-success-heading" tabindex="-1">
 
                                     Demo transaction completed!
 
                                 </h3>
-
-                                <p class="text-muted">
+<p class="text-muted">
 
                                     Your demonstration transaction
                                     has been recorded in your account.
 
                                 </p>
-
-                            </div>
-
-                            <div class="border rounded-3 p-4 mb-4">
-
-                                <div class="summary-row">
-
-                                    <span>Reference number</span>
-
-                                    <strong id="transaction-reference">
+</div>
+<div class="border rounded-3 p-4 mb-4">
+<div class="summary-row">
+<span>Reference number</span>
+<strong id="transaction-reference">
                                         —
                                     </strong>
-
-                                </div>
-
-                                <div class="summary-row">
-
-                                    <span>Service</span>
-
-                                    <strong id="completed-service-title">
+</div>
+<div class="summary-row">
+<span>Service</span>
+<strong id="completed-service-title">
                                         —
                                     </strong>
-
-                                </div>
-
-                                <div class="summary-row">
-
-                                    <span>Date completed</span>
-
-                                    <strong id="completed-transaction-date">
+</div>
+<div class="summary-row">
+<span>Date completed</span>
+<strong id="completed-transaction-date">
                                         —
                                     </strong>
-
-                                </div>
-
-                                <div class="summary-row">
-
-                                    <span>Status</span>
-
-                                    <span class="status-badge status-online">
+</div>
+<div class="summary-row">
+<span>Status</span>
+<span class="status-badge status-online">
 
                                         Demo recorded
 
                                     </span>
-
-                                </div>
-
-                                <div class="summary-row">
-
-                                    <span>Amount charged</span>
-
-                                    <strong>$0.00</strong>
-
-                                </div>
-
-                            </div>
-
-                            <div id="completed-transaction-guidance"
-                                 class="info-box mb-4">
-                            </div>
-
-                            <div class="warning-box mb-4">
-
-                                <strong>Important reminder</strong>
-
-                                <p class="small mb-0 mt-2">
+</div>
+<div class="summary-row">
+<span>Amount charged</span>
+<strong>$0.00</strong>
+</div>
+</div>
+<div class="info-box mb-4" id="completed-transaction-guidance">
+</div>
+<div class="warning-box mb-4">
+<strong>Important reminder</strong>
+<p class="small mb-0 mt-2">
 
                                     This confirmation is not an official
                                     receipt, application, driver's license
@@ -958,490 +554,293 @@
                                     to Minnesota DVS.
 
                                 </p>
-
-                            </div>
-
-                            <div class="d-flex flex-wrap gap-2 mb-3">
-
-                                <button type="button"
-                                        id="print-transaction"
-                                        class="btn btn-outline-primary">
-
-                                    <i class="bi bi-printer me-1"
-                                       aria-hidden="true"></i>
+</div>
+<div class="d-flex flex-wrap gap-2 mb-3">
+<button class="btn btn-outline-primary" id="print-transaction" type="button">
+<i aria-hidden="true" class="bi bi-printer me-1"></i>
 
                                     Print confirmation
 
                                 </button>
-
-                                <button type="button"
-                                        id="copy-transaction-reference"
-                                        class="btn btn-outline-primary">
-
-                                    <i class="bi bi-copy me-1"
-                                       aria-hidden="true"></i>
+<button class="btn btn-outline-primary" id="copy-transaction-reference" type="button">
+<i aria-hidden="true" class="bi bi-copy me-1"></i>
 
                                     Copy reference
 
                                 </button>
-
-                            </div>
-
-                            <p id="transaction-copy-feedback"
-                               class="small text-success"
-                               role="status">
-                            </p>
-
-                            <div class="d-flex flex-wrap gap-2">
-
-                                <a href="dashboard.html"
-                                   class="btn btn-primary">
+</div>
+<p class="small text-success" id="transaction-copy-feedback" role="status">
+</p>
+<div class="d-flex flex-wrap gap-2">
+<a class="btn btn-primary" href="dashboard.html">
 
                                     Return to dashboard
 
                                 </a>
-
-                                <button type="button"
-                                        id="start-another-transaction"
-                                        class="btn btn-outline-primary">
+<button class="btn btn-outline-primary" id="start-another-transaction" type="button">
 
                                     Explore another service
 
                                 </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </section>
-
-                <!-- Transaction History -->
-
-                <section id="online-transaction-history"
-                         aria-labelledby="transaction-history-heading"
-                         class="mb-5">
-
-                    <div class="section-heading">
-
-                        <h2 id="transaction-history-heading">
+</div>
+</div>
+</div>
+</section>
+<!-- Transaction History -->
+<section aria-labelledby="transaction-history-heading" class="mb-5" id="online-transaction-history"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading" id="transaction-history-heading">
 
                             Transaction history
 
-                        </h2>
+                        </h2></summary><div class="pt-3">
+<div class="section-heading">
 
-                        <p>
+<p>
 
                             Review demonstration transactions
                             recorded under your account.
 
                         </p>
-
-                    </div>
-
-                    <div class="content-panel">
-
-                        <div class="row g-3 align-items-end mb-4">
-
-                            <div class="col-md-8">
-
-                                <label for="transaction-history-search"
-                                       class="form-label">
+</div>
+<div class="content-panel">
+<div class="row g-3 align-items-end mb-4">
+<div class="col-md-8">
+<label class="form-label" for="transaction-history-search">
 
                                     Search transaction history
 
                                 </label>
-
-                                <input type="search"
-                                       id="transaction-history-search"
-                                       class="form-control"
-                                       placeholder="Search by service or reference number">
-
-                            </div>
-
-                            <div class="col-md-4">
-
-                                <label for="transaction-history-sort"
-                                       class="form-label">
+<input class="form-control" id="transaction-history-search" placeholder="Search by service or reference number" type="search"/>
+</div>
+<div class="col-md-4">
+<label class="form-label" for="transaction-history-sort">
 
                                     Sort transactions
 
                                 </label>
-
-                                <select id="transaction-history-sort"
-                                        class="form-select">
-
-                                    <option value="newest">
+<select class="form-select" id="transaction-history-sort">
+<option value="newest">
                                         Newest first
                                     </option>
-
-                                    <option value="oldest">
+<option value="oldest">
                                         Oldest first
                                     </option>
-
-                                    <option value="service">
+<option value="service">
                                         Service name
                                     </option>
-
-                                </select>
-
-                            </div>
-
-                        </div>
-
-                        <p id="transaction-history-count"
-                           class="small text-muted"
-                           aria-live="polite">
-                        </p>
-
-                        <div id="transaction-history-list"></div>
-
-                        <div id="transaction-history-empty"
-                             class="empty-state">
-
-                            <i class="bi bi-receipt fs-1"
-                               aria-hidden="true"></i>
-
-                            <h3 class="h5 mt-3">
+</select>
+</div>
+</div>
+<p aria-live="polite" class="small text-muted" id="transaction-history-count">
+</p>
+<div id="transaction-history-list"></div>
+<div class="empty-state" id="transaction-history-empty">
+<i aria-hidden="true" class="bi bi-receipt fs-1"></i>
+<h3 class="h5 mt-3">
 
                                 No transactions yet
 
                             </h3>
-
-                            <p>
+<p>
 
                                 Your completed demonstration
                                 transactions will appear here.
 
                             </p>
-
-                            <a href="#available-services"
-                               class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="#available-services">
 
                                 Explore services
 
                             </a>
-
-                        </div>
-
-                        <div id="transaction-history-no-results"
-                             class="empty-state"
-                             hidden>
-
-                            <i class="bi bi-search fs-1"
-                               aria-hidden="true"></i>
-
-                            <h3 class="h5 mt-3">
+</div>
+<div class="empty-state" hidden="" id="transaction-history-no-results">
+<i aria-hidden="true" class="bi bi-search fs-1"></i>
+<h3 class="h5 mt-3">
 
                                 No matching transactions
 
                             </h3>
-
-                            <p>
+<p>
 
                                 Try a different service name
                                 or reference number.
 
                             </p>
-
-                            <button type="button"
-                                    id="reset-transaction-history"
-                                    class="btn btn-outline-primary">
+<button class="btn btn-outline-primary" id="reset-transaction-history" type="button">
 
                                 Clear search
 
                             </button>
-
-                        </div>
-
-                    </div>
-
-                </section>
-
-                <!-- In-Person Services -->
-
-                <section aria-labelledby="visit-office-heading">
-
-                    <div class="section-heading">
-
-                        <h2 id="visit-office-heading">
+</div>
+</div>
+</div></details></section>
+<!-- In-Person Services -->
+<section aria-labelledby="visit-office-heading"><details class="compact-disclosure section-disclosure" data-expand-section=""><summary><h2 class="disclosure-heading" id="visit-office-heading">
 
                             Need to visit a DVS office?
 
-                        </h2>
+                        </h2></summary><div class="pt-3">
+<div class="section-heading">
 
-                        <p>
+<p>
 
                             Some services require in-person
                             verification or additional documents.
 
                         </p>
-
-                    </div>
-
-                    <div class="row g-4">
-
-                        <div class="col-md-4">
-
-                            <article class="service-card h-100">
-
-                                <div class="service-icon">
-
-                                    <i class="bi bi-geo-alt"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <h3 class="h5">
+</div>
+<div class="row g-4">
+<div class="col-md-4">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-geo-alt"></i>
+</div>
+<h3 class="h5">
                                     Find a location
                                 </h3>
-
-                                <p>
+<p>
 
                                     Compare offices, available
                                     services and simulated wait times.
 
                                 </p>
-
-                                <a href="locations.html"
-                                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="locations.html">
 
                                     Find an office
 
                                 </a>
-
-                            </article>
-
-                        </div>
-
-                        <div class="col-md-4">
-
-                            <article class="service-card h-100">
-
-                                <div class="service-icon">
-
-                                    <i class="bi bi-calendar-check"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <h3 class="h5">
+</article>
+</div>
+<div class="col-md-4">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-calendar-check"></i>
+</div>
+<h3 class="h5">
                                     Schedule an appointment
                                 </h3>
-
-                                <p>
+<p>
 
                                     Choose a service, office,
                                     date and appointment time.
 
                                 </p>
-
-                                <a href="appointments.html"
-                                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="appointments.html">
 
                                     Schedule appointment
 
                                 </a>
-
-                            </article>
-
-                        </div>
-
-                        <div class="col-md-4">
-
-                            <article class="service-card h-100">
-
-                                <div class="service-icon">
-
-                                    <i class="bi bi-clipboard-check"
-                                       aria-hidden="true"></i>
-
-                                </div>
-
-                                <h3 class="h5">
+</article>
+</div>
+<div class="col-md-4">
+<article class="service-card h-100">
+<div class="service-icon">
+<i aria-hidden="true" class="bi bi-clipboard-check"></i>
+</div>
+<h3 class="h5">
                                     Prepare your documents
                                 </h3>
-
-                                <p>
+<p>
 
                                     Review service requirements
                                     and complete your document checklist.
 
                                 </p>
-
-                                <a href="resources.html#checklists"
-                                   class="btn btn-outline-primary">
+<a class="btn btn-outline-primary" href="resources.html#checklists">
 
                                     View checklists
 
                                 </a>
-
-                            </article>
-
-                        </div>
-
-                    </div>
-
-                </section>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Exit Transaction Modal -->
-
-    <div class="modal fade"
-         id="exit-transaction-modal"
-         tabindex="-1"
-         aria-labelledby="exit-transaction-title"
-         aria-hidden="true">
-
-        <div class="modal-dialog modal-dialog-centered">
-
-            <div class="modal-content">
-
-                <div class="modal-header">
-
-                    <h2 class="modal-title h5"
-                        id="exit-transaction-title">
+</article>
+</div>
+</div>
+</div></details></section>
+</div>
+</section>
+</main>
+<!-- Exit Transaction Modal -->
+<div aria-hidden="true" aria-labelledby="exit-transaction-title" class="modal fade" id="exit-transaction-modal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h2 class="modal-title h5" id="exit-transaction-title">
 
                         Exit this transaction?
 
                     </h2>
-
-                    <button type="button"
-                            class="btn-close"
-                            data-bs-dismiss="modal"
-                            aria-label="Close">
-                    </button>
-
-                </div>
-
-                <div class="modal-body">
-
-                    <div class="warning-box">
-
-                        <p class="mb-0">
+<button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+</button>
+</div>
+<div class="modal-body">
+<div class="warning-box">
+<p class="mb-0">
 
                             Your current transaction has not
                             been completed. Any unsaved selections
                             will be discarded if you exit.
 
                         </p>
-
-                    </div>
-
-                </div>
-
-                <div class="modal-footer">
-
-                    <button type="button"
-                            class="btn btn-outline-primary"
-                            data-bs-dismiss="modal">
+</div>
+</div>
+<div class="modal-footer">
+<button class="btn btn-outline-primary" data-bs-dismiss="modal" type="button">
 
                         Continue transaction
 
                     </button>
-
-                    <button type="button"
-                            id="confirm-exit-transaction"
-                            class="btn btn-danger">
+<button class="btn btn-danger" id="confirm-exit-transaction" type="button">
 
                         Exit transaction
 
                     </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- Transaction Details Modal -->
-
-    <div class="modal fade"
-         id="transaction-details-modal"
-         tabindex="-1"
-         aria-labelledby="transaction-details-title"
-         aria-hidden="true">
-
-        <div class="modal-dialog modal-dialog-centered">
-
-            <div class="modal-content">
-
-                <div class="modal-header">
-
-                    <h2 class="modal-title h5"
-                        id="transaction-details-title">
+</div>
+</div>
+</div>
+</div>
+<!-- Transaction Details Modal -->
+<div aria-hidden="true" aria-labelledby="transaction-details-title" class="modal fade" id="transaction-details-modal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h2 class="modal-title h5" id="transaction-details-title">
 
                         Transaction details
 
                     </h2>
-
-                    <button type="button"
-                            class="btn-close"
-                            data-bs-dismiss="modal"
-                            aria-label="Close">
-                    </button>
-
-                </div>
-
-                <div class="modal-body">
-
-                    <div id="transaction-details-body"></div>
-
-                    <div class="info-box mt-3">
-
-                        <p class="small mb-0">
+<button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button">
+</button>
+</div>
+<div class="modal-body">
+<div id="transaction-details-body"></div>
+<div class="info-box mt-3">
+<p class="small mb-0">
 
                             This record is for demonstration
                             purposes only and is not an official
                             Minnesota DVS transaction.
 
                         </p>
-
-                    </div>
-
-                </div>
-
-                <div class="modal-footer">
-
-                    <button type="button"
-                            class="btn btn-outline-primary"
-                            data-bs-dismiss="modal">
+</div>
+</div>
+<div class="modal-footer">
+<button class="btn btn-outline-primary" data-bs-dismiss="modal" type="button">
 
                         Close
 
                     </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- Shared Footer -->
-
-    <div id="site-footer"></div>
-
-    <!-- JavaScript -->
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
-    </script>
-
-    <script src="js/data.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/auth.js"></script>
-    <script src="js/online-services.js"></script>
-
-    <script>
+</div>
+</div>
+</div>
+</div>
+<!-- Shared Footer -->
+<div id="site-footer"></div>
+<!-- JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/online-services.js"></script>
+<script>
 
         document.addEventListener("DOMContentLoaded", function () {
 
@@ -1456,7 +855,6 @@
         });
 
     </script>
-
+<script src="js/disclosures.js"></script>
 </body>
-
 </html>
